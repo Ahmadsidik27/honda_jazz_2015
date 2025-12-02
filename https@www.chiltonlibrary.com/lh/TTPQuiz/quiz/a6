@@ -1,0 +1,653 @@
+
+
+<head>
+    <meta charset="utf-8" />
+
+    <title>Quiz</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link type="text/css" href="quiz.css" />
+    <link type="text/javascript" href="quiz.js@jsinclver=1.0" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link rel="stylesheet" href="../../../SiteContent/themes/base/jquery-ui.css">
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    <script src='../../../Scripts/Library/Feedback.js' defer></script>
+<script src='../../../Scripts/Library/global-defs.js' defer></script>
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+
+</head>
+
+<script language="javascript" type="text/javascript">
+	
+	var quiz_key = [
+		  'C'
+		,
+		  'B'
+		,
+		  'D'
+		,
+		  'A'
+		,
+		  'D'
+		,
+		  'A'
+		,
+		  'D'
+		,
+		  'B'
+		,
+		  'D'
+		,
+		  'C'
+		,
+		  'D'
+		,
+		  'C'
+		];
+	
+	function quiz_grade_all() {
+	    
+		var numCorrect = 0;
+		
+		for(var i=0; i < quiz_key.length; i++) {
+		  var mark = document.getElementById('mark_' + (i+1));
+		  var ans = document.getElementById('answer_' + (i+1));
+
+		  if(ans != null && ans != 'undefined') {
+
+			if(ans.options[ans.selectedIndex].text == quiz_key[i]) {
+			  ++numCorrect;
+			  mark.innerHTML = '<img src="../../../TTPQuizContent/images/correct.gif">';
+			} else {
+			  mark.innerHTML = '<img src="../../../TTPQuizContent/images/wrong.gif">';
+	}
+	}
+	}
+	var score = new Number( (numCorrect * 100)/ quiz_key.length);
+	document.getElementById('score').innerHTML = 'score: ' + numCorrect + '/' + quiz_key.length + '  (' + score.toFixed(2) + '%)'
+	return false;
+	}
+
+	function quiz_reset() {
+
+	for(var i=0; i < quiz_key.length; i++) {
+		document.getElementById('mark_' + (i+1)).innerHTML = '';
+		document.getElementById('answer_' + (i+1)).selectedIndex = 0;
+		document.getElementById('score').innerHTML = '';
+	  }
+	}
+	
+	function quiz_help() {
+	  alert('quiz_help');
+	}
+
+
+  </script><div style="border-bottom: solid 2px #224E71; height:70px;">
+  <div align="left" style="float:left; width:176px; height:70px;"><img src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" width="176" height="70"></div>
+  <div align="right" style="float:right; width:40%; height:70px; margin-top: -4px; text-align:right;"><img src="../../../TTPQuizContent/images/TTP_generic.png" height="70"></div>
+</div>
+<div style="clear:both;"></div>
+<form method="post" onsubmit="return quiz_grade_all();">
+  <div class="quiz_container">
+    <div id="quiz_header" style="margin-top:5px;margin-bottom:40px;">
+      <div style="float:left;width:80%;">
+        <div id="score"></div>
+        <h1>A6:Electrical/Electronic Systems</h1>
+        <h2>Choose the correct answer</h2>
+      </div>
+      <div style="float:right;"><button id="quiz_cloose" type="button" onclick="javascript:window.close();">Close</button></div>
+      <div style="clear:both;"></div>
+    </div>
+    <div class="questions">
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_1"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_1"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">1.</td>
+            <td width="700px">Technician A says that power must be turned off in the circuit before using an ohmmeter to make a measurement. Technician B says that the ohmmeter applies a small amount of voltage to the circuit to calculate resistance. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_2"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_2"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">2.</td>
+            <td width="700px">What is the LEAST LIKELY problem that could cause a "no communication" message on a scan tool connected to a late-model vehicle?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Electronic control module (ECM) with a short to ground</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Body control module (BCM) with an open internal circuit</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A bolt shorting out the twisted pair network</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A shorted electronic instrument cluster</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_3"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_3"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">3.</td>
+            <td width="700px">Technician A says that worn starter brushes will cause high current draw. Technician B says that battery terminal corrosion will cause higher-than-normal current draw. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_4"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_4"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">4.</td>
+            <td width="700px">During a starter current draw test, the current draw is more than specified, and the cranking speed and battery voltages are less than specified. The cause of this problem may be:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">worn bushings in the starter motor.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">high resistance in the field windings.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">high resistance in the positive battery cable.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a burned solenoid disc and terminals.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_5"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_5"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">5.</td>
+            <td width="700px">The charging system voltage on a vehicle is 16.2 volts. This condition may cause all of the following problems EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">an overcharged battery.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">burned-out electrical components.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">electrolyte gassing in the battery.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">reduced headlight brilliance.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_6"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_6"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">6.</td>
+            <td width="700px">A maintenance-free battery is low on electrolyte. Technician A says a defective voltage regulator may cause this problem. Technician B says a loose alternator belt may cause this problem. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_7"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_7"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">7.</td>
+            <td width="700px">Which of the following problems would most likely cause the stoplights to be inoperative?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Stuck-closed back-up lamp switch</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Incorrect turn signal flasher</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Blown headlight fuse</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Blown taillight fuse</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_8"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_8"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">8.</td>
+            <td width="700px">The turn signal lights operate normally, but the hazard lights are inoperative. The most likely cause of this problem is:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a defective turn signal light flasher.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a defective hazard flasher.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">an open circuit between the fuse and the signal light flasher.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a defective signal light switch.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_9"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_9"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">9.</td>
+            <td width="700px">A vehicle with electronic instrumentation has gauge accuracy problems. What would be the recommended method to diagnose the fault?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Swap the panel with a like-new one.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Replace the suspect sender unit(s).</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Ground the sender wire at the suspect sender unit(s).</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Connect a scan tool and compare display to gauge readings.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_10"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_10"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">10.</td>
+            <td width="700px">While diagnosing a tone generator system on a late-model vehicle, Technician A says that if the device does not work at all, there could be an open in the circuit. Technician B says the tone generator should be checked for operation by running it through the prescribed self-test mode. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_11"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_11"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">11.</td>
+            <td width="700px">All of the following statements about radio antenna diagnosis with an ohmmeter are true EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">continuity should be present between the end of the antenna mast and the center pin on the lead-in wire.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">continuity should be present between the ground shell of the lead-in wire and the antenna mounting hardware.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">no continuity should be present between the center pin on the lead-in wire and the ground shell.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">continuity should be present between the end of the antenna mast and the antenna mounting hardware.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_12"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_12"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">12.</td>
+            <td width="700px">While diagnosing slower-than-normal wiper operation, Technician A says the wiper linkage may be binding. Technician B says there may be excessive resistance in the control circuit. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div id="quiz_footer" style="width:100%; border-top-style:solid; border-top: thick single black;">
+        <div id="quiz_control_tab" style="float:left; width:80%; height:60px;"><button id="quiz_check_btn" type="submit">
+			  Check your work
+			</button><button id="quiz_reset_btn" type="reset" onclick="quiz_reset();">
+			  Reset
+			</button></div>
+      </div>
+    </div>
+  </div>
+</form>
+
+<script src='../../../Scripts/bootstrap.js' defer></script>
+;

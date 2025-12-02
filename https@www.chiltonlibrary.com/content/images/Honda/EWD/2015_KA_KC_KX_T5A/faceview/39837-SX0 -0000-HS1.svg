@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generator: Adobe Illustrator 13.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  --><svg xmlns="http://www.w3.org/2000/svg" xmlns:a="../../../../ns.adobe.com/AdobeSVGViewerExtensions/3.0/default.htm" xmlns:graph="../../../../ns.adobe.com/Graphs/1.0/default.htm" xmlns:i="../../../../ns.adobe.com/AdobeIllustrator/10.0/default.htm" xmlns:mlx="../../../../schemas.honda.com/svg/lc-able/extensions/default.htm" xmlns:x="../../../../ns.adobe.com/Extensibility/1.0/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 38.437 60.547" height="60.547px" i:pageBounds="-54.5 1068.5 1241.5 -227.5" i:rulerOrigin="54.5 227.5" i:viewOrigin="597.3057 488.499" onload="svgfig_onLoad('faceview')" version="1.0" viewBox="0 0 38.437 60.547" width="38.437px" x="0px" xml:space="preserve" y="0px">
+<metadata>
+	<variableSets xmlns="http://ns.adobe.com/Variables/1.0/">
+		<variableSet locked="none" varSetName="binding1">
+			<variables/>
+			<v:sampleDataSets xmlns="http://ns.adobe.com/GenericCustomNamespace/1.0/" xmlns:v="../../../../ns.adobe.com/Variables/1.0/default.htm">
+				</v:sampleDataSets>
+		</variableSet>
+	</variableSets>
+</metadata>
+<switch>
+	
+	<g i:extraneous="self" mlx:gender="male" mlx:type="Coupler">
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#4F008000FFFF" id="_x32_55">
+			<g>
+				<path d="M7.313,56.636c0,1.878,1.521,3.4,3.401,3.4      h17.007c1.879,0,3.402-1.522,3.402-3.4v-1.701h1.701c2.817,0,5.102-2.284,5.102-5.103V5.612h-3.401v6.804h-3.401V0.51H7.313      v11.905H3.911V5.612H0.51v44.221c0,1.353,0.538,2.651,1.495,3.608s2.254,1.494,3.607,1.494h1.701V56.636z" fill="none" i:knockout="Off" stroke="#000000" stroke-width="1.0205"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="7.313" x2="31.124" y1="54.935" y2="54.935"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="26.021" x2="12.415" y1="7.313" y2="7.313"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="31.124" x2="26.021" y1="3.912" y2="3.912"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="26.021" x2="26.021" y1="3.912" y2="17.517"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="12.415" x2="12.415" y1="3.912" y2="17.517"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="7.313" x2="12.415" y1="3.912" y2="3.912"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="7.313" x2="31.124" y1="5.612" y2="5.612"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="7.313" x2="31.124" y1="9.013" y2="9.013"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="12.415" x2="12.415" y1="60.037" y2="54.935"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="14.116" x2="14.116" y1="60.037" y2="54.935"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="24.321" x2="24.321" y1="60.037" y2="54.935"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="26.021" x2="26.021" y1="60.037" y2="54.935"/>
+				<path d="M3.911,48.132c0,1.878,1.523,3.401,3.402,3.401" fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="3.911" x2="3.911" y1="17.517" y2="48.132"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="7.313" x2="31.124" y1="51.534" y2="51.534"/>
+				<path d="M31.124,51.534c1.879,0,3.401-1.523,3.401-3.401" fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="34.525" x2="34.525" y1="48.132" y2="17.517"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="37.927" x2="0.51" y1="17.517" y2="17.517"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="12.415" x2="12.415" y1="48.132" y2="41.329"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="12.415" x2="7.313" y1="41.329" y2="41.329"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="26.021" x2="31.124" y1="41.329" y2="41.329"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="26.021" x2="26.021" y1="48.132" y2="41.329"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="7.313" x2="7.313" y1="41.329" y2="17.517"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="26.021" x2="12.415" y1="48.132" y2="48.132"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="31.124" x2="31.124" y1="17.517" y2="41.329"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="7.313" x2="31.124" y1="17.517" y2="17.517"/>
+				<rect fill="none" height="13.606" i:knockout="Off" stroke="#000000" stroke-width="0.5" width="13.606" x="12.415" y="22.62"/>
+			</g>
+		</g>
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#FFFF4F004F00" id="_x30_">
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_1_" transform="matrix(1 0 0 1 16.9932 46.0063)">2</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_2_" transform="matrix(1 0 0 1 16.5693 32.3989)">1</text>
+			</switch>
+		</g>
+	</g>
+</switch>
+
+<script type="text/javascript" xlink:href="../../scripts/svgfig_faceview.js"/></svg>

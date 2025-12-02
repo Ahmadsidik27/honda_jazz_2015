@@ -1,0 +1,788 @@
+
+
+<head>
+    <meta charset="utf-8" />
+
+    <title>Quiz</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link type="text/css" href="quiz.css" />
+    <link type="text/javascript" href="quiz.js@jsinclver=1.0" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link rel="stylesheet" href="../../../SiteContent/themes/base/jquery-ui.css">
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    <script src='../../../Scripts/Library/Feedback.js' defer></script>
+<script src='../../../Scripts/Library/global-defs.js' defer></script>
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+
+</head>
+
+<script language="javascript" type="text/javascript">
+	
+	var quiz_key = [
+		  'B'
+		,
+		  'B'
+		,
+		  'B'
+		,
+		  'C'
+		,
+		  'D'
+		,
+		  'D'
+		,
+		  'C'
+		,
+		  'B'
+		,
+		  'D'
+		,
+		  'A'
+		,
+		  'B'
+		,
+		  'D'
+		,
+		  'C'
+		,
+		  'C'
+		,
+		  'C'
+		];
+	
+	function quiz_grade_all() {
+	    
+		var numCorrect = 0;
+		
+		for(var i=0; i < quiz_key.length; i++) {
+		  var mark = document.getElementById('mark_' + (i+1));
+		  var ans = document.getElementById('answer_' + (i+1));
+
+		  if(ans != null && ans != 'undefined') {
+
+			if(ans.options[ans.selectedIndex].text == quiz_key[i]) {
+			  ++numCorrect;
+			  mark.innerHTML = '<img src="../../../TTPQuizContent/images/correct.gif">';
+			} else {
+			  mark.innerHTML = '<img src="../../../TTPQuizContent/images/wrong.gif">';
+	}
+	}
+	}
+	var score = new Number( (numCorrect * 100)/ quiz_key.length);
+	document.getElementById('score').innerHTML = 'score: ' + numCorrect + '/' + quiz_key.length + '  (' + score.toFixed(2) + '%)'
+	return false;
+	}
+
+	function quiz_reset() {
+
+	for(var i=0; i < quiz_key.length; i++) {
+		document.getElementById('mark_' + (i+1)).innerHTML = '';
+		document.getElementById('answer_' + (i+1)).selectedIndex = 0;
+		document.getElementById('score').innerHTML = '';
+	  }
+	}
+	
+	function quiz_help() {
+	  alert('quiz_help');
+	}
+
+
+  </script><div style="border-bottom: solid 2px #224E71; height:70px;">
+  <div align="left" style="float:left; width:176px; height:70px;"><img src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" width="176" height="70"></div>
+  <div align="right" style="float:right; width:40%; height:70px; margin-top: -4px; text-align:right;"><img src="../../../TTPQuizContent/images/TTP_generic.png" height="70"></div>
+</div>
+<div style="clear:both;"></div>
+<form method="post" onsubmit="return quiz_grade_all();">
+  <div class="quiz_container">
+    <div id="quiz_header" style="margin-top:5px;margin-bottom:40px;">
+      <div style="float:left;width:80%;">
+        <div id="score"></div>
+        <h1>A8:Engine Performance</h1>
+        <h2>Choose the correct answer</h2>
+      </div>
+      <div style="float:right;"><button id="quiz_cloose" type="button" onclick="javascript:window.close();">Close</button></div>
+      <div style="clear:both;"></div>
+    </div>
+    <div class="questions">
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_1"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_1"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">1.</td>
+            <td width="700px">Technician A says that the first step of any diagnostic procedure is to check for diagnostic trouble codes (DTCs). Technician B says that the customer complaint should be verified before performing any diagnostic procedures. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_2"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_2"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">2.</td>
+            <td width="700px">The LEAST LIKELY test performed with an emissions analyzer is:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">cylinder head gasket leak.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">O2 sensor waveform analysis.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">cylinder misfire.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">inspection and maintenance program exhaust analysis.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_3"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_3"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">3.</td>
+            <td width="700px">When performing a starter current draw test, high current draw can be caused by all of the following EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">high resistance.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">overcharged battery.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">engine problems.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">shorted field coils in the starter.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_4"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_4"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">4.</td>
+            <td width="700px">Technician A says the ignition module may control ignition coil dwell time on some ignition systems. Technician B says the ignition module may control ignition coil current flow on some ignition systems. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_5"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_5"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">5.</td>
+            <td width="700px">The ignition module uses the digital signal received from the PCM for:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">rpm input.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Hall effect timing.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">cylinder 1 signal.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">computed timing signal.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_6"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_6"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">6.</td>
+            <td width="700px">When installing and timing the distributor, Technician A says the engine must be timed referencing TDC on the specified cylinder's exhaust stroke. Technician B says if the engine is timed on the compression stroke, the distributor will be 180 degrees off. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_7"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_7"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">7.</td>
+            <td width="700px">The vanes on a turbocharger compressor wheel are severely pitted. The cause of this problem could be:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">partially seized turbocharger bearings.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">excessive turbocharger shaft end play.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a leak in the air intake system.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">an overheated turbocharger.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_8"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_8"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">8.</td>
+            <td width="700px">A carbureted vehicle has a tip-in hesitation when warm. Which of these should be checked first?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Stuck-open choke</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Accelerator pump</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Fuel filter</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Fuel return line</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_9"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_9"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">9.</td>
+            <td width="700px">The LEAST LIKELY cause of poor fuel mileage on a vehicle with EFI is:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">high fuel pressure.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">disconnected regulator vacuum hose.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">partially plugged exhaust.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">low fuel pressure.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_10"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_10"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">10.</td>
+            <td width="700px">Technician A says that when vacuum is applied to the exhaust gas recirculation (EGR) valve with the engine idling, the EGR valve should open and idle should become erratic. Technician B says that a diagnosis of the EGR valve should not be done with the engine idling. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_11"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_11"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">11.</td>
+            <td width="700px">The customer complains of sluggish performance and poor fuel economy. The vehicle has a DTC for O2 voltage low/lean exhaust and has high CO exhaust emissions. The O2 sensor is tested separately and is functioning properly. Technician A says the fuel injectors may be leaking. Technician B says secondary air may be diverted upstream after closed-loop status. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_12"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_12"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">12.</td>
+            <td width="700px">Technician A says an air-injection system directs air pump output to the catalytic converter during engine warmup and switches air to the exhaust manifold during closed-loop operation. Technician B says air injection will have no effect on tailpipe oxygen readings. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_13"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_13"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">13.</td>
+            <td width="700px">All of the following statements about PCM inputs are true EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">digital voltmeters/ohmmeters may be used for diagnosis.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">some inputs, but not all, are very low voltage.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">with practice, an experienced technician can use an analog meter.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">the O2 sensor produces very low voltage.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_14"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_14"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">14.</td>
+            <td width="700px">Technician A says a MAP sensor should be able to hold vacuum during a test. Technician B says some MAP sensors produce an analog voltage signal while others produce a digital square wave signal. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_15"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_15"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">15.</td>
+            <td width="700px">Technician A says to use a scan tool to verify coolant temperature sensor input and related DTCs. Technician B says a coolant temperature sensor input is used to help determine loop status. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div id="quiz_footer" style="width:100%; border-top-style:solid; border-top: thick single black;">
+        <div id="quiz_control_tab" style="float:left; width:80%; height:60px;"><button id="quiz_check_btn" type="submit">
+			  Check your work
+			</button><button id="quiz_reset_btn" type="reset" onclick="quiz_reset();">
+			  Reset
+			</button></div>
+      </div>
+    </div>
+  </div>
+</form>
+
+<script src='../../../Scripts/bootstrap.js' defer></script>
+;

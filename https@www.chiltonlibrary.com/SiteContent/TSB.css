@@ -1,0 +1,112 @@
+﻿/*********************************************
+*           TSB Styles
+***********************************************/
+/*
+* accent06: gold: #f2981d;
+* accent03: green: #9bca43;
+* secondary02: blue: #2e9cd4;
+* secondary03: charcoal: #575757;
+*/
+
+.container {
+    padding: 4px;
+}
+
+.border {
+    color: #575757;
+    border-style: solid;
+}
+
+/*striping and highlighting*/
+.tsbFill {
+    background-color: #dfdfdf;
+}
+
+.tsbHighlight > [class*="col-"] {
+    line-height: 2.5em;
+}
+
+.tsbHighlight {
+    color: #3f3f3f;
+}
+
+    .tsbHighlight:hover {
+        background-color: #575757;
+        color: #ffffff;
+        cursor: pointer;
+    }
+
+
+        .tsbHighlight:hover .visible {
+            visibility: visible;
+        }
+
+
+        .tsbHighlight:hover .visible-sm {
+            display: inline;
+        }
+
+/* for check buttons */
+.form-group input[type="checkbox"] {
+    display: none;
+}
+
+    .form-group input[type="checkbox"] + .btn-group > label span:first-child {
+        display: none;
+    }
+
+    .form-group input[type="checkbox"] + .btn-group > label span:last-child {
+        display: inline-block;
+    }
+
+    .form-group input[type="checkbox"]:checked + .btn-group > label span:first-child {
+        display: inline-block;
+    }
+
+    .form-group input[type="checkbox"]:checked + .btn-group > label span:last-child {
+        display: none;
+    }
+
+@media only screen and (max-device-width: 1000px) {
+    .tsb-no-display {
+        display: none;
+    }
+}
+
+@media only screen and (min-device-width:1000px) {
+    .tsb-invisible {
+        visibility: hidden;
+    }
+}
+
+/*@media only screen and (min-device-width: 1000px) {
+    .box-styling {
+        color: #575757;
+        border-style: solid;
+        background-color: #2e9cd4;
+    }
+}
+
+.btn-secondary06 {
+    background-color: #575757;
+    color: #dfdfdf;
+}
+
+.table-row > [class*="col-"].custom {
+    height: 100%;
+}
+
+.table-row-left {
+    text-align: left;
+}
+
+.row.table-row {
+    display: table;
+    width: 100%;
+    margin: 0 auto;
+}
+
+    .row.table-row > [class*="col-"] {
+        float: none;
+        display: table-cell;
+    }*/

@@ -1,0 +1,51 @@
+
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Chilton Repair Content - </title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="../../SiteContent/themes/base/jquery-ui.css">
+    <script src="../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../Scripts/common.js' defer></script>
+<script src='../../Scripts/keyboardNav.js' defer></script>
+
+    <script src="../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../Scripts/knockout.CustomBindings.js"></script>
+
+    <link href="../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../SiteContent/Common.css" rel="stylesheet"/>
+
+    <script src='../../Scripts/modernizr-custom.js' defer></script>
+
+    <script src='../../Scripts/Library/Feedback.js' defer></script>
+<script src='../../Scripts/Library/global-defs.js' defer></script>
+
+    <link href="../../SiteContent/media.css" rel="stylesheet"/>
+
+</head>
+<body style="padding-top: 10; padding-right: 10">
+    <div class="PrintPop" align="center">
+        <small><a href="javascript:window.print()" class="hidden-print" title="Print this code">[Click here to print
+            this window]&nbsp;<i style="font-size: 18px; color: #555" class="fas fa-print"></i></a></small>
+    </div>
+    <br />
+    
+    <div class="panel panel-default hidden-print" align="center">
+        <div onclick="self.close()" type="button" class="btn btn-default clickable">
+            Close</div>
+    </div>
+</body>
+</html>

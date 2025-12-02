@@ -1,0 +1,788 @@
+
+
+<head>
+    <meta charset="utf-8" />
+
+    <title>Quiz</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link type="text/css" href="quiz.css" />
+    <link type="text/javascript" href="quiz.js@jsinclver=1.0" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link rel="stylesheet" href="../../../SiteContent/themes/base/jquery-ui.css">
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    <script src='../../../Scripts/Library/Feedback.js' defer></script>
+<script src='../../../Scripts/Library/global-defs.js' defer></script>
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+
+</head>
+
+<script language="javascript" type="text/javascript">
+	
+	var quiz_key = [
+		  'B'
+		,
+		  'C'
+		,
+		  'B'
+		,
+		  'A'
+		,
+		  'C'
+		,
+		  'D'
+		,
+		  'C'
+		,
+		  'C'
+		,
+		  'A'
+		,
+		  'D'
+		,
+		  'A'
+		,
+		  'B'
+		,
+		  'C'
+		,
+		  'B'
+		,
+		  'C'
+		];
+	
+	function quiz_grade_all() {
+	    
+		var numCorrect = 0;
+		
+		for(var i=0; i < quiz_key.length; i++) {
+		  var mark = document.getElementById('mark_' + (i+1));
+		  var ans = document.getElementById('answer_' + (i+1));
+
+		  if(ans != null && ans != 'undefined') {
+
+			if(ans.options[ans.selectedIndex].text == quiz_key[i]) {
+			  ++numCorrect;
+			  mark.innerHTML = '<img src="../../../TTPQuizContent/images/correct.gif">';
+			} else {
+			  mark.innerHTML = '<img src="../../../TTPQuizContent/images/wrong.gif">';
+	}
+	}
+	}
+	var score = new Number( (numCorrect * 100)/ quiz_key.length);
+	document.getElementById('score').innerHTML = 'score: ' + numCorrect + '/' + quiz_key.length + '  (' + score.toFixed(2) + '%)'
+	return false;
+	}
+
+	function quiz_reset() {
+
+	for(var i=0; i < quiz_key.length; i++) {
+		document.getElementById('mark_' + (i+1)).innerHTML = '';
+		document.getElementById('answer_' + (i+1)).selectedIndex = 0;
+		document.getElementById('score').innerHTML = '';
+	  }
+	}
+	
+	function quiz_help() {
+	  alert('quiz_help');
+	}
+
+
+  </script><div style="border-bottom: solid 2px #224E71; height:70px;">
+  <div align="left" style="float:left; width:176px; height:70px;"><img src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" width="176" height="70"></div>
+  <div align="right" style="float:right; width:40%; height:70px; margin-top: -4px; text-align:right;"><img src="../../../TTPQuizContent/images/TTP_generic.png" height="70"></div>
+</div>
+<div style="clear:both;"></div>
+<form method="post" onsubmit="return quiz_grade_all();">
+  <div class="quiz_container">
+    <div id="quiz_header" style="margin-top:5px;margin-bottom:40px;">
+      <div style="float:left;width:80%;">
+        <div id="score"></div>
+        <h1>A4:Suspension and Steering</h1>
+        <h2>Choose the correct answer</h2>
+      </div>
+      <div style="float:right;"><button id="quiz_cloose" type="button" onclick="javascript:window.close();">Close</button></div>
+      <div style="clear:both;"></div>
+    </div>
+    <div class="questions">
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_1"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_1"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">1.</td>
+            <td width="700px">To remove the power steering pump, which procedure should be done first?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Remove the Pitman arm.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Loosen the belt tensioner bolt.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Disconnect the power steering return hose and drain as much fluid as possible; cap all lines.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Remove the power steering pulley.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_2"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_2"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">2.</td>
+            <td width="700px">During rack-and-pinion steering gear service, Technician A says the inner tie-rod ends should be replaced if they are worn excessively. Technician B says the rack gear must be held while loosening the inner tie-rod ends. Who is right?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_3"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_3"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">3.</td>
+            <td width="700px">The steering wheel air bag is being replaced on a vehicle with tilt wheel. All of the following precautions should be observed EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Always disable the air bag system before servicing an air bag.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Always test the air bag by bringing battery power directly to the air bag.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">When placing an air bag down on a workbench, face the trim cover up.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Discarded air bags must be deployed following manufacturer procedure.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_4"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_4"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">4.</td>
+            <td width="700px">A vehicle has excessive body sway while cornering. All of the following defects could be the cause of the problem EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a worn strut rod bushing.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a weak stabilizer bar.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a worn stabilizer bar bushing.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a broken stabilizer link.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_5"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_5"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">5.</td>
+            <td width="700px">On a torsion bar front suspension system, the ride height is below specifications on the right front side of the chassis. The ride height is satisfactory on the left front side of the chassis. Technician A says check for a weak or broken torsion bar on the right side. Technician B says the right front torsion bar anchor bolt may need adjusting. Who is right?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_6"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_6"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">6.</td>
+            <td width="700px">When unloading the ball joints on a front suspension with the coil spring located between the lower control arm and the frame:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a safety stand must be placed under the chassis.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">the shock absorber must be disconnected.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">disconnect the sway bar link bushings.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a safety stand must be placed under the lower control arm.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_7"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_7"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">7.</td>
+            <td width="700px">While discussing air shock absorbers, Technician A says that some air shock absorbers can be pressurized with a shop air hose. Technician B says if a shock absorber slowly loses its air pressure, shock absorber replacement may be necessary. Who is right?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_8"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_8"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">8.</td>
+            <td width="700px">During an alignment check of a vehicle with air suspension at all four wheels, the right front height measurement is found to be 0.625 inch (15.9 mm) higher than the left front. Technician A says the height sensor may be disconnected. Technician B says the height sensor adjustment could have slipped. Who is right?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_9"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_9"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">9.</td>
+            <td width="700px">Front wheel bearings are being serviced on a rear-wheel-drive vehicle, and there are metal flakes near the bearing rollers of the outer bearing only. Technician A says the outer bearing and race must be replaced and the other bearings should be cleaned, inspected, and packed with the proper grease. Technician B says all of the bearings on the front wheels should be replaced if one is bad because they have had the same amount of wear. Who is right?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_10"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_10"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">10.</td>
+            <td width="700px">Technician A says front wheel setback is usually caused by worn suspension components. Technician B says a slight front wheel setback causes steering pull. Who is right?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_11"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_11"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">11.</td>
+            <td width="700px">A vehicle with a front suspension cradle and strut type suspension has a 2 degree side-to-side camber difference. Which of these is Most-Likely the cause?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Incorrectly positioned cradle</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Worn steering rack bushings</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Loose wheel bearings</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Sagged front springs</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_12"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_12"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">12.</td>
+            <td width="700px">All of the following statements about front wheel toe adjustment are true EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">The front wheels must be in the straight-ahead position when measuring front wheel toe.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">The front wheel toe should be adjusted before the caster angle on the front suspension.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">After the toe adjustment, the steering wheel must be centered with the front wheels straight ahead.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">While adjusting front wheel toe, a tie-rod sleeve rotating tool is used to turn the tie-rod sleeves.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_13"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_13"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">13.</td>
+            <td width="700px">All of the following statements about tire inflation are true EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Overinflation causes excessive wear on the center of the tread.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Underinflation causes excessive wear on both edges of the tread.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Tire pressure should be adjusted when the tires are hot.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Underinflation may cause tire and/or wheel damage.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_14"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_14"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">14.</td>
+            <td width="700px">Front wheel shimmy may be caused by:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">excessive toe-out.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a broken tire cord.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">excessive front wheel setback.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">excessive positive camber.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_15"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_15"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">15.</td>
+            <td width="700px">A vehicle shakes and sways side to side at low speeds. Technician A says a defective tire could cause this. Technician B says this problem may be caused by a bent rear wheel. Who is right?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div id="quiz_footer" style="width:100%; border-top-style:solid; border-top: thick single black;">
+        <div id="quiz_control_tab" style="float:left; width:80%; height:60px;"><button id="quiz_check_btn" type="submit">
+			  Check your work
+			</button><button id="quiz_reset_btn" type="reset" onclick="quiz_reset();">
+			  Reset
+			</button></div>
+      </div>
+    </div>
+  </div>
+</form>
+
+<script src='../../../Scripts/bootstrap.js' defer></script>
+;

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chilton Library - Simple View</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: #222; }
+    .container { display: flex; height: 100vh; }
+    .sidebar { width: 280px; border-right: 1px solid #ddd; padding: 20px; overflow-y: auto; background: #f8f8f8; }
+    .main { flex: 1; padding: 36px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; }
+    .logo { max-width: 400px; margin-bottom: 30px; }
+    h1 { font-size: 18px; margin: 0 0 6px 0; }
+    small { color: #666; }
+    ul.navlist { list-style: none; padding-left: 0; margin-top: 24px; }
+    ul.navlist li { padding: 6px 0; border-bottom: 1px dashed rgba(0,0,0,0.03); }
+    a.view-full { margin-top: 20px; display: inline-block; color: #0066cc; text-decoration: none; }
+    .usage { max-width: 700px; line-height: 1.5; color: #333; }
+    .smallbuttons { position: absolute; top: 10px; right: 10px; }
+    .smallbuttons a { padding: 6px 10px; border: 1px solid #ddd; background: #fff; color: #333; border-radius: 3px; text-decoration: none; margin-left: 6px; }
+  </style>
+</head>
+<body>
+  <!-- Small buttons removed to keep the simple view consistent and avoid accidental navigation
+       to the full site or root. -->
+  <div class="container">
+    <aside class="sidebar">
+      <h1>Contents</h1>
+      <small>Pilih area untuk melihat konten</small>
+      <ul class="navlist">
+        <li><a href="Repair/Index/130058.htm">Repair</a></li>
+        <li><a href="Maintenance/Index/130058.htm">Maintenance</a></li>
+        <li><a href="TSB/Index/130058.htm">Bulletins / Recalls</a></li>
+        <li><a href="Home/Index/130058.htm">Home</a></li>
+        <li><a href="TTPQuiz">ASE Test Quizzes</a></li>
+        <li><a href="../Help/Chilton%20Library%20Help.htm">Help</a></li>
+      </ul>
+    </aside>
+    <div class="main">
+      <img src="../SiteContent/Library/CHILTON_Librarylogo.png" class="logo" alt="Chilton Library logo"/>
+      <div class="usage">
+        <h1>Usage</h1>
+        <ul>
+          <li>Please select appropriate information from the list at the left if you will change the document type.</li>
+          <li>Please select contents you will require from the menu at left side.</li>
+        </ul>
+      </div>
+      <!-- Removed 'View the full Chilton site' to keep the simple view consistent. -->
+    </div>
+  </div>
+</body>
+</html>

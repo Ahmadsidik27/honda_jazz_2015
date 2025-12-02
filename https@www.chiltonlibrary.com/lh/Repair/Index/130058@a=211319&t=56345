@@ -1,0 +1,2956 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;k98e9RSVtfrvmP18bzKvKfFYB6zO0IlUCezeSinmk7Q2KBYdntWqW9-qPhrUZf5uCeucz4gJCxRX43JDQZz1XFMWm-jcY7uVHskJ8ZwEW0w1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB02P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211319&t=55565" style="white-space: normal !important">
+                                            Wiring Diagrams
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211319&t=56342" style="white-space: normal !important">
+                                            Engine Performance &amp; Emission Controls
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211319&t=56344" style="white-space: normal !important">
+                                            ECM/PCM
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211319&t=56345" style="white-space: normal !important">
+                                            PCM Connector for Inputs and Outputs
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="PCM Connector for Inputs and Outputs" data-url="130058@a=211319&t=56345">
+                                    PCM Connector for Inputs and Outputs
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c211319_257c56345"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>PCM Connector for Inputs and Outputs</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>PCM Connector for Inputs and Outputs</h6>
+        <p class="bodyText">PCM Connector for Inputs and Outputs</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Connector Index</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=56345">PCM Connector A (51P)</a></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=56345">PCM Connector B (51P)</a></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=56345">PCM Connector C (51P)</a></p>
+						 
+					</td>
+          </tr>
+        </table>
+        <h6><a style="color:black;" name="/ipas-service-manual/connector-view[0]/figure[0]"></a></h6>
+        <p class="bodyText">PCM Inputs and Outputs at PCM Connector A (□) (51P) </p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/EWD/E000563_enu/563_4.0_enu_13311334_4.0_disp.gif" name="563_4.0_enu_13311334_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X563_4.0_enu_13311334_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/EWD/E000563_enu/563_4.0_enu_13311334_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Terminal number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Terminal name</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Description</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">F-CAN_L (CAN COMMUNICATION SIGNAL LOW)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sends and receives communication signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">F-CAN_H (CAN COMMUNICATION SIGNAL HIGH)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sends and receives communication signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FI MAIN RLY CL- (PGM-FI MAIN RELAY 1)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives PGM-FI main relay 1</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">IG1 FUEL PUMP (IGNITION SIGNAL)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects ignition signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">5</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FI MAIN RLY OUT (POWER SOURCE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Power source for PCM</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">6</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJ RLY OUT (INJECTOR POWER SOURCE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Power source for PCM (injector driver)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">7</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJ RLY OUT (INJECTOR POWER SOURCE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Power source for PCM (injector driver)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">8</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">9<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">CLUTCH SW(SHIFT UP) (CLUTCH PEDAL POSITION SWITCH C)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects clutch pedal position switch C signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">9<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ATP-R (TRANSMISSION RANGE SWITCH R POSITION)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission range switch R position signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">10<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">CLUTCH SW(SA) (CLUTCH PEDAL POSITION SWITCH A)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects clutch pedal position switch A signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">10<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ATP-P (TRANSMISSION RANGE SWITCH P POSITION)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission range switch P position signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">11<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">IG1 MISS SOL (POWER SOURCE FOR SOLENOID VALVES)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Power source for solenoid valves</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">12<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SHIFT LOCK SOL (SHIFT LOCK SOLENOID)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives shift lock solenoid</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">13</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">A/C MG CLUTCH RLY CL- (A/C COMPRESSOR CLUTCH RELAY)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives A/C compressor clutch relay</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">14</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FUEL PUMP RLY CL- (IMMOBILIZER FUEL PUMP RELAY)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives PGM-FI main relay 2</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">15</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJ RLY CL- (INJECTOR DRIVER RELAY)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives injector relay</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">16</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">17<sup>*3</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VSV (EVAPORATIVE EMISSION (EVAP) CANISTER VENT SHUT VALVE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives EVAP canister vent shut valve</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">18</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">19</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">DBW RLY CL- (ELECTRONIC THROTTLE CONTROL SYSTEM (ETCS) CONTROL RELAY)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives electronic throttle control system (ETCS) control relay</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">20<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">CLUTCH SW(I/S) (CLUTCH PEDAL POSITION SWITCH D)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects clutch pedal position switch D signal</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: M/T</p>
+        <p class="bodyText">*2: CVT</p>
+        <p class="bodyText">*3: USA and Canada models</p>
+        <p class="bodyText">*4: With paddle shifter</p>
+        <p class="bodyText">*5: With navigation and/or with moonroof</p>
+        <p class="bodyText">*6: With keyless access system</p>
+        <p class="bodyText">*7: With A/C</p>
+        <p class="bodyText">*8: With manual A/C</p>
+        <p class="bodyText">*9: USA and Canada models M/T</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Terminal number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Terminal name</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Description</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">20<sup>*4</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PADDLE SW DOWN (PADDLE SHIFTER - (DOWNSHIFT SWITCH))</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects paddle shifter - (downshift switch) signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">21</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">S-NET (SERIAL COMMUNICATION FOR IMMOBILIZER)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sends and receives communication signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">22</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FAN LO SIGNAL (RADIATOR FAN CONTROL)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives radiator fan relay</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">23</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FAN HI SIGNAL (RADIATOR FAN CONTROL)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives A/C condenser fan relay</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">24</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">BKSWNC (BRAKE PEDAL POSITION SWITCH)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects brake pedal position switch signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">25<sup>*5</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VSP (VEHICLE SPEED SIGNAL OUTPUT)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sends vehicle speed signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">26</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">LIN(BATT SENSOR) (LOCAL INTERCONNECT NETWORK)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sends and receives communication signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">27</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">28</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">29</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">30</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SG4 (SENSOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor ground</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">31</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VCC4 (SENSOR VOLTAGE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Provides sensor reference voltage</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">32</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">33<sup>*6</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ST CUT RLY1 CL- (STARTER CUT RELAY 1)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives starter cut relay 1</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">34<sup>*6</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ST CUT RLY2 CL- (STARTER CUT RELAY 2)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives starter cut relay 2</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">35</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">36</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">37</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">STOP LT (BRAKE PEDAL POSITION SWITCH)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects brake pedal position switch signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">38</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">APS2 (ACCELERATOR PEDAL POSITION (APP) SENSOR B)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects APP sensor B signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">39</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SG5 (SENSOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor ground</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">40</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VCC5 (SENSOR VOLTAGE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Provides sensor reference voltage</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">41<sup>*7</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PD SENSOR (A/C PRESSURE SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects A/C pressure sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">42<sup>*8</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">TEVA (EVAPORATOR TEMPERATURE SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects evaporator temperature sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">43</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">TW2 SENSOR (ENGINE COOLANT TEMPERATURE (ECT) SENSOR 2)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects ECT sensor 2 signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">44</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">45</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">APS1 (ACCELERATOR PEDAL POSITION (APP) SENSOR A)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects APP sensor A signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">46</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">47<sup>*6</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">START DIAG (STARTER SIGNAL LOAD)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects starter cut relay signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">48</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SCS (SERVICE CHECK SIGNAL)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects service check signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">49<sup>*4</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PADDLE SW UP (PADDLE SHIFTER + (UPSHIFT SWITCH))</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects paddle shifter + (upshift switch) signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">50<sup>*9</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">CLUTCH SW(CRUISE) (CLUTCH PEDAL POSITION SWITCH B)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects clutch pedal position switch B signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">51<sup>*6</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">STS (STARTER SWITCH SIGNAL)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects starter switch signal</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: M/T</p>
+        <p class="bodyText">*2: CVT</p>
+        <p class="bodyText">*3: USA and Canada models</p>
+        <p class="bodyText">*4: With paddle shifter</p>
+        <p class="bodyText">*5: With navigation and/or with moonroof</p>
+        <p class="bodyText">*6: With keyless access system</p>
+        <p class="bodyText">*7: With A/C</p>
+        <p class="bodyText">*8: With manual A/C</p>
+        <p class="bodyText">*9: USA and Canada models M/T</p>
+        <h6><a style="color:black;" name="/ipas-service-manual/connector-view[0]/figure[1]"></a></h6>
+        <p class="bodyText">PCM Inputs and Outputs at PCM Connector B (△) (51P) </p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/EWD/E000563_enu/563_4.0_enu_13311335_4.0_disp.gif" name="563_4.0_enu_13311335_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X563_4.0_enu_13311335_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/EWD/E000563_enu/563_4.0_enu_13311335_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Terminal number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Terminal name</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Description</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJH1 (No. 1 INJECTOR +)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 1 injector</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJL1 (No. 1 INJECTOR -)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 1 injector</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJH4 (No. 4 INJECTOR +)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 4 injector</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJL4 (No. 4 INJECTOR -)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 4 injector</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">5</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJH2 (No. 2 INJECTOR +)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 2 injector</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">6</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJL2 (No. 2 INJECTOR -)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 2 injector</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">7</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJH3 (No. 3 INJECTOR +)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 3 injector</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">8</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJL3 (No. 3 INJECTOR -)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 3 injector</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">9</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJ GND1 (INJECTOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ground for PCM (injector driver)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">10</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INJ GND2 (INJECTOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ground for PCM (injector driver)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">11</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PG3 (POWER GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ground for PCM</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">12</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">LG (LOGIC GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ground for PCM</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">13<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">LCCLS (CVT LOCK-UP CLUTCH CONTROL SOLENOID VALVE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives CVT lock-up clutch control solenoid valve</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">14<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">CPCLS (CVT CLUTCH PRESSURE CONTROL SOLENOID VALVE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives CVT clutch pressure control solenoid valve</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">15</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PCS (EVAPORATIVE EMISSION (EVAP) CANISTER PURGE VALVE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives EVAP canister purge valve</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">16</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">17</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">18</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VTS (ROCKER ARM OIL CONTROL SOLENOID)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives rocker arm oil control solenoid</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">19</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">20</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">21<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VTM (ROCKER ARM OIL PRESSURE SWITCH)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects rocker arm oil pressure switch signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">22</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">23</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">24</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">IGN01 (No. 1 IGNITION COIL PULSE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 1 ignition coil</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">25</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">IGN02 (No. 2 IGNITION COIL PULSE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 2 ignition coil</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">26</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">IGN03 (No. 3 IGNITION COIL PULSE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 3 ignition coil</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">27</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">IGN04 (No. 4 IGNITION COIL PULSE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives No. 4 ignition coil</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">28</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">29</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">30</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">TDCAM (CAMSHAFT POSITION (CMP) SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects CMP sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">31</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">32</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VGP (MASS AIR FLOW (MAF) SENSOR +SIDE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects MAF sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">33</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VGM (MASS AIR FLOW (MAF) SENSOR -SIDE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ground for MAF sensor</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">34</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">OPSEN (ROCKER ARM OIL PRESSURE SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects rocker arm oil pressure sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">35</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">36</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">37</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">38</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">CRKN (CRANKSHAFT POSITION (CKP) SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects CKP sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">39</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">40</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">41</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">42</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">INTA (INTAKE AIR TEMPERATURE (IAT) SENSOR 2)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects IAT sensor 2 signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">43<sup>*3</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PTANK (FUEL TANK PRESSURE (FTP) SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects FTP sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">44</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">45</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">46</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">THL1 (THROTTLE POSITION (TP) SENSOR A)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects TP sensor A signal</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: CVT</p>
+        <p class="bodyText">*2: USA and Canada models or Mexico models CVT</p>
+        <p class="bodyText">*3: USA and Canada models</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Terminal number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Terminal name</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Description</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">47</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">THL2 (THROTTLE POSITION (TP) SENSOR B)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects TP sensor B signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">48</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VCC3 (SENSOR VOLTAGE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Provides sensor reference voltage</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">49</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SG3 (SENSOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor ground</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">50</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">TW (ENGINE COOLANT TEMPERATURE (ECT) SENSOR 1)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects ECT sensor 1 signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">51</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">TA (INTAKE AIR TEMPERATURE (IAT) SENSOR 1)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects IAT sensor 1 signal</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: CVT</p>
+        <p class="bodyText">*2: USA and Canada models or Mexico models CVT</p>
+        <p class="bodyText">*3: USA and Canada models</p>
+        <h6><a style="color:black;" name="/ipas-service-manual/connector-view[0]/figure[2]"></a></h6>
+        <p class="bodyText">PCM Inputs and Outputs at PCM Connector C (○) (51P)</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/EWD/E000563_enu/563_4.0_enu_13311336_4.0_disp.gif" name="563_4.0_enu_13311336_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X563_4.0_enu_13311336_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/EWD/E000563_enu/563_4.0_enu_13311336_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Terminal number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Terminal name</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Description</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PG2 (POWER GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ground for PCM</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VBDBW (IGNITION SIGNAL ETCS)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects ignition signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">E-EGR (EXHAUST GAS RECIRCULATION (EGR) VALVE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives EGR valve</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">5<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">DRLS (CVT DRIVE PULLEY PRESSURE CONTROL SOLENOID VALVE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives CVT drive pulley pressure control solenoid valve</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">6</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VTC (VTC OIL CONTROL SOLENOID VALVE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives VTC oil control solenoid valve</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">7</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">AFHT (AIR FUEL RATIO (A/F) SENSOR (SENSOR 1) HEATER CONTROL)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives A/F sensor (sensor 1) heater</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">8</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PG2 (POWER GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ground for PCM</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">9</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SO2HT (SECONDARY HEATED OXYGEN SENSOR (SECONDARY HO2S) (SENSOR 2) HEATER)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives secondary HO2S (sensor 2) heater</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">10<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">DNLS (CVT DRIVEN PULLEY PRESSURE CONTROL SOLENOID VALVE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives CVT driven pulley pressure control solenoid valve</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">11</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">MTR1 (THROTTLE ACTUATOR -SIDE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ground for throttle actuator</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">12</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">MTR2 (THROTTLE ACTUATOR +SIDE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives throttle actuator</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">13</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">HPUMP H (HIGH PRESSURE FUEL PUMP +)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives fuel control solenoid (build into high pressure fuel pump)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">14</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">HPUMP L (HIGH PRESSURE FUEL PUMP -)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives fuel control solenoid (build into high pressure fuel pump)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">15</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">16</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">17</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">18</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">19<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SOL B (SHIFT SOLENOID VALVE B)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives shift solenoid valve B</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">20</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">21<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">NDR DD (CVT DRIVE PULLEY SPEED SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects CVT drive pulley speed sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">22</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: CVT</p>
+        <p class="bodyText">*2: M/T</p>
+        <p class="bodyText">*3: Without paddle shifter</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Terminal number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Terminal name</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Description</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">23<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">RVS LCK (REVERSE LOCKOUT SOLENOID)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Drives reverse lockout solenoid</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">23<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ATP-RVS (TRANSMISSION RANGE SWITCH RVS POSITION)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission range switch RVS position signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">24<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ATP-N (TRANSMISSION RANGE SWITCH N POSITION)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission range switch N position signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">25<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ATP-D (TRANSMISSION RANGE SWITCH D POSITION)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission range switch D position signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">26<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ATP-FWD (TRANSMISSION RANGE SWITCH FWD POSITION)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission range switch FWD position signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">27</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">28</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SG7 (SENSOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor ground</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">29</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">KS (KNOCK SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects knock sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">30</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VCC2 (SENSOR VOLTAGE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Provides sensor reference voltage</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">31</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SG2 (SENSOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor ground</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">32<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VEL DD (CVT SPEED SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects CVT speed sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">33<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">NC (OUTPUT SHAFT (COUNTERSHAFT) SPEED SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects output shaft (countershaft) speed sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">33<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">NT (TORQUE CONVERTER TURBINE SPEED SENSOR SIGNAL)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects torque converter turbine speed sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">34</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">35</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">36</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">37<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">TATF (ATF TEMPERATURE SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission fluid temperature sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">38</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SO2 (SECONDARY HEATED OXYGEN SENSOR (SECONDARY HO2S) (SENSOR 2))</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects secondary HO2S (sensor 2) signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">39</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SO2SG (SECONDARY HEATED OXYGEN SENSOR (SECONDARY HO2S (SENSOR 2)) SENSOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor ground for secondary HO2S (sensor 2)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">40</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">EGRL (EXHAUST GAS RECIRCULATION (EGR) VALVE POSITION SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects EGR valve position sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">41</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VCC1 (SENSOR VOLTAGE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Provides sensor reference voltage</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">42</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SG1 (SENSOR GROUND)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor ground</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">43<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ATP-S (TRANSMISSION RANGE SWITCH S POSITION)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission range switch S position signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">44<sup>*3</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ATP-L (TRANSMISSION RANGE SWITCH L POSITION)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects transmission range switch L position signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">45</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PB (MANIFOLD ABSOLUTE PRESSURE (MAP) SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects MAP sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">46</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PF (FUEL PRESSURE SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects fuel rail pressure sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">47</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">AFS- (AIR FUEL RATIO (A/F) SENSOR (SENSOR 1) -SIDE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects A/F sensor (sensor 1) signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">48</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">AFS+ (AIR FUEL RATIO (A/F) SENSOR (SENSOR 1) +SIDE)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects A/F sensor (sensor 1) signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">49<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PDN (CVT DRIVEN PULLEY PRESSURE SENSOR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detects CVT driven pulley pressure sensor signal</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">50</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">51</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: CVT</p>
+        <p class="bodyText">*2: M/T</p>
+        <p class="bodyText">*3: Without paddle shifter</p>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 56345,
+            ArticleId: 211319,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

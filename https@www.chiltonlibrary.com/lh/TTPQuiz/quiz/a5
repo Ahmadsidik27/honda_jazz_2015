@@ -1,0 +1,653 @@
+
+
+<head>
+    <meta charset="utf-8" />
+
+    <title>Quiz</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link type="text/css" href="quiz.css" />
+    <link type="text/javascript" href="quiz.js@jsinclver=1.0" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link rel="stylesheet" href="../../../SiteContent/themes/base/jquery-ui.css">
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    <script src='../../../Scripts/Library/Feedback.js' defer></script>
+<script src='../../../Scripts/Library/global-defs.js' defer></script>
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+
+</head>
+
+<script language="javascript" type="text/javascript">
+	
+	var quiz_key = [
+		  'A'
+		,
+		  'C'
+		,
+		  'D'
+		,
+		  'B'
+		,
+		  'B'
+		,
+		  'B'
+		,
+		  'A'
+		,
+		  'A'
+		,
+		  'C'
+		,
+		  'A'
+		,
+		  'B'
+		,
+		  'B'
+		];
+	
+	function quiz_grade_all() {
+	    
+		var numCorrect = 0;
+		
+		for(var i=0; i < quiz_key.length; i++) {
+		  var mark = document.getElementById('mark_' + (i+1));
+		  var ans = document.getElementById('answer_' + (i+1));
+
+		  if(ans != null && ans != 'undefined') {
+
+			if(ans.options[ans.selectedIndex].text == quiz_key[i]) {
+			  ++numCorrect;
+			  mark.innerHTML = '<img src="../../../TTPQuizContent/images/correct.gif">';
+			} else {
+			  mark.innerHTML = '<img src="../../../TTPQuizContent/images/wrong.gif">';
+	}
+	}
+	}
+	var score = new Number( (numCorrect * 100)/ quiz_key.length);
+	document.getElementById('score').innerHTML = 'score: ' + numCorrect + '/' + quiz_key.length + '  (' + score.toFixed(2) + '%)'
+	return false;
+	}
+
+	function quiz_reset() {
+
+	for(var i=0; i < quiz_key.length; i++) {
+		document.getElementById('mark_' + (i+1)).innerHTML = '';
+		document.getElementById('answer_' + (i+1)).selectedIndex = 0;
+		document.getElementById('score').innerHTML = '';
+	  }
+	}
+	
+	function quiz_help() {
+	  alert('quiz_help');
+	}
+
+
+  </script><div style="border-bottom: solid 2px #224E71; height:70px;">
+  <div align="left" style="float:left; width:176px; height:70px;"><img src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" width="176" height="70"></div>
+  <div align="right" style="float:right; width:40%; height:70px; margin-top: -4px; text-align:right;"><img src="../../../TTPQuizContent/images/TTP_generic.png" height="70"></div>
+</div>
+<div style="clear:both;"></div>
+<form method="post" onsubmit="return quiz_grade_all();">
+  <div class="quiz_container">
+    <div id="quiz_header" style="margin-top:5px;margin-bottom:40px;">
+      <div style="float:left;width:80%;">
+        <div id="score"></div>
+        <h1>A5:Brakes</h1>
+        <h2>Choose the correct answer</h2>
+      </div>
+      <div style="float:right;"><button id="quiz_cloose" type="button" onclick="javascript:window.close();">Close</button></div>
+      <div style="clear:both;"></div>
+    </div>
+    <div class="questions">
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_1"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_1"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">1.</td>
+            <td width="700px">There are signs of paint removal and peeling on the power brake booster right below the master cylinder. Which of these would be the most likely cause?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A leaking master cylinder piston cup</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A defective diaphragm in the brake booster</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Incorrect master cylinder pushrod adjustment</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Fuel being drawn into the booster by vacuum</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_2"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_2"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">2.</td>
+            <td width="700px">All of these statements about manual brake bleeding procedures are true EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Connect one end of a hose to the bleeder screw and submerge the opposite end in a container of brake fluid.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Apply the brake pedal with moderate pressure and then open the bleeder screw.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">When the bleeder screw is opened and the pedal goes to the floor, release the pedal and close the screw.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Repeat the bleeding procedure until the fluid escaping from the bleeder hose is free of air bubbles.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_3"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_3"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">3.</td>
+            <td width="700px">After refinishing a brake drum, there are tiny metal particles remaining on the surface. These particles can be removed by:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">blowing the drum clean with compressed air.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">wiping the drum clean with a dry lint-free cloth.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">placing the hub side up and tapping with a dead blow hammer.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">wet washing with warm soapy water and wiping it dry with a lint-free cloth.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_4"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_4"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">4.</td>
+            <td width="700px">All of these statements are true about brake drum inside diameter measurements with a brake drum micrometer EXCEPT:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Clean the drum before measuring the diameter.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">If the drum diameter is less than specified, replace the drum.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Measure the diameter at multiple locations around the drum.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Inspect the drum for cracks, hard spots, and scoring.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_5"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_5"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">5.</td>
+            <td width="700px">Technician A says to replace the guide pins when rebuilding a caliper. Technician B says to replace the piston seal when rebuilding a caliper. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_6"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_6"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">6.</td>
+            <td width="700px">A vehicle pulls to the left during a brake application. The cause of the problem could be:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">the left front brake linings are contaminated with grease.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">the piston is seized in the right front brake caliper.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">the master cylinder piston seals are swollen from contaminated fluid.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">the secondary compensating port is plugged in the master cylinder.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_7"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_7"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">7.</td>
+            <td width="700px">An inoperative hydro-boost system is being diagnosed on a vehicle. The power steering system functions normally. Which of the following could be the cause?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Faulty hydro-boost unit</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Faulty power steering pump</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Loose accessory drive belt</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Low power steering fluid</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_8"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_8"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">8.</td>
+            <td width="700px">A vehicle with a hydro-boost system has no power brake assist after the engine is shut off. This could be caused by:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a defective accumulator.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">glazed brake pads.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">sticking parking brake.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">incorrectly adjusted rear brakes.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_9"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_9"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">9.</td>
+            <td width="700px">Technician A says the parking brake indicator light goes out when the ignition switch is turned off. Technician B says the parking brake indicator light may also be used in some vehicles to indicate problems in the antilock brake system. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_10"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_10"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">10.</td>
+            <td width="700px">The proper procedure for adjusting tapered roller wheel bearings is:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">tighten while spinning the rotor to seat the bearings and back off to the specified amount of end play.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">finger tighten the adjusting nut.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">torque the adjusting nut to 20 pounds-feet of torque and turn the nut an additional 45 degrees.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">tapered roller wheel bearings do not have to be adjusted.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_11"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_11"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">11.</td>
+            <td width="700px">An ABS hydraulic control unit (HCU) makes a clicking noise after the vehicle is started. Technician A says that this indicates a faulty control unit. Technician B says that this is the initial self-test of the HCU and is normal. Who is correct?<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">A only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">B only</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Both A and B</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Neither A nor B</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div>
+        <table width="800px">
+          <tr>
+            <td valign="top">
+              <div id="mark_12"></div>
+            </td>
+            <td valign="top" width="50px"><select id="answer_12"><option value=" "></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option></select></td>
+            <td valign="top" width="30px" align="right">12.</td>
+            <td width="700px">A diagnostic trouble code (DTC) representing the L/R wheel speed sensor is obtained in the ABS. This DTC may be caused by:<table width="700px">
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">A.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">an open circuit at the R/R wheel signal sensor.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">B.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">Correct a grounded circuit on the L/R wheel sensor.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">C.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">a larger tire than specified by the manufacturer on the R/F wheel.</div>
+                  </td>
+                </tr>
+                <tr width="700px">
+                  <td valign="top" align="right" width="50px">D.</td>
+                  <td align="left">
+                    <div style="margin-left:5px;">an open circuit in the electronic brake control.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr></tr>
+        </table>
+      </div>
+      <div id="quiz_footer" style="width:100%; border-top-style:solid; border-top: thick single black;">
+        <div id="quiz_control_tab" style="float:left; width:80%; height:60px;"><button id="quiz_check_btn" type="submit">
+			  Check your work
+			</button><button id="quiz_reset_btn" type="reset" onclick="quiz_reset();">
+			  Reset
+			</button></div>
+      </div>
+    </div>
+  </div>
+</form>
+
+<script src='../../../Scripts/bootstrap.js' defer></script>
+;

@@ -1,0 +1,3003 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;CthRmWdwkhkOcoXVJYYOQGzEW-q_XwYOvxkET30nVMsphspqNqahTsiEzrd83td8oS3FB9qO-td7aAhfy88Dj4pqB_MzmQhuRBaXR2dTv7k1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB01P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153294&t=22170" style="white-space: normal !important">
+                                            Transmission, Clutch, &amp; Transfer Case
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153294&t=54908" style="white-space: normal !important">
+                                            Continuously Variable Transmission (CVT)
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153294&t=22614" style="white-space: normal !important">
+                                            CVT Assembly
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153294&t=50834" style="white-space: normal !important">
+                                            CVT Transmission Disassembly and Reassembly
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="Control Shaft Oil Seal" data-url="130058@a=-1&t=50811">
+                                    Control Shaft Oil Seal
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="CVT System Component Location Index" data-url="130058@a=155104&t=50840">
+                                    CVT System Component Location Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="CVT Transmission Disassembly and Reassembly" data-url="130058@a=153294&t=50834">
+                                    CVT Transmission Disassembly and Reassembly
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="CVT Transmission Removal and Installation" data-url="130058@a=155158&t=50808">
+                                    CVT Transmission Removal and Installation
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Driven Pulley Shaft Bearing" data-url="130058@a=-1&t=50815">
+                                    Driven Pulley Shaft Bearing
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Secondary Drive Gear" data-url="130058@a=-1&t=50794">
+                                    Secondary Drive Gear
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Torque Converter Housing Bearing" data-url="130058@a=-1&t=50796">
+                                    Torque Converter Housing Bearing
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Torque Converter Housing Oil Seal" data-url="130058@a=-1&t=50850">
+                                    Torque Converter Housing Oil Seal
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Transmission Fluid Pump Drive Sprocket Bearing" data-url="130058@a=-1&t=50852">
+                                    Transmission Fluid Pump Drive Sprocket Bearing
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c153294_257c50834"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>CVT Transmission Disassembly and Reassembly</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; CVT</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>CVT Transmission Disassembly and Reassembly</h6>
+        <p class="bodyText"><b>Special Tool Required</b></p><br><table class="table table-bordered repair_table">
+          <thead class="repair_table_header">
+            <tr>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="1">Image</th>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="2">Description/Tool Number</th>
+            </tr>
+          </thead>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/11484867.gif" name="11484867" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X11484867"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/11484867.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Reverse Brake Spring Compressor Set 070AF-5T0A100</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/310230.gif" name="310230" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310230"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/310230.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Snap Ring Pliers 07LGC-0010100</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/310264.gif" name="310264" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310264"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/310264.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Clutch Compressor Attachment 07ZAE-PRP0100</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <thead class="repair_table_header">
+            <tr>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="1">Image</th>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="2">Description/Tool Number</th>
+            </tr>
+          </thead>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/9451194.gif" name="9451194" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X9451194"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/9451194.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Clutch Compressor Attachment 64 mm 07ZAE-PRPA110</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText"><b>Exploded View</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p>Transmission - Exploded View</p>
+            <p><b><b>Exploded View</b></b></p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015134_5.0_disp.gif" name="769_5.0_enu_14015134_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015134_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015134_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015135_5.0_disp.gif" name="769_5.0_enu_14015135_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015135_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015135_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015136_5.0_disp.gif" name="769_5.0_enu_14015136_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015136_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015136_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015137_5.0_disp.gif" name="769_5.0_enu_14015137_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015137_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015137_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015138_5.0_disp.gif" name="769_5.0_enu_14015138_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015138_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015138_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span></li>
+        </ol>
+        <p class="bodyText"><b>Disassembly</b></p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Refer to the Exploded View as needed during this procedure.</p>
+          </li>
+          <li>
+            <p>Keep all foreign particles out of the transmission.</p>
+          </li>
+        </ul>
+        <ol start="1" type="1">
+          <li>
+            <p>Transmission Range Switch - Remove</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015139_5.0_disp.gif" name="769_5.0_enu_14015139_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015139_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015139_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Turn the control lever (A) to the P position, then turn it back two clicks to the N position.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Pry down the lock tab (B) of the lock washer (C).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the control lever and the lock washer.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the control shaft cover (D).</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Remove the transmission range switch (E).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Sensor - Remove</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the CVT speed sensor (A) with the sensor washer (B) and the O-ring (C).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015140_5.0_disp.gif" name="769_5.0_enu_14015140_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015140_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015140_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Remove the CVT drive pulley speed sensor (D) with the O-ring (E).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the torque converter turbine speed sensor (F) with the O-ring (G).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the CVT driven pulley pressure sensor (H) with the sealing washer (I).</p>
+                <p>NOTE: Be careful not to damage the plastic part.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Transmission Fluid Pan and Transmission Fluid Strainer - Remove</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the transmission fluid pan (A) with the dowel pins (B) and the gasket (C).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015141_5.0_disp.gif" name="769_5.0_enu_14015141_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015141_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015141_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Remove the magnets (D).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the transmission fluid strainer (E) with the O-ring (F).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Clean the inlet opening (G) of the transmission fluid strainer thoroughly with compressed air.</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Check that the strainer is in good condition and that the inlet opening is not clogged.</p>
+              </li>
+            </ol>
+            <ol start="6" type="1">
+              <li>
+                <p>Test the strainer by pouring clean transmission fluid through the inlet opening, and replace it if it is clogged or damaged.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Valve Body Assembly - Remove</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the valve body assembly (A).</p>
+                <p>NOTE: Do not damage the solenoid wire harness (B) while removing the valve body assembly.</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015142_5.0_disp.gif" name="769_5.0_enu_14015142_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015142_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015142_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Disconnect the connector (C).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the solenoid wire harness subconnector (D) with the O-ring (E).</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015144_5.0_disp.gif" name="769_5.0_enu_14015144_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015144_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the transmission fluid pipes (A) with the O-rings (B).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p>Solenoid Wire Harness - Remove</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Disconnect the connectors (A).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015146_5.0_disp.gif" name="769_5.0_enu_14015146_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015146_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015146_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Remove the transmission fluid temperature sensor (B).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the ground terminals (C) and the harness clamps (D).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="6" type="1">
+          <li>
+            <p>Transmission Fluid Pump - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015148_5.0_disp.gif" name="769_5.0_enu_14015148_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015148_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the transmission fluid pump (A) with the dowel pins (B).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="7" type="1">
+          <li>
+            <p>End Cover - Remove</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015150_5.0_disp.gif" name="769_5.0_enu_14015150_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015150_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015150_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Remove the end cover (A) with the dowel pins (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the sealing rings (C).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="8" type="1">
+          <li>
+            <p>Transmission Fluid Pipe and Transmission Fluid Cooler Pipe - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015152_5.0_disp.gif" name="769_5.0_enu_14015152_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015152_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the transmission fluid pipes (A) with the O-rings (B).</p>
+                <p>NOTE: Do not remove the transmission fluid lubrication pipe (C) in this time.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the transmission fluid cooler pipe (D).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="9" type="1">
+          <li>
+            <p>Parking Brake Pawl - Remove</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015154_5.0_disp.gif" name="769_5.0_enu_14015154_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015154_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015154_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Remove the parking brake pawl (A) with the parking shaft (B) and the parking pawl spring (C).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Pry down the lock tabs (D) of the lock washer (E).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the parking brake rod holder (F) and the lock washer.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="10" type="1">
+          <li>
+            <p>Torque Converter Housing - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015156_5.0_disp.gif" name="769_5.0_enu_14015156_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015156_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the torque converter housing (A) with the dowel pins (B).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="11" type="1">
+          <li>
+            <p>Final Drive Shaft and Differential Assembly - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015158_5.0_disp.gif" name="769_5.0_enu_14015158_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015158_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the final drive shaft assembly (A) and the differential assembly (B).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="12" type="1">
+          <li>
+            <p>Transmission Fluid Pump Drive Sprocket and Transmission Fluid Pump Drive Chain - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015159_5.0_disp.gif" name="769_5.0_enu_14015159_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015159_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>While expanding the snap ring (A) of the transmission fluid pump drive sprocket (B) using the snap ring pliers, remove the transmission fluid pump drive sprocket.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the transmission fluid pump drive sprocket and the transmission fluid pump drive chain (C).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="13" type="1">
+          <li>
+            <p>Control Shaft - Remove</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015160_5.0_disp.gif" name="769_5.0_enu_14015160_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015160_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015160_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Remove the detent spring (A).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Pry down the lock tab (B) of the lock washer (C), then remove the lock washer.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the roller (D), then remove the control shaft (E).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the detent lever (F).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="14" type="1">
+          <li>
+            <p>Manual Valve Body and Stator Shaft Flange - Remove</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015161_5.0_disp.gif" name="769_5.0_enu_14015161_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015161_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015161_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Remove the manual valve body (A) with the separator plate (B) and the dowel pins (C).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the stator shaft flange (D) with the dowel pins (E).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="15" type="1">
+          <li>
+            <p>Oil Pump Drive Sprocket Sealing Ring - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015162_5.0_disp.gif" name="769_5.0_enu_14015162_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015162_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the sealing ring (A).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="16" type="1">
+          <li>
+            <p>Transmission Fluid Lubrication Pipe and Baffle Plate - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015163_5.0_disp.gif" name="769_5.0_enu_14015163_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015163_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the transmission fluid lubrication pipe (A).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the baffle plate (B).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="17" type="1">
+          <li>
+            <p>Stator Shaft and Input Shaft - Remove</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the stator shaft (A), the 26 x 38.8 mm thrust shim (B), and the thrust needle bearing (C).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015164_5.0_disp.gif" name="769_5.0_enu_14015164_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015164_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015164_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Remove the sealing ring (D).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the input shaft (E).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the sealing rings (F).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="18" type="1">
+          <li>
+            <p>Sun Gear, Planetary Carrier, and Ring Gear - Remove</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015165_5.0_disp.gif" name="769_5.0_enu_14015165_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015165_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015165_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Remove the snap ring (A) using the snap ring pliers.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the 33 x 40 mm thrust shim (B) and the sun gear (C).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the planetary carrier (D) and the thrust needle bearing (E).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the ring gear (F), the thrust washer (G), and the coller (H).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="19" type="1">
+          <li>
+            <p>Reverse Brake Disc and Plate - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015166_5.0_disp.gif" name="769_5.0_enu_14015166_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015166_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the snap ring (A).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the reverse brake end-plate (B).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the reverse brake discs (C) and the reverse brake plates (D).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the disc spring (E).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="20" type="1">
+          <li>
+            <p>Reverse Brake Piston - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015167_5.0_disp.gif" name="769_5.0_enu_14015167_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015167_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Put the reverse brake spring compressor attachment on the spring retainer/return spring assembly (A).</p>
+                <p>NOTE: Be sure the attachment is set over the return springs, not on the reverse brake piston (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Install the reverse brake spring compressor plate (C) with facing the UP mark to the upside using bolts (D).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Make sure that the reverse brake spring compressor bolt (E) is properly installed on the dent in the surface of the reverse brake spring compressor attachment (F).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Compress the return springs using the reverse brake spring compressor until the snap ring securing the spring retainer/return spring can be removed.</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Remove the snap ring (G), then remove the reverse brake spring compressor.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015168_5.0_disp.gif" name="769_5.0_enu_14015168_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015168_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="6" type="1">
+              <li>
+                <p>Remove the spring retainer/return spring (A).</p>
+              </li>
+            </ol>
+            <ol start="7" type="1">
+              <li>
+                <p>Remove the reverse brake piston (B) with the O-rings (C), while applying air pressure to the reverse brake pressure circuit hole (D).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Reassembly</b></p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Refer to the Exploded View as needed during this procedure.</p>
+          </li>
+          <li>
+            <p>Keep all foreign particles out of the transmission.</p>
+          </li>
+          <li>
+            <p>When you reassemble the transmission, apply a light coat of clean transmission fluid on all oil seals, O-rings, and bearings. Also soak the forward clutch assembly and the reverse brake discs, in clean transmission fluid for at least 30 minutes prior to installation.</p>
+          </li>
+        </ul>
+        <ol start="1" type="1">
+          <li>
+            <p>Reverse Brake Piston - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015169_5.0_disp.gif" name="769_5.0_enu_14015169_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015169_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the reverse brake piston (A) with new O-rings (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Install the spring retainer/return spring (C).</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015170_5.0_disp.gif" name="769_5.0_enu_14015170_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015170_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="3" type="1">
+              <li>
+                <p>Put the reverse brake spring compressor attachment on the spring retainer/return spring assembly (A).</p>
+                <p>NOTE: Be sure the attachment is set over the return springs, not on the reverse brake piston (B).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Install the reverse brake spring compressor plate (C) with facing the UP mark to the upside using bolts (D).</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Make sure that the reverse brake spring compressor bolt (E) is properly installed on the dent in the surface of the reverse brake spring compressor attachment (F).</p>
+              </li>
+            </ol>
+            <ol start="6" type="1">
+              <li>
+                <p>Compress the return springs using the reverse brake spring compressor until the snap ring securing the spring retainer/return spring can be installed.</p>
+              </li>
+            </ol>
+            <ol start="7" type="1">
+              <li>
+                <p>Install a new snap ring (G).</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Be careful not to deform the snap ring by opening/closing it excessively.</p>
+                  </li>
+                  <li>
+                    <p>Make sure the snap ring is firmly installed in the groove.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <ol start="8" type="1">
+              <li>
+                <p>Remove the reverse brake spring compressor.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Reverse Brake Disc and Plate - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015171_5.0_disp.gif" name="769_5.0_enu_14015171_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015171_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the disc spring (A).</p>
+                <p>NOTE: Be sure to install the disc spring with the indented mark (B) facing the upward.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Starting with the reverse brake plate (C), alternately install the reverse brake plates and the reverse brake discs (D).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the reverse brake end-plate (E) with the flat side toward the top disc.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Install a new snap ring (F).</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Be careful not to deform the snap ring by opening/closing it excessively.</p>
+                  </li>
+                  <li>
+                    <p>Make sure the snap ring is firmly installed in the groove.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Reverse Brake End-Plate Thrust Clearance - Inspect</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015172_5.0_disp.gif" name="769_5.0_enu_14015172_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015172_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Set a dial indicator (A) on the reverse brake end-plate (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Zero the dial indicator with the reverse brake end-plate is lifted up to the snap ring (C).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Release the reverse brake end-plate.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015174_5.0_disp.gif" name="769_5.0_enu_14015174_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015174_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="4" type="1">
+              <li>
+                <p>Put the clutch compressor attachment and the clutch compressor attachment 64 mm on the reverse brake end-plate (A).</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Press the clutch compressor attachment down with 39 N (4.0 kgf, 8.8 lbf) (the weight of the clutch compressor attachment is included) using a force gauge, and read the dial indicator (B).</p>
+              </li>
+            </ol>
+            <ol start="6" type="1">
+              <li>
+                <p>The dial indicator reads the clearance (C) between the reverse brake end-plate and the top disc (D). Take measurements in at least three places, and use the average as the actual clearance.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Standard:</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>1.0－1.2 mm (0.039－0.047 in)</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="7" type="1">
+              <li>
+                <p>If the clearance is out of the standard, remove the reverse brake end-plate and select a suitable one.</p>
+                <p><b>Reverse Brake End-Plate</b></p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>No.</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>Thickness</b></p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">3.6 mm (0.142 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">3.7 mm (0.146 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">3</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">3.8 mm (0.150 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">4</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">3.9 mm (0.154 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">5</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.0 mm (0.157 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">6</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.1 mm (0.161 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">7</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.2 mm (0.165 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">8</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.3 mm (0.169 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">9</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.4 mm (0.173 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">10</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.5 mm (0.177 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">11</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.6 mm (0.181 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">12</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.7 mm (0.185 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">13</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.8 mm (0.189 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">14</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">4.9 mm (0.193 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">15</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">5.0 mm (0.197 in)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="8" type="1">
+              <li>
+                <p>Install a selected reverse brake end-plate, then recheck the clearance.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Sun Gear, Planetary Carrier, and Ring Gear - Install</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015175_5.0_disp.gif" name="769_5.0_enu_14015175_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015175_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015175_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Install the ring gear (A), the thrust washer (B), and the coller (C) as shown.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Install the planetary carrier (D) and the thrust needle bearing (E) as shown.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the 33 x 40 mm thrust shim (F) and the sun gear (G).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Install a new snap ring (H) using the snap ring pliers.</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Be careful not to deform the snap ring by opening/closing it excessively.</p>
+                  </li>
+                  <li>
+                    <p>Make sure the snap ring is firmly installed in the groove.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p>Sun Gear Thrust Clearance - Inspect</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015176_5.0_disp.gif" name="769_5.0_enu_14015176_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015176_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Set a dial indicator (A) on the sun gear (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Zero the dial indicator with the sun gear is lifted up to the 33 x 40 mm thrust shim (C) contact the snap ring (D).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Release the sun gear.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015177_5.0_disp.gif" name="769_5.0_enu_14015177_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015177_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="4" type="1">
+              <li>
+                <p>Put the clutch compressor attachment on the sun gear (A).</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Press the clutch compressor attachment down with 49 N (5.0 kgf, 11.0 lbf) (the weight of the clutch compressor attachment is included) using a force gauge, and read the dial indicator (B).</p>
+              </li>
+            </ol>
+            <ol start="6" type="1">
+              <li>
+                <p>The dial indicator reads the clearance (C) between the sun gear and the 33 x 40 mm thrust shim (D). Take measurements in at least three places, and use the average as the actual clearance.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Standard:</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>0.04－0.09 mm (0.0016－0.0035 in)</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="7" type="1">
+              <li>
+                <p>If the clearance is out of the standard, remove the 33 x 40 mm thrust shim and select a suitable one.</p>
+                <p><b>33 x 40 mm Thrust Shim</b></p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>No.</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>Thickness</b></p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">0A</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.16 mm (0.0457 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">0B</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.19 mm (0.0469 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">0C</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.22 mm (0.0480 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">0D</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.25 mm (0.0492 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">0E</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.28 mm (0.0504 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">A</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.31 mm (0.0516 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">B</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.34 mm (0.0528 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">C</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.37 mm (0.0539 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">D</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.40 mm (0.0551 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">E</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.43 mm (0.0563 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">F</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.46 mm (0.0575 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">G</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.49 mm (0.0587 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">H</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.52 mm (0.0598 in)</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>No.</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>Thickness</b></p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">I</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.55 mm (0.0610 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">J</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.58 mm (0.0622 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">K</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.61 mm (0.0634 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">L</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.64 mm (0.0646 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">M</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.67 mm (0.0658 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">N</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.70 mm (0.0669 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">O</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.73 mm (0.0681 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">P</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.76 mm (0.0693 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Q</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.79 mm (0.0705 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">R</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.82 mm (0.0717 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">S</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.85 mm (0.0728 in)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="8" type="1">
+              <li>
+                <p>Install a selected 33 x 40 mm thrust shim, then recheck the clearance.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="6" type="1">
+          <li>
+            <p>Stator Shaft and Input Shaft - Install</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Install new sealing rings (A).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015178_5.0_disp.gif" name="769_5.0_enu_14015178_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015178_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015178_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Check the needle bearing (B). If the needle bearing is worn or damaged, replace it.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the input shaft (C) by aligning the clutch discs (D) with the splines (E).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Install a new sealing ring (F).</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Install the stator shaft (G) with the 26 x 38.8 mm thrust shim (H) and the thrust needle bearing (I) as shown.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="7" type="1">
+          <li>
+            <p>Transmission Fluid Lubrication Pipe and Baffle Plate - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015179_5.0_disp.gif" name="769_5.0_enu_14015179_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015179_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the transmission fluid lubrication pipe (A) by aligning the guide tab (B) with the guide hole (C).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Install the baffle plate (D).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="8" type="1">
+          <li>
+            <p>Oil Pump Drive Sprocket Sealing Ring - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015180_5.0_disp.gif" name="769_5.0_enu_14015180_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015180_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install a new sealing ring (A).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="9" type="1">
+          <li>
+            <p>Manual Valve Body and Stator Shaft Flange - Install</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015181_5.0_disp.gif" name="769_5.0_enu_14015181_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015181_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015181_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Install the stator shaft flange (A) with the dowel pins (B) (C) by aligning the transmission fluid lubrication pipe (D) and the dowel pins (B) with the mounting holes (E).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Install the manual valve body (F) with the separator plate (G) and the dowel pins (H).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="10" type="1">
+          <li>
+            <p>Control Shaft - Install</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the detent lever (A) by aligning the guide tab (B) with the groove (C).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015182_5.0_disp.gif" name="769_5.0_enu_14015182_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015182_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015182_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Install the control shaft (D).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the roller (E) by aligning the mounting hole (F) with the groove (G).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Secure the control shaft with a new lock washer (H), then pry up the lock tab (I) of the lock washer against the bolt head.</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Install the detent spring (J).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="11" type="1">
+          <li>
+            <p>Transmission Fluid Pump Drive Sprocket and Transmission Fluid Pump Drive Chain - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015183_5.0_disp.gif" name="769_5.0_enu_14015183_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015183_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the transmission fluid pump drive sprocket (A) and the transmission fluid pump drive chain (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>While expanding a new snap ring (C) of the transmission fluid pump drive sprocket using the snap ring pliers, install the transmission fluid pump drive sprocket.</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Be careful not to deform the snap ring by opening/closing it excessively.</p>
+                  </li>
+                  <li>
+                    <p>Make sure the snap ring is firmly installed in the groove.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="12" type="1">
+          <li>
+            <p>Final Drive Shaft and Differential Assembly - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015186_5.0_disp.gif" name="769_5.0_enu_14015186_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015186_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the final drive shaft assembly (A) and the differential assembly (B).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="13" type="1">
+          <li>
+            <p>Torque Converter Housing - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015188_5.0_disp.gif" name="769_5.0_enu_14015188_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015188_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove all of the old liquid gasket from the mating surfaces of the transmission housing and the torque converter housing, the bolts, and the bolt holes.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Clean and dry the mating surfaces of the transmission housing and the torque converter housing.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Apply liquid gasket (Honda Genuine Liquid Gasket 5460H) to the transmission housing surface and to the inside edge of the threaded bolt holes. Install the component within 4 minutes of applying the liquid gasket.</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Apply a 1.5 mm (0.059 in) diameter bead of liquid gasket along the broken line (A) which is 3.9 mm (0.154 in) from the chamfering surface of the transmission housing inner side.</p>
+                  </li>
+                  <li>
+                    <p>Do not apply any liquid gasket to the bolt hole.</p>
+                  </li>
+                  <li>
+                    <p>Apply the liquid gasket all around as shown. When the bead is arriving at the end point, overlap the liquid gasket.</p>
+                  </li>
+                  <li>
+                    <p>The torque converter housing must be installed within 4 minutes. If too much time has passed after applying the liquid gasket, remove the old liquid gasket and residue, then reapply new liquid gasket.</p>
+                  </li>
+                  <li>
+                    <p>Do not touch the applied liquid gasket face.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015191_5.0_disp.gif" name="769_5.0_enu_14015191_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015191_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="4" type="1">
+              <li>
+                <p>Install the torque converter housing (A) with the dowel pins (B), and tighten the bolts in a crisscross pattern in at least two steps.</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Wait for at least 1 hour before filling the transmission with transmission fluid.</p>
+                  </li>
+                  <li>
+                    <p>Do not run the engine for at least 3 hours after installing the torque converter housing.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="14" type="1">
+          <li>
+            <p>Parking Brake Pawl - Install</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015193_5.0_disp.gif" name="769_5.0_enu_14015193_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015193_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015193_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Install the parking brake rod holder (A) and a new lock washer (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Pry up the lock tab (C) of the lock washer against the bolt head.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the parking brake pawl (D) with the parking shaft (E) and the parking pawl spring (F).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="15" type="1">
+          <li>
+            <p>Transmission Fluid Pipe and Transmission Fluid Cooler Pipe - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015195_5.0_disp.gif" name="769_5.0_enu_14015195_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015195_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the transmission fluid pipes (A) with new O-rings (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Install the transmission fluid cooler pipe (C).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="16" type="1">
+          <li>
+            <p>End Cover - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015197_5.0_disp.gif" name="769_5.0_enu_14015197_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015197_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install new sealing rings (A).</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015198_5.0_disp.gif" name="769_5.0_enu_14015198_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015198_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove all of the old liquid gasket from the mating surfaces of the transmission housing and the end cover, the bolts, and the bolt holes.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Clean and dry the mating surfaces of the transmission housing and the end cover.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Apply liquid gasket (Honda Genuine Liquid Gasket 5460H) to the transmission housing surface and to the inside edge of the threaded bolt holes. Install the component within 4 minutes of applying the liquid gasket.</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Apply a 1.5 mm (0.059 in) diameter bead of liquid gasket along the broken line (A) which is 3.9 mm (0.154 in) from the chamfering surface of the end cover inner side.</p>
+                  </li>
+                  <li>
+                    <p>The end cover must be installed within 4 minutes. If too much time has passed after applying the liquid gasket, remove the old liquid gasket and residue, then reapply new liquid gasket.</p>
+                  </li>
+                  <li>
+                    <p>Do not touch the applied liquid gasket face.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015199_5.0_disp.gif" name="769_5.0_enu_14015199_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015199_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="5" type="1">
+              <li>
+                <p>Install the end cover (A) with the dowel pins (B), and tighten the bolts in a crisscross pattern in at least two steps.</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Wait for at least 1 hour before filling the transmission with transmission fluid.</p>
+                  </li>
+                  <li>
+                    <p>Do not run the engine for at least 3 hours after installing the end cover.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="17" type="1">
+          <li>
+            <p>Transmission Fluid Pump - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015200_5.0_disp.gif" name="769_5.0_enu_14015200_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015200_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the transmission fluid pump (A) with the dowel pins (B).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="18" type="1">
+          <li>
+            <p>Solenoid Wire Harness - Install</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Connect the connectors (A).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015201_5.0_disp.gif" name="769_5.0_enu_14015201_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015201_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015201_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Install the transmission fluid temperature sensor (B).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the ground terminals (C) and the harness clamps (D).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="19" type="1">
+          <li>
+            <p>Valve Body Assembly - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015202_5.0_disp.gif" name="769_5.0_enu_14015202_5.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X769_5.0_enu_14015202_5.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the transmission fluid pipes (A) with new O-rings (B).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Install the solenoid wire harness subconnector (A) with a new O-ring (B).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015203_5.0_disp.gif" name="769_5.0_enu_14015203_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015203_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015203_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="3" type="1">
+              <li>
+                <p>Connect the connector (C).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Install the valve body (D).</p>
+                <p>NOTE: Do not damage the solenoid wire harness (E) while installing the valve body assembly.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="20" type="1">
+          <li>
+            <p>Transmission Fluid Pan and Transmission Fluid Strainer - Install</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the transmission fluid strainer (A) with a new O-ring (B).</p>
+                <p>NOTE: Do not damage the solenoid wire harness while installing the transmission fluid strainer.</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015204_5.0_disp.gif" name="769_5.0_enu_14015204_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015204_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015204_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Install new magnets (C).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the transmission fluid pan (D) with the dowel pins (E) and a new gasket (F), and tighten the bolts in a crisscross pattern in at least two steps.</p>
+                <p>NOTE: Do not damage the solenoid wire harness while installing the transmission fluid pan.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="21" type="1">
+          <li>
+            <p>Sensor - Install</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the CVT speed sensor (A) with the sensor washer (B) and a new O-ring (C).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015205_5.0_disp.gif" name="769_5.0_enu_14015205_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015205_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015205_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Install the CVT drive pulley speed sensor (D) with a new O-ring (E).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the torque converter turbine speed sensor (F) with a new O-ring (G).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Install the CVT driven pulley pressure sensor (H) with a new sealing washer (I).</p>
+                <p>NOTE: Be careful not to damage the plastic part.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="22" type="1">
+          <li>
+            <p>Transmission Range Switch - Install</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Set the transmission range switch (A) to the N position. Align the cutouts (B) on the rotary-frame with the N positioning cutouts (C) on the transmission range switch, then put a 2.0 mm (0.079 in) feeler gauge (D) in the cutouts to hold the transmission range switch in the N position.</p>
+                <p>NOTE: Be sure to use a 2.0 mm (0.079 in) feeler gauge or equivalent to hold the transmission range switch in the N position.</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015206_5.0_disp.gif" name="769_5.0_enu_14015206_5.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X769_5.0_enu_14015206_5.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R000769_enu/769_5.0_enu_14015206_5.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Install the transmission range switch gently on the control shaft (E) while holding it in the N position with the 2.0 mm (0.079 in) feeler gauge.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Tighten the bolts (F) on the transmission range switch while you continue holding the N position.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the feeler gauge.</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Install the control shaft cover (G).</p>
+              </li>
+            </ol>
+            <ol start="6" type="1">
+              <li>
+                <p>Install the control lever (H) with a new lock washer (I).</p>
+              </li>
+            </ol>
+            <ol start="7" type="1">
+              <li>
+                <p>Pry up the lock tab (J) of the lock washer against the bolt head.</p>
+              </li>
+            </ol>
+            <ol start="8" type="1">
+              <li>
+                <p>Turn the control lever to the P position.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 50834,
+            ArticleId: 153294,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

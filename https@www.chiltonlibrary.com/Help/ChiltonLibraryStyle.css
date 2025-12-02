@@ -1,0 +1,131 @@
+﻿
+body {
+    font-family: 'Arial','Arial',sans-serif;
+    font-size: 10pt;
+    font-weight: normal;
+    color: #000000;
+    padding-left: 20px;
+}
+
+H1 {
+    text-align: center;
+    float:left;
+    margin-top: -80px;
+    margin-left: 400px;
+    text-indent: 0px;
+    direction: ltr
+}
+
+H2 {
+    text-align:left; 
+    margin-bottom:19px;
+    margin-top: 40px;
+    margin-right: 0px;
+    text-indent: 0px;
+    direction: ltr
+}
+
+H3 {
+    text-align: left;
+    margin-bottom: 19px;
+    margin-top: 20px;
+    margin-right: 0px;
+    text-indent: 0px;
+    direction: ltr
+}
+
+H5 {
+    text-align: left;
+    margin-bottom: 19px;
+    margin-top: 0px;
+    margin-right: 0px;
+    text-indent: 0px;
+    direction: ltr;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+OL {
+    text-align: left;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    margin-right: 0px;
+    text-indent: 0px;
+    direction: ltr
+}
+    ol ol li {
+        list-style-type: lower-alpha;
+    }
+
+LI {
+    /*list-style-type: none;*/
+    text-align: left;
+    /*margin-bottom: -15px;*/
+    margin-top: 5px;
+    margin-right: 0px;
+    /*margin-left: 96px;*/
+    /*text-indent: -71px;*/
+    direction: ltr;
+    /*line-height: 32px*/
+}
+ul li {
+    margin-left: 20px;
+
+}
+ul.none li {
+    list-style-type: none;
+}
+
+IMG {
+    text-align: center;
+    vertical-align: top;
+    margin-bottom: 15px;
+    margin-top: 0px;
+    margin-right: 0px;
+    /*margin-left: 30px;*/
+    direction: ltr
+}
+
+DIV[class="Part"] {
+    text-align: left;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    margin-right: 0px;
+    text-indent: 0px;
+    direction: ltr
+}
+
+DIV[class="Sect"] {
+    text-align: left;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    margin-right: 0px;
+    text-indent: 0px;
+    direction: ltr
+}
+
+SPAN {
+    font-family: 'Arial','Arial',sans-serif;
+    font-size: 28pt;
+    font-style: normal;
+    font-weight: bold
+}
+
+P {
+    text-align: justify;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin-right: 0px;
+    /*margin-left: 25px;*/
+    /*text-indent: -12px;*/
+    direction: ltr;
+    /*line-height: 34px*/
+}
+li p {
+    margin-left: 0;
+}
+p img{
+    margin-left: 0;
+    margin-bottom:0;
+}
+

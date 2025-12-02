@@ -1,0 +1,317 @@
+/********************************
+*	Maintenance Chart			*
+*		and Filter Styles		*
+*********************************/
+
+.maint-highlight > [class*="col-"] {
+    line-height: 3em;
+}
+
+.maint-highlight > [class*="col-sm-"] {
+    padding: 8px;
+    line-height: 1em !important;
+}
+
+.maint-highlight:hover {
+    background-color: #575757 !important;
+    color: #ffffff;
+}
+
+.maint-config-selection-text {
+    margin: 10px;
+    margin-left: 20px;
+    font-size: 1.1em;
+    padding-bottom: 20px;
+}
+
+.maint-nav a {
+    margin-right: 30px;
+}
+
+#maint-grid div.row:nth-child(odd) {
+    background-color: #dfdfdf;
+}
+
+.border {
+    color: #575757;
+    border-style: solid;
+}
+
+#lnkNext {
+    float: right;
+}
+
+#lnkBack {
+    float: left;
+}
+
+/*********************/
+/*  Chart Nav Styles */
+.maint-single-nav {
+    display: none;
+}
+
+.maint-full-nav {
+    display: none;
+}
+
+.maint-content-wrapper {
+    top: 20px;
+    bottom: 0px;
+    width: 100%;
+    left: 0px;
+    height: 85%;
+    display: block;
+}
+
+.maint-chart-item-wrapper {
+    display: table;
+    float: none;
+    margin: 10px;
+}
+
+a.btn {
+    min-height: 35px;
+}
+
+@media only screen and (max-device-width: 1000px) {
+    .text-left {
+        text-align: left;
+    }
+}
+
+/*.magma-dialog .ui-widget-header {
+    background: #007db8;
+    color: #dfdfdf;
+}
+
+@media only screen and (max-device-width: 1000px) {
+    .magma-dialog {
+        position: fixed;
+        top: 14px !important;
+    }
+
+        .magma-dialog .ui-widget-header {
+            font-size: small;
+        }
+}
+
+.maint-container {
+    height: 830px;
+}
+
+.maint-no-side-padding {
+    padding-right: 0px;
+    padding-left: 0px;
+}
+
+.maint-filter-name {
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 10px;
+    font-weight: bold;
+    font-size: 1.1em;
+    border-right: 1px solid #BBBBBB;
+    border-bottom: 1px solid #BBBBBB;
+    background-color: #E1EDE8;
+}
+
+.maint-filter-val {
+    display: inline;
+    padding: 10px;
+}
+
+    .maint-filter-val label {
+        margin-right: 15px;
+    }
+
+.maint-filter-item {
+    margin-top: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    min-height: 60px;
+    border: 1px solid #BBBBBB;
+    width: 92%;
+}
+
+.maint-interval-mileage {
+    margin: 30px;
+    margin-top: 10px;
+    min-height: 40px;
+}
+
+.maint-filter-title {
+    margin: 10px;
+    margin-left: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-bottom: 1px solid #333333;
+    width: 90%;
+    display: inline;
+}
+
+.maint-filter-wrapper {
+    border: 1px #DDDDDD dashed;
+    margin: 5px;
+    padding-bottom: 15px;
+    /*width:35%;
+    min-width: 150px;
+    float: left;
+}
+
+.maint-items ul {
+    margin-left: 0px;
+    list-style-type: none;
+}
+
+    .maint-items ul:nth-of-type(odd) {
+        background-color: #dfdfdf;
+    }
+
+.stripe > div:nth-of-type(odd) {
+    background-color: #dfdfdf;
+}
+
+@media print {
+    .stripe > div:nth-of-type(odd) {
+        background-color: #dfdfdf;
+    }
+}
+
+.chart-notes-heading {
+    margin: 10px;
+    margin-left: 20px;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+
+.no-model-mesg {
+    padding: 10px;
+    color: Red;
+    font-weight: bold;
+    display: block;
+}
+
+/* Chart styles		
+.maint-full-chart {
+    margin: auto;
+    margin-top: 35px;
+    width: 90%;
+    border: 1px solid black;
+    background-color: #CCCCCC;
+    text-align: center;
+}
+
+.maint-chart-condition {
+    font-size: 1.5em;
+    font-weight: bolder;
+    width: 100%;
+    text-align: center;
+    padding: 5px;
+    padding-top: 15px;
+    text-decoration: underline;
+}
+
+.maint-svc-chart {
+    background-color: #fffff0;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.maint-chart-svc-header {
+    vertical-align: top;
+    float: left;
+}
+
+.maint-chart-header {
+    background-color: #CCCCCC;
+}
+
+.maint-chart-header-row {
+    display: table;
+}
+
+.maint-chart-header-item {
+    font-weight: bolder;
+    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.maint-full-chart-hdn {
+    display: none;
+}
+
+.maint-full-chart-shw {
+    display: table;
+}
+
+.maint-chart-header-interval {
+    border: 1px solid black;
+    font-weight: bolder;
+    padding: 5px;
+    float: left;
+}
+
+.maint-chart-item {
+    background-color: #fffff0;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid black;
+    border-bottom: 0px none;
+    padding: 5px;
+    float: left;
+    display: table;
+    min-width: 2em;
+}
+
+.maint-filter-ddl {
+    margin: .5em;
+}
+
+.maint-chart-heading {
+    border: 1px solid black;
+    border-right: none;
+    display: table;
+    width: 100%;
+    font-weight: bold;
+    border-bottom: 2px solid #AAA;
+    border-top: 2px solid black;
+}
+
+.maint-chart-listing {
+    border-left: 1px solid black;
+    border-bottom: 1px solid black;
+    display: table;
+    width: 100%;
+}
+
+.maint-chart-detail {
+    float: left;
+    padding: .5em;
+    border-right: 1px solid black;
+    display: table-cell;
+    text-align: center;
+    width: 10%;
+}
+
+striping and highlighting
+.maint-fill {
+    background-color: #dfdfdf;
+}
+
+.maint-highlight > [class*="col-"] {
+    line-height: 3em;
+}
+
+.maint-highlight > [class*="col-sm-"] {
+    padding: 8px;
+    line-height: 1em !important;
+}
+
+.maint-highlight:hover {
+    background-color: #575757 !important;
+    color: #ffffff;
+}*/

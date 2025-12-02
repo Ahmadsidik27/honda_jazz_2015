@@ -1,0 +1,939 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generator: Adobe Illustrator 13.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  --><svg xmlns="http://www.w3.org/2000/svg" xmlns:a="../../../../ns.adobe.com/AdobeSVGViewerExtensions/3.0/default.htm" xmlns:graph="../../../../ns.adobe.com/Graphs/1.0/default.htm" xmlns:i="../../../../ns.adobe.com/AdobeIllustrator/10.0/default.htm" xmlns:mlx="../../../../schemas.honda.com/svg/lc-able/extensions/default.htm" xmlns:x="../../../../ns.adobe.com/Extensibility/1.0/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 337.224 126.632" height="126.632px" i:pageBounds="0 840.8896 595.2754 -1" i:rulerOrigin="0 1" i:viewOrigin="130.1958 483.2383" onload="svgfig_onLoad('faceview')" version="1.0" viewBox="0 0 337.224 126.632" width="337.224px" x="0px" xml:space="preserve" y="0px">
+<metadata>
+	<variableSets xmlns="http://ns.adobe.com/Variables/1.0/">
+		<variableSet locked="none" varSetName="binding1">
+			<variables/>
+			<v:sampleDataSets xmlns="http://ns.adobe.com/GenericCustomNamespace/1.0/" xmlns:v="../../../../ns.adobe.com/Variables/1.0/default.htm">
+				</v:sampleDataSets>
+		</variableSet>
+	</variableSets>
+</metadata>
+<switch>
+	
+	<g i:extraneous="self" mlx:gender="male" mlx:type="Coupler">
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#4F008000FFFF" id="_x32_55">
+			
+				<polyline fill="none" i:knockout="Off" points="     280.694,60.822 279.751,62.394 279.751,64.228 280.694,65.8 282.315,66.663 284.142,66.567 285.667,65.544 286.446,63.884      309.424,63.884 310.14,65.464 311.534,66.497 313.251,66.718 314.858,66.069 315.945,64.72 316.221,62.908 315.462,61.126      313.862,60.043 311.926,59.994 310.272,61.001 309.424,62.74 286.446,62.74 285.667,61.078 284.142,60.057 282.315,59.959      280.694,60.822    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline i:knockout="Off" points="     236.537,59.959 234.916,60.822 233.973,62.394 233.973,64.228 234.916,65.8 236.537,66.663 238.365,66.567 239.89,65.544      240.669,63.884 263.651,63.884 264.362,65.464 265.752,66.497 267.47,66.718 269.083,66.069 270.169,64.72 270.444,62.908      269.685,61.126 268.084,60.043 266.15,59.994 264.496,61.001 263.651,62.74 240.669,62.74 239.89,61.078 238.365,60.057      236.537,59.959    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     51.799,65.8 53.42,66.663 55.251,66.567 56.773,65.544 57.551,63.884 80.534,63.884 81.248,65.464 82.638,66.497 84.359,66.718      85.968,66.069 87.053,64.72 87.332,62.908 86.572,61.126 84.968,60.043 83.036,59.994 81.381,61.001 80.534,62.74 57.551,62.74      56.773,61.078 55.251,60.057 53.42,59.959 51.799,60.822 50.856,62.394 50.856,64.228 51.799,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     39.19,60.043 37.258,59.994 35.604,61.001 34.756,62.74 11.776,62.74 10.995,61.078 9.474,60.057 7.644,59.959 6.024,60.822      5.079,62.394 5.079,64.228 6.024,65.8 7.644,66.663 9.474,66.567 10.995,65.544 11.776,63.884 34.756,63.884 35.471,65.464      36.86,66.497 38.581,66.718 40.19,66.069 41.275,64.72 41.555,62.908 40.794,61.126 39.19,60.043    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     212.028,26.498 211.083,28.07 211.083,29.899 212.028,31.472 213.647,32.336 215.479,32.241 217,31.216 217.778,29.556      240.761,29.556 241.474,31.138 242.864,32.17 244.581,32.387 246.193,31.743 247.282,30.394 247.554,28.582 246.797,26.798      245.195,25.713 243.262,25.666 241.608,26.673 240.761,28.414 217.778,28.414 217,26.751 215.479,25.729 213.647,25.633      212.028,26.498    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     165.298,29.899 166.242,31.472 167.862,32.336 169.693,32.241 171.216,31.216 171.995,29.556 194.981,29.556 195.693,31.138      197.084,32.17 198.803,32.387 200.413,31.743 201.5,30.394 201.778,28.582 201.018,26.798 199.417,25.713 197.483,25.666      195.828,26.673 194.981,28.414 171.995,28.414 171.216,26.751 169.693,25.729 167.862,25.633 166.242,26.498 165.298,28.07      165.298,29.899    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     119.523,28.07 119.523,29.899 120.466,31.472 122.086,32.336 123.92,32.241 125.439,31.216 126.218,29.556 149.201,29.556      149.913,31.138 151.307,32.17 153.023,32.387 154.633,31.743 155.719,30.394 155.999,28.582 155.237,26.798 153.634,25.713      151.703,25.666 150.047,26.673 149.201,28.414 126.218,28.414 125.439,26.751 123.92,25.729 122.086,25.633 120.466,26.498      119.523,28.07    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     28.911,26.498 27.967,28.07 27.967,29.899 28.911,31.472 30.531,32.336 32.362,32.241 33.885,31.216 34.662,29.556      57.645,29.556 58.359,31.138 59.749,32.17 61.47,32.387 63.079,31.743 64.164,30.394 64.443,28.582 63.684,26.798 62.079,25.713      60.147,25.666 58.492,26.673 57.645,28.414 34.662,28.414 33.885,26.751 32.362,25.729 30.531,25.633 28.911,26.498    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="313.208" x2="320.827" y1="126.257" y2="118.64"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="308.356" x2="319.799" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="303.499" x2="314.941" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="298.642" x2="310.084" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="293.788" x2="305.232" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="288.933" x2="300.373" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="284.076" x2="295.522" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="279.221" x2="290.666" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="274.367" x2="285.812" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="269.511" x2="280.956" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="264.655" x2="276.099" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="259.8" x2="271.246" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="254.944" x2="266.389" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="250.09" x2="261.535" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="245.232" x2="256.677" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="240.377" x2="251.821" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="235.522" x2="246.964" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="230.667" x2="242.112" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="228.38" x2="237.252" y1="123.687" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="228.189" x2="232.4" y1="119.021" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="315.98" x2="320.827" y1="11.82" y2="6.974"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="311.122" x2="320.196" y1="11.82" y2="2.747"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="306.269" x2="317.512" y1="11.82" y2="0.577"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="301.414" x2="312.854" y1="11.82" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="297.939" x2="308" y1="10.44" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="296.194" x2="303.146" y1="7.329" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="291.422" x2="298.288" y1="7.242" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="286.569" x2="293.433" y1="7.242" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="281.71" x2="288.578" y1="7.242" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="276.856" x2="283.725" y1="7.242" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="272" x2="278.867" y1="7.242" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="267.146" x2="274.012" y1="7.242" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="262.288" x2="269.157" y1="7.242" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="257.435" x2="264.304" y1="7.242" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="248" x2="259.444" y1="11.82" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="243.147" x2="254.59" y1="11.82" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="238.292" x2="249.736" y1="11.82" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="233.435" x2="244.879" y1="11.82" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="229.271" x2="240.024" y1="11.13" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="229.271" x2="235.171" y1="6.276" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="225.809" x2="228.38" y1="126.257" y2="123.687"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="220.956" x2="228.189" y1="126.257" y2="119.021"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="216.101" x2="227.545" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="211.245" x2="222.688" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="206.387" x2="217.835" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="201.533" x2="212.979" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="196.675" x2="208.122" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="191.82" x2="203.266" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="186.963" x2="198.411" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="182.107" x2="193.553" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="177.25" x2="188.697" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="172.395" x2="183.841" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="167.54" x2="178.983" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="162.683" x2="174.128" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="157.83" x2="169.272" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="152.975" x2="164.417" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="148.119" x2="159.563" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="143.263" x2="154.708" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="138.409" x2="149.853" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="133.551" x2="144.996" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="128.697" x2="140.141" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="123.842" x2="135.287" y1="126.257" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="119.042" x2="130.43" y1="126.198" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="115.856" x2="125.575" y1="124.53" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="114.819" x2="120.72" y1="120.712" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="114.819" x2="115.863" y1="115.853" y2="114.812"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     80.534,62.74 81.381,61.001 83.036,59.994 84.968,60.043 86.572,61.126 87.332,62.908 87.053,64.72 85.968,66.069 84.359,66.718      82.638,66.497 81.248,65.464 80.534,63.884 57.551,63.884 56.773,65.544 55.251,66.567 53.42,66.663 51.799,65.8 50.856,64.228      50.856,62.394 51.799,60.822 53.42,59.959 55.251,60.057 56.773,61.078 57.551,62.74 80.534,62.74    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="336.849" x2="329.982" y1="126.257" y2="126.257"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="7.242" x2="0.375" y1="126.257" y2="126.257"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="329.982" x2="329.982" y1="114.812" y2="126.257"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="7.242" x2="7.242" y1="114.812" y2="126.257"/>
+			
+				<path d="     M297.939,9.531c0-0.607-0.243-1.189-0.672-1.618c-0.428-0.43-1.011-0.67-1.619-0.67" fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<path d="     M254.451,7.242c-0.61,0-1.19,0.241-1.621,0.67c-0.429,0.429-0.67,1.011-0.67,1.618" fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="252.16" x2="252.16" y1="9.531" y2="11.82"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="297.939" x2="297.939" y1="9.531" y2="11.82"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="295.648" x2="254.451" y1="7.242" y2="7.242"/>
+			
+				<path d="     M114.819,121.679c0,1.213,0.482,2.379,1.341,3.238c0.858,0.857,2.022,1.34,3.237,1.34" fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<path d="     M316.249,126.257c1.215,0,2.378-0.482,3.237-1.34c0.858-0.859,1.341-2.025,1.341-3.238" fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="320.827" x2="320.827" y1="114.812" y2="121.679"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="304.806" x2="281.917" y1="55.301" y2="55.301"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="304.806" x2="281.917" y1="46.148" y2="46.148"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="304.806" x2="304.806" y1="27.841" y2="55.301"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="281.917" x2="281.917" y1="27.841" y2="55.301"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="304.806" x2="281.917" y1="27.841" y2="27.841"/>
+			
+				<path d="     M320.827,4.953c0-1.214-0.482-2.379-1.341-3.237c-0.859-0.858-2.022-1.341-3.237-1.341" fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<path d="     M233.848,0.375c-1.213,0-2.378,0.483-3.234,1.341c-0.859,0.858-1.343,2.022-1.343,3.237" fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="229.271" x2="229.271" y1="4.953" y2="11.82"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="320.827" x2="320.827" y1="4.953" y2="11.82"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="316.249" x2="233.848" y1="0.375" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="320.827" x2="160.597" y1="23.264" y2="23.264"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="336.849" x2="336.849" y1="11.82" y2="126.257"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="11.819" x2="4.952" y1="25.551" y2="25.551"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="11.819" x2="11.819" y1="11.82" y2="25.551"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     309.424,62.74 310.272,61.001 311.926,59.994 313.862,60.043 315.462,61.126 316.221,62.908 315.945,64.72 314.858,66.069      313.251,66.718 311.534,66.497 310.14,65.464 309.424,63.884 286.446,63.884 285.667,65.544 284.142,66.567 282.315,66.663      280.694,65.8 279.751,64.228 279.751,62.394 280.694,60.822 282.315,59.959 284.142,60.057 285.667,61.078 286.446,62.74      309.424,62.74    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline i:knockout="Off" points="     263.651,62.74 264.496,61.001 266.15,59.994 268.084,60.043 269.685,61.126 270.444,62.908 270.169,64.72 269.083,66.069      267.47,66.718 265.752,66.497 264.362,65.464 263.651,63.884 240.669,63.884 239.89,65.544 238.365,66.567 236.537,66.663      234.916,65.8 233.973,64.228 233.973,62.394 234.916,60.822 236.537,59.959 238.365,60.057 239.89,61.078 240.669,62.74      263.651,62.74    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     34.756,62.74 35.604,61.001 37.258,59.994 39.19,60.043 40.794,61.126 41.555,62.908 41.275,64.72 40.19,66.069 38.581,66.718      36.86,66.497 35.471,65.464 34.756,63.884 11.776,63.884 10.995,65.544 9.474,66.567 7.644,66.663 6.024,65.8 5.079,64.228      5.079,62.394 6.024,60.822 7.644,59.959 9.474,60.057 10.995,61.078 11.776,62.74 34.756,62.74    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     57.645,28.414 58.492,26.673 60.147,25.666 62.079,25.713 63.684,26.798 64.443,28.582 64.164,30.394 63.079,31.743      61.47,32.387 59.749,32.17 58.359,31.138 57.645,29.556 34.662,29.556 33.885,31.216 32.362,32.241 30.531,32.336 28.911,31.472      27.967,29.899 27.967,28.07 28.911,26.498 30.531,25.633 32.362,25.729 33.885,26.751 34.662,28.414 57.645,28.414    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     149.201,28.414 150.047,26.673 151.703,25.666 153.634,25.713 155.237,26.798 155.999,28.582 155.719,30.394 154.633,31.743      153.023,32.387 151.307,32.17 149.913,31.138 149.201,29.556 126.218,29.556 125.439,31.216 123.92,32.241 122.086,32.336      120.466,31.472 119.523,29.899 119.523,28.07 120.466,26.498 122.086,25.633 123.92,25.729 125.439,26.751 126.218,28.414      149.201,28.414    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     194.981,28.414 195.828,26.673 197.483,25.666 199.417,25.713 201.018,26.798 201.778,28.582 201.5,30.394 200.413,31.743      198.803,32.387 197.084,32.17 195.693,31.138 194.981,29.556 171.995,29.556 171.216,31.216 169.693,32.241 167.862,32.336      166.242,31.472 165.298,29.899 165.298,28.07 166.242,26.498 167.862,25.633 169.693,25.729 171.216,26.751 171.995,28.414      194.981,28.414    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     240.761,28.414 241.608,26.673 243.262,25.666 245.195,25.713 246.797,26.798 247.554,28.582 247.282,30.394 246.193,31.743      244.581,32.387 242.864,32.17 241.474,31.138 240.761,29.556 217.778,29.556 217,31.216 215.479,32.241 213.647,32.336      212.028,31.472 211.083,29.899 211.083,28.07 212.028,26.498 213.647,25.633 215.479,25.729 217,26.751 217.778,28.414      240.761,28.414    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="4.952" x2="0.375" y1="11.82" y2="11.82"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="336.849" x2="11.819" y1="11.82" y2="11.82"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="4.952" x2="4.952" y1="11.82" y2="25.551"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="320.827" x2="313.961" y1="23.264" y2="23.264"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="114.819" x2="114.819" y1="114.812" y2="121.679"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="316.249" x2="119.397" y1="126.257" y2="126.257"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="275.049" x2="23.264" y1="34.707" y2="34.707"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="46.153" x2="46.153" y1="34.707" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="23.264" x2="23.264" y1="69.034" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="23.264" x2="23.264" y1="23.264" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="229.271" x2="229.271" y1="34.707" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="275.049" x2="275.049" y1="23.264" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="320.827" x2="0.375" y1="57.592" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="183.489" x2="183.489" y1="34.707" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="137.708" x2="137.708" y1="69.034" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="160.597" x2="160.597" y1="69.034" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="183.489" x2="183.489" y1="57.592" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="206.382" x2="206.382" y1="69.034" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="229.271" x2="229.271" y1="57.592" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="0.375" x2="0.375" y1="11.82" y2="126.257"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="23.264" x2="23.264" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="69.042" x2="69.042" y1="23.264" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="114.819" x2="114.819" y1="23.264" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="252.16" x2="252.16" y1="23.264" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="297.939" x2="297.939" y1="69.034" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="275.049" x2="275.049" y1="57.592" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="252.16" x2="252.16" y1="69.034" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="206.382" x2="206.382" y1="23.264" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="160.597" x2="160.597" y1="23.264" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="137.708" x2="137.708" y1="34.707" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="114.819" x2="114.819" y1="69.034" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="91.931" x2="91.931" y1="34.707" y2="57.592"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="69.042" x2="69.042" y1="69.034" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="320.827" x2="0.375" y1="69.034" y2="69.034"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="275.049" x2="23.264" y1="23.264" y2="23.264"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="336.849" x2="0.375" y1="114.812" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="320.827" x2="0.375" y1="91.923" y2="91.923"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="183.489" x2="183.489" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="46.153" x2="46.153" y1="57.592" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="69.042" x2="69.042" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="91.931" x2="91.931" y1="57.592" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="114.819" x2="114.819" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="137.708" x2="137.708" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="160.597" x2="160.597" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="320.827" x2="320.827" y1="23.264" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="297.939" x2="297.939" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="275.049" x2="275.049" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="252.16" x2="252.16" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="229.271" x2="229.271" y1="91.923" y2="114.812"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75" x1="206.382" x2="206.382" y1="91.923" y2="114.812"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     188.191,62.394 188.191,64.228 189.133,65.8 190.755,66.663 192.586,66.567 194.108,65.544 194.886,63.884 217.873,63.884      218.583,65.464 219.976,66.497 221.695,66.718 223.305,66.069 224.392,64.72 224.668,62.908 223.908,61.126 222.307,60.043      220.375,59.994 218.718,61.001 217.873,62.74 194.886,62.74 194.108,61.078 192.586,60.057 190.755,59.959 189.133,60.822      188.191,62.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     74.688,26.498 73.746,28.07 73.746,29.899 74.688,31.472 76.309,32.336 78.14,32.241 79.662,31.216 80.44,29.556 103.423,29.556      104.137,31.138 105.529,32.17 107.245,32.387 108.854,31.743 109.942,30.394 110.219,28.582 109.461,26.798 107.856,25.713      105.925,25.666 104.272,26.673 103.423,28.414 80.44,28.414 79.662,26.751 78.14,25.729 76.309,25.633 74.688,26.498    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     201.018,26.798 201.778,28.582 201.5,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     279.751,64.228 279.751,62.394 280.694,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     279.751,62.394 280.694,60.822 280.694,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     280.694,65.8 280.694,60.822 282.315,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     280.694,60.822 282.315,59.959 282.315,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     282.315,66.663 282.315,59.959 284.142,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     282.315,59.959 284.142,60.057 284.142,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     284.142,66.567 284.142,60.057 285.667,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     284.142,60.057 285.667,61.078 285.667,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     285.667,65.544 285.667,61.078 286.446,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     285.667,61.078 286.446,62.74 286.446,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     286.446,63.884 286.446,62.74 309.424,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     286.446,62.74 309.424,62.74 309.424,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     309.424,63.884 309.424,62.74 310.14,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     309.424,62.74 310.272,61.001 310.14,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     310.14,65.464 310.272,61.001 311.534,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     310.272,61.001 311.926,59.994 311.534,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     311.534,66.497 311.926,59.994 313.251,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     311.926,59.994 313.862,60.043 313.251,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     313.251,66.718 313.862,60.043 314.858,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     313.862,60.043 315.462,61.126 314.858,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     314.858,66.069 315.462,61.126 315.945,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     315.462,61.126 316.221,62.908 315.945,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     233.973,64.228 233.973,62.394 234.916,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     233.973,62.394 234.916,60.822 234.916,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     234.916,65.8 234.916,60.822 236.537,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     234.916,60.822 236.537,59.959 236.537,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     236.537,66.663 236.537,59.959 238.365,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     236.537,59.959 238.365,60.057 238.365,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     238.365,66.567 238.365,60.057 239.89,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     238.365,60.057 239.89,61.078 239.89,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     239.89,65.544 239.89,61.078 240.669,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     239.89,61.078 240.669,62.74 240.669,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     240.669,63.884 240.669,62.74 263.651,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     240.669,62.74 263.651,62.74 263.651,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     263.651,63.884 263.651,62.74 264.362,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     263.651,62.74 264.496,61.001 264.362,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     264.362,65.464 264.496,61.001 265.752,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     264.496,61.001 266.15,59.994 265.752,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     265.752,66.497 266.15,59.994 267.47,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     266.15,59.994 268.084,60.043 267.47,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     267.47,66.718 268.084,60.043 269.083,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     268.084,60.043 269.685,61.126 269.083,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     269.083,66.069 269.685,61.126 270.169,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     269.685,61.126 270.444,62.908 270.169,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     188.191,64.228 188.191,62.394 189.133,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     188.191,62.394 189.133,60.822 189.133,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     189.133,65.8 189.133,60.822 190.755,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     189.133,60.822 190.755,59.959 190.755,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     190.755,66.663 190.755,59.959 192.586,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     190.755,59.959 192.586,60.057 192.586,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     192.586,66.567 192.586,60.057 194.108,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     192.586,60.057 194.108,61.078 194.108,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     194.108,65.544 194.108,61.078 194.886,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     194.108,61.078 194.886,62.74 194.886,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     194.886,63.884 194.886,62.74 217.873,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     194.886,62.74 217.873,62.74 217.873,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     217.873,63.884 217.873,62.74 218.583,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     217.873,62.74 218.718,61.001 218.583,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     218.583,65.464 218.718,61.001 219.976,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     218.718,61.001 220.375,59.994 219.976,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     219.976,66.497 220.375,59.994 221.695,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     220.375,59.994 222.307,60.043 221.695,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     221.695,66.718 222.307,60.043 223.305,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     222.307,60.043 223.908,61.126 223.305,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     223.305,66.069 223.908,61.126 224.392,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     223.908,61.126 224.668,62.908 224.392,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     211.083,29.899 211.083,28.07 212.028,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     211.083,28.07 212.028,26.498 212.028,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     212.028,31.472 212.028,26.498 213.647,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     212.028,26.498 213.647,25.633 213.647,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     213.647,32.336 213.647,25.633 215.479,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     213.647,25.633 215.479,25.729 215.479,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     215.479,32.241 215.479,25.729 217,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     215.479,25.729 217,26.751 217,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     217,31.216 217,26.751 217.778,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     217,26.751 217.778,28.414 217.778,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     217.778,29.556 217.778,28.414 240.761,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     217.778,28.414 240.761,28.414 240.761,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     240.761,29.556 240.761,28.414 241.474,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     240.761,28.414 241.608,26.673 241.474,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     241.474,31.138 241.608,26.673 242.864,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     241.608,26.673 243.262,25.666 242.864,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     242.864,32.17 243.262,25.666 244.581,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     243.262,25.666 245.195,25.713 244.581,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     244.581,32.387 245.195,25.713 246.193,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     245.195,25.713 246.797,26.798 246.193,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     246.193,31.743 246.797,26.798 247.282,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     246.797,26.798 247.554,28.582 247.282,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     165.298,29.899 165.298,28.07 166.242,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     165.298,28.07 166.242,26.498 166.242,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     166.242,31.472 166.242,26.498 167.862,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     166.242,26.498 167.862,25.633 167.862,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     167.862,32.336 167.862,25.633 169.693,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     167.862,25.633 169.693,25.729 169.693,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     169.693,32.241 169.693,25.729 171.216,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     169.693,25.729 171.216,26.751 171.216,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     171.216,31.216 171.216,26.751 171.995,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     171.216,26.751 171.995,28.414 171.995,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     171.995,29.556 171.995,28.414 194.981,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     171.995,28.414 194.981,28.414 194.981,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     194.981,29.556 194.981,28.414 195.693,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     194.981,28.414 195.828,26.673 195.693,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     195.693,31.138 195.828,26.673 197.084,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     195.828,26.673 197.483,25.666 197.084,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     197.084,32.17 197.483,25.666 198.803,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     197.483,25.666 199.417,25.713 198.803,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     198.803,32.387 199.417,25.713 200.413,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     199.417,25.713 201.018,26.798 200.413,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     200.413,31.743 201.018,26.798 201.5,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     201.018,26.798 201.778,28.582 201.5,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     119.523,29.899 119.523,28.07 120.466,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     119.523,28.07 120.466,26.498 120.466,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     120.466,31.472 120.466,26.498 122.086,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     120.466,26.498 122.086,25.633 122.086,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     122.086,32.336 122.086,25.633 123.92,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     122.086,25.633 123.92,25.729 123.92,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     123.92,32.241 123.92,25.729 125.439,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     123.92,25.729 125.439,26.751 125.439,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     125.439,31.216 125.439,26.751 126.218,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     125.439,26.751 126.218,28.414 126.218,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     126.218,29.556 126.218,28.414 149.201,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     126.218,28.414 149.201,28.414 149.201,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     149.201,29.556 149.201,28.414 149.913,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     149.201,28.414 150.047,26.673 149.913,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     149.913,31.138 150.047,26.673 151.307,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     150.047,26.673 151.703,25.666 151.307,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     151.307,32.17 151.703,25.666 153.023,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     151.703,25.666 153.634,25.713 153.023,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     153.023,32.387 153.634,25.713 154.633,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     153.634,25.713 155.237,26.798 154.633,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     154.633,31.743 155.237,26.798 155.719,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     155.237,26.798 155.999,28.582 155.719,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     73.746,29.899 73.746,28.07 74.688,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     73.746,28.07 74.688,26.498 74.688,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     74.688,31.472 74.688,26.498 76.309,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     74.688,26.498 76.309,25.633 76.309,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     76.309,32.336 76.309,25.633 78.14,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     76.309,25.633 78.14,25.729 78.14,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     78.14,32.241 78.14,25.729 79.662,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     78.14,25.729 79.662,26.751 79.662,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     79.662,31.216 79.662,26.751 80.44,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     79.662,26.751 80.44,28.414 80.44,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     80.44,29.556 80.44,28.414 103.423,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     80.44,28.414 103.423,28.414 103.423,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     103.423,29.556 103.423,28.414 104.137,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     103.423,28.414 104.272,26.673 104.137,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     104.137,31.138 104.272,26.673 105.529,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     104.272,26.673 105.925,25.666 105.529,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     105.529,32.17 105.925,25.666 107.245,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     105.925,25.666 107.856,25.713 107.245,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     107.245,32.387 107.856,25.713 108.854,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     107.856,25.713 109.461,26.798 108.854,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     108.854,31.743 109.461,26.798 109.942,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     109.461,26.798 110.219,28.582 109.942,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     27.967,29.899 27.967,28.07 28.911,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     27.967,28.07 28.911,26.498 28.911,31.472    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     28.911,31.472 28.911,26.498 30.531,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     28.911,26.498 30.531,25.633 30.531,32.336    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     30.531,32.336 30.531,25.633 32.362,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     30.531,25.633 32.362,25.729 32.362,32.241    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     32.362,32.241 32.362,25.729 33.885,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     32.362,25.729 33.885,26.751 33.885,31.216    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     33.885,31.216 33.885,26.751 34.662,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     33.885,26.751 34.662,28.414 34.662,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     34.662,29.556 34.662,28.414 57.645,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     34.662,28.414 57.645,28.414 57.645,29.556    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     57.645,29.556 57.645,28.414 58.359,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     57.645,28.414 58.492,26.673 58.359,31.138    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     58.359,31.138 58.492,26.673 59.749,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     58.492,26.673 60.147,25.666 59.749,32.17    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     59.749,32.17 60.147,25.666 61.47,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     60.147,25.666 62.079,25.713 61.47,32.387    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     61.47,32.387 62.079,25.713 63.079,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     62.079,25.713 63.684,26.798 63.079,31.743    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     63.079,31.743 63.684,26.798 64.164,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     63.684,26.798 64.443,28.582 64.164,30.394    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     50.856,64.228 50.856,62.394 51.799,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     50.856,62.394 51.799,60.822 51.799,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     51.799,65.8 51.799,60.822 53.42,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     51.799,60.822 53.42,59.959 53.42,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     53.42,66.663 53.42,59.959 55.251,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     53.42,59.959 55.251,60.057 55.251,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     55.251,66.567 55.251,60.057 56.773,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     55.251,60.057 56.773,61.078 56.773,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     56.773,65.544 56.773,61.078 57.551,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     56.773,61.078 57.551,62.74 57.551,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     57.551,63.884 57.551,62.74 80.534,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     57.551,62.74 80.534,62.74 80.534,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     80.534,63.884 80.534,62.74 81.248,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     80.534,62.74 81.381,61.001 81.248,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     81.248,65.464 81.381,61.001 82.638,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     81.381,61.001 83.036,59.994 82.638,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     82.638,66.497 83.036,59.994 84.359,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     83.036,59.994 84.968,60.043 84.359,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     84.359,66.718 84.968,60.043 85.968,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     84.968,60.043 86.572,61.126 85.968,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     85.968,66.069 86.572,61.126 87.053,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     86.572,61.126 87.332,62.908 87.053,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     5.079,64.228 5.079,62.394 6.024,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     5.079,62.394 6.024,60.822 6.024,65.8    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     6.024,65.8 6.024,60.822 7.644,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     6.024,60.822 7.644,59.959 7.644,66.663    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     7.644,66.663 7.644,59.959 9.474,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     7.644,59.959 9.474,60.057 9.474,66.567    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     9.474,66.567 9.474,60.057 10.995,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     9.474,60.057 10.995,61.078 10.995,65.544    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     10.995,65.544 10.995,61.078 11.776,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     10.995,61.078 11.776,62.74 11.776,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     11.776,63.884 11.776,62.74 34.756,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     11.776,62.74 34.756,62.74 34.756,63.884    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     34.756,63.884 34.756,62.74 35.471,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     34.756,62.74 35.604,61.001 35.471,65.464    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     35.471,65.464 35.604,61.001 36.86,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     35.604,61.001 37.258,59.994 36.86,66.497    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     36.86,66.497 37.258,59.994 38.581,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     37.258,59.994 39.19,60.043 38.581,66.718    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     38.581,66.718 39.19,60.043 40.19,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     39.19,60.043 40.794,61.126 40.19,66.069    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     40.19,66.069 40.794,61.126 41.275,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+			
+				<polygon i:knockout="Off" points="     40.794,61.126 41.555,62.908 41.275,64.72    " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="500" stroke-width="0.75"/>
+		</g>
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#FFFF4F004F00" id="_x30__1_">
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_1_" transform="matrix(1 0 0 1 33.2607 48.3691)">1</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_2_" transform="matrix(1 0 0 1 56.0435 48.2168)">2</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_3_" transform="matrix(1 0 0 1 78.7607 48.2168)">3</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_4_" transform="matrix(1 0 0 1 101.6841 48.2168)">4</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_5_" transform="matrix(1 0 0 1 124.6333 48.2168)">5</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_6_" transform="matrix(1 0 0 1 147.5576 48.2168)">6</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_7_" transform="matrix(1 0 0 1 170.4565 48.1309)">7</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_8_" transform="matrix(1 0 0 1 193.4468 48.2168)">8</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_9_" transform="matrix(1 0 0 1 216.2729 48.2168)">9</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_10_" transform="matrix(1 0 0 1 236.3628 48.2168)">10</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_11_" transform="matrix(1 0 0 1 259.6069 48.2168)">11</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_12_" transform="matrix(1 0 0 1 7.5444 82.4824)">12</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_13_" transform="matrix(1 0 0 1 30.5645 82.4824)">13</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_14_" transform="matrix(1 0 0 1 53.3472 82.4824)">14</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_15_" transform="matrix(1 0 0 1 76.0645 82.4824)">15</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_16_" transform="matrix(1 0 0 1 98.9878 82.4824)">16</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_17_" transform="matrix(1 0 0 1 121.937 82.4824)">17</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_18_" transform="matrix(1 0 0 1 144.8613 82.4824)">18</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_19_" transform="matrix(1 0 0 1 167.7593 82.3965)">19</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_20_" transform="matrix(1 0 0 1 190.7495 82.4824)">20</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_21_" transform="matrix(1 0 0 1 213.5757 82.4824)">21</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_22_" transform="matrix(1 0 0 1 236.3628 82.4824)">22</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_23_" transform="matrix(1 0 0 1 259.2925 82.4824)">23</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_24_" transform="matrix(1 0 0 1 282.2437 82.4824)">24</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_25_" transform="matrix(1 0 0 1 305.1567 82.4824)">25</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_26_" transform="matrix(1 0 0 1 7.5972 105.4727)">26</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_27_" transform="matrix(1 0 0 1 30.5645 105.4727)">27</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_28_" transform="matrix(1 0 0 1 53.3472 105.4727)">28</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_29_" transform="matrix(1 0 0 1 76.0645 105.4727)">29</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_30_" transform="matrix(1 0 0 1 98.9878 105.4727)">30</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_31_" transform="matrix(1 0 0 1 121.937 105.4727)">31</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_32_" transform="matrix(1 0 0 1 144.8613 105.4727)">32</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_33_" transform="matrix(1 0 0 1 167.7593 105.3867)">33</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_34_" transform="matrix(1 0 0 1 190.7495 105.4727)">34</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_35_" transform="matrix(1 0 0 1 213.5757 105.4727)">35</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_36_" transform="matrix(1 0 0 1 236.3628 105.4727)">36</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_37_" transform="matrix(1 0 0 1 259.2925 105.4727)">37</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_38_" transform="matrix(1 0 0 1 282.2437 105.4727)">38</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_39_" transform="matrix(1 0 0 1 305.1567 105.4727)">39</text>
+			</switch>
+		</g>
+	</g>
+</switch>
+
+<script type="text/javascript" xlink:href="../../scripts/svgfig_faceview.js"/></svg>

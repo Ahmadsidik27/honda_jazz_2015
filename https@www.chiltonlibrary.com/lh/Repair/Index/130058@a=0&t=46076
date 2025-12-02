@@ -1,0 +1,727 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;vVXoTQt0MMSWQCF7fnxnfHT4qeYBlYicLVaiKiB_Ih3prH5BPIg08Ao2JJ7f4QSI8Tz5zAAM9KJ7gJLYrf25ij-EyJTGARLFEpZdQUJt12I1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB02P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=0&t=20445" style="white-space: normal !important">
+                                            Diagnostics
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=0&t=39684" style="white-space: normal !important">
+                                            Control System DTCs
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=0&t=46032" style="white-space: normal !important">
+                                            EPS Control Unit
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=0&t=46076" style="white-space: normal !important">
+                                            C1432-62
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="C0051-96" data-url="130058@a=-1&t=46338">
+                                    C0051-96
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C0063-96" data-url="130058@a=-1&t=46345">
+                                    C0063-96
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1400-13" data-url="130058@a=-1&t=46268">
+                                    C1400-13
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1400-14" data-url="130058@a=-1&t=46297">
+                                    C1400-14
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1400-1D" data-url="130058@a=-1&t=46078">
+                                    C1400-1D
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1403-14" data-url="130058@a=-1&t=46145">
+                                    C1403-14
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1403-29" data-url="130058@a=-1&t=46323">
+                                    C1403-29
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1404-11" data-url="130058@a=-1&t=46037">
+                                    C1404-11
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1404-13" data-url="130058@a=-1&t=46115">
+                                    C1404-13
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1405-11" data-url="130058@a=-1&t=46104">
+                                    C1405-11
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1405-13" data-url="130058@a=-1&t=46356">
+                                    C1405-13
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1406-11" data-url="130058@a=-1&t=46376">
+                                    C1406-11
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1406-13" data-url="130058@a=-1&t=46379">
+                                    C1406-13
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1420-29" data-url="130058@a=-1&t=46361">
+                                    C1420-29
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1421-14" data-url="130058@a=-1&t=46286">
+                                    C1421-14
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1422-14" data-url="130058@a=-1&t=46275">
+                                    C1422-14
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1423-14" data-url="130058@a=-1&t=46179">
+                                    C1423-14
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="C1432-62" data-url="130058@a=-1&t=46076">
+                                    C1432-62
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="EPS DTC Troubleshooting Index" data-url="130058@a=155455&t=46360">
+                                    EPS DTC Troubleshooting Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="How to Troubleshoot the EPS" data-url="130058@a=153553&t=46212">
+                                    How to Troubleshoot the EPS
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U0029-00" data-url="130058@a=-1&t=46260">
+                                    U0029-00
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U0100-00" data-url="130058@a=-1&t=46349">
+                                    U0100-00
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U0122-00" data-url="130058@a=-1&t=46152">
+                                    U0122-00
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U0126-00" data-url="130058@a=-1&t=46125">
+                                    U0126-00
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U0416-68" data-url="130058@a=-1&t=46093">
+                                    U0416-68
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U3000-49" data-url="130058@a=-1&t=46082">
+                                    U3000-49
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U3000-51" data-url="130058@a=-1&t=46262">
+                                    U3000-51
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U3000-55" data-url="130058@a=-1&t=46088">
+                                    U3000-55
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U3003-16" data-url="130058@a=-1&t=46074">
+                                    U3003-16
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="U3003-17" data-url="130058@a=-1&t=46258">
+                                    U3003-17
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+                                            <h1>C1432-62</h1>
+                                            <hr class="linkList" />
+                                            <ul class="linkList">
+                                                        <li class="linkDown" title="C0051-96">
+                                                            <a class="linkDown" href="130058@a=-1&t=46338">C0051-96</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C0063-96">
+                                                            <a class="linkDown" href="130058@a=-1&t=46345">C0063-96</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1400-13">
+                                                            <a class="linkDown" href="130058@a=-1&t=46268">C1400-13</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1400-14">
+                                                            <a class="linkDown" href="130058@a=-1&t=46297">C1400-14</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1400-1D">
+                                                            <a class="linkDown" href="130058@a=-1&t=46078">C1400-1D</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1403-14">
+                                                            <a class="linkDown" href="130058@a=-1&t=46145">C1403-14</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1403-29">
+                                                            <a class="linkDown" href="130058@a=-1&t=46323">C1403-29</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1404-11">
+                                                            <a class="linkDown" href="130058@a=-1&t=46037">C1404-11</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1404-13">
+                                                            <a class="linkDown" href="130058@a=-1&t=46115">C1404-13</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1405-11">
+                                                            <a class="linkDown" href="130058@a=-1&t=46104">C1405-11</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1405-13">
+                                                            <a class="linkDown" href="130058@a=-1&t=46356">C1405-13</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1406-11">
+                                                            <a class="linkDown" href="130058@a=-1&t=46376">C1406-11</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1406-13">
+                                                            <a class="linkDown" href="130058@a=-1&t=46379">C1406-13</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1420-29">
+                                                            <a class="linkDown" href="130058@a=-1&t=46361">C1420-29</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1421-14">
+                                                            <a class="linkDown" href="130058@a=-1&t=46286">C1421-14</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1422-14">
+                                                            <a class="linkDown" href="130058@a=-1&t=46275">C1422-14</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1423-14">
+                                                            <a class="linkDown" href="130058@a=-1&t=46179">C1423-14</a>
+                                                        </li>
+                                                        <li class="linkDown" title="C1432-62">
+                                                            <a class="linkDown" href="130058@a=-1&t=46076">C1432-62</a>
+                                                        </li>
+                                                        <li class="linkDown" title="EPS DTC Troubleshooting Index">
+                                                            <a class="linkDown" href="130058@a=155455&t=46360">EPS DTC Troubleshooting Index</a>
+                                                        </li>
+                                                        <li class="linkDown" title="How to Troubleshoot the EPS">
+                                                            <a class="linkDown" href="130058@a=153553&t=46212">How to Troubleshoot the EPS</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U0029-00">
+                                                            <a class="linkDown" href="130058@a=-1&t=46260">U0029-00</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U0100-00">
+                                                            <a class="linkDown" href="130058@a=-1&t=46349">U0100-00</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U0122-00">
+                                                            <a class="linkDown" href="130058@a=-1&t=46152">U0122-00</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U0126-00">
+                                                            <a class="linkDown" href="130058@a=-1&t=46125">U0126-00</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U0416-68">
+                                                            <a class="linkDown" href="130058@a=-1&t=46093">U0416-68</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U3000-49">
+                                                            <a class="linkDown" href="130058@a=-1&t=46082">U3000-49</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U3000-51">
+                                                            <a class="linkDown" href="130058@a=-1&t=46262">U3000-51</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U3000-55">
+                                                            <a class="linkDown" href="130058@a=-1&t=46088">U3000-55</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U3003-16">
+                                                            <a class="linkDown" href="130058@a=-1&t=46074">U3003-16</a>
+                                                        </li>
+                                                        <li class="linkDown" title="U3003-17">
+                                                            <a class="linkDown" href="130058@a=-1&t=46258">U3003-17</a>
+                                                        </li>
+                                            </ul>
+                                            <hr class="linkList" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 46076,
+            ArticleId: 0,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

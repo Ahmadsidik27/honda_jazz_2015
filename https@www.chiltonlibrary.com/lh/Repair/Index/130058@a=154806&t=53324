@@ -1,0 +1,1135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;m4MRzJGvdJCDJHXPdcwIT1-KL1UPFzIGkNnPX5Ik18ccSAaSm31-riJ76irGoKyVYf2QKqLOQLJvqMe7RmC7tmmLPXIIn7d2oqS1SP046GE1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB01P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154806&t=20443" style="white-space: normal !important">
+                                            Fuel System
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154806&t=53228" style="white-space: normal !important">
+                                            Fuel Supply System
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154806&t=53323" style="white-space: normal !important">
+                                            Injectors
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154806&t=53324" style="white-space: normal !important">
+                                            Injector Removal and Installation
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="Injector Removal and Installation" data-url="130058@a=154806&t=53324">
+                                    Injector Removal and Installation
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c154806_257c53324"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>Injector Removal and Installation</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>Injector Removal and Installation</h6>
+        <p class="bodyText"><b>Special Tool Required</b></p><br><table class="table table-bordered repair_table">
+          <thead class="repair_table_header">
+            <tr>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="1">Image</th>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="2">Description/Tool Number</th>
+            </tr>
+          </thead>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/9576256.gif" name="9576256" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X9576256"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/9576256.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Pick Up Tool 070AC-5A0A100</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/9507995.gif" name="9507995" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X9507995"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/9507995.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Injector Seal Installer Kit 070AG-5A0A100</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText"><b>Removal</b></p>
+        <p class="bodyText">NOTE: When replacing the injector, you must replace all injectors as an assembly and the fuel joint pipe. Failure to do so will cause poor engine performance and fuel leaks.</p>
+        <ol start="1" type="1">
+          <li>
+            <p><a href="130058@a=0&t=53333">Fuel Pressure - Relieve</a></p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p><a href="130058@a=0&t=53361">Throttle Body - Remove</a></p>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>High Pressure Fuel Pump Cover - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015929_6.0_disp.gif" name="5131_6.0_enu_14015929_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015929_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Fuel Rail Cover - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015930_6.0_disp.gif" name="5131_6.0_enu_14015930_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015930_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p>Fuel Joint Pipe - Remove</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the quick-connect fitting cover (A).</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015931_6.0_disp.gif" name="5131_6.0_enu_14015931_6.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5131_6.0_enu_14015931_6.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015931_6.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=53257">Disconnect the quick-connect fitting</a> (B).</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the fuel joint pipe bracket (C).</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Move the harness holder (D), and remove the fuel joint pipe (E).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="6" type="1">
+          <li>
+            <p>Fuel Pipe and Injector - Remove</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015932_6.0_disp.gif" name="5131_6.0_enu_14015932_6.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5131_6.0_enu_14015932_6.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015932_6.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Disconnect the connectors (A).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Carefully remove the fuel rail (B) with the injectors (C) straight from the cylinder head.</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>If the injector remains on the cylinder head, carefully remove the injector straight from the cylinder head.</p>
+                  </li>
+                  <li>
+                    <p>Note the cylinder number of the injector, and install it to the same cylinder when reinstalling.</p>
+                  </li>
+                  <li>
+                    <p>If you replace the injector, the fuel rail, or the cylinder head, use a new injector clip (D).</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="7" type="1">
+          <li>
+            <p>Injector - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015933_6.0_disp.gif" name="5131_6.0_enu_14015933_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015933_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the injectors (A) from the fuel rail.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the injector clip (B), the O-ring (C) and the back-up ring (D) from the injector.</p>
+                <p>NOTE: If you replace the injector, the fuel rail, or the cylinder head, use a new injector clip, O-ring, and back-up ring.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015934_6.0_disp.gif" name="5131_6.0_enu_14015934_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015934_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="3" type="1">
+              <li>
+                <p>Using the pick up tool (A), carefully remove the seal (B) from the injector.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Installation</b></p>
+        <p class="bodyText">NOTE: When replacing the injector, you must replace all injectors as an assembly and the fuel joint pipe. Failure to do so will cause poor engine performance and fuel leaks.</p>
+        <ol start="1" type="1">
+          <li>
+            <p>Injector Seal - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015935_6.0_disp.gif" name="5131_6.0_enu_14015935_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015935_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>With a paper towel, carefully wipe off any carbon from the area (A) shown.</p>
+              </li>
+            </ol>
+            <p>NOTE:</p>
+            <ul>
+              <li>
+                <p>Do not wipe off the tip area (B) of the injector as it may be damaged.</p>
+              </li>
+              <li>
+                <p>If the tip of the injector is dirty or clogged, it must be replaced. The injectors cannot be cleaned.</p>
+              </li>
+            </ul>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015936_6.0_disp.gif" name="5131_6.0_enu_14015936_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015936_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="2" type="1">
+              <li>
+                <p>Quickly push a new seal (A) down to the groove (B) of the injector using the seal guide tool (C) and the seal installer (D).</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015937_6.0_disp.gif" name="5131_6.0_enu_14015937_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015937_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="3" type="1">
+              <li>
+                <p>Joint the sizing tools (A), then slide them as a set onto the seal (B) until tools touch to the injector stepped surface (C) as shown, and hold the tools to reform the seal for 30 seconds or more.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015938_6.0_disp.gif" name="5131_6.0_enu_14015938_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015938_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="4" type="1">
+              <li>
+                <p>Remove the sizing tool, and check that the seal is installed correctly.</p>
+                <p>NOTE: When cleaning the sizing tool, be careful not to scratch the sizing tool bore.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Injector - Install</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015939_6.0_disp.gif" name="5131_6.0_enu_14015939_6.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5131_6.0_enu_14015939_6.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015939_6.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="1" type="1">
+              <li>
+                <p>Install a new back-up ring (A) and a new O-ring (B) on the injector (C).</p>
+              </li>
+            </ol>
+            <p>NOTE:</p>
+            <ul>
+              <li>
+                <p>Set the direction of the back-up ring as shown</p>
+              </li>
+              <li>
+                <p>Check that the back-up ring sets correctly after installation.</p>
+              </li>
+              <li>
+                <p>Use compressed air to insure that there are no dust or debris around the ring.</p>
+              </li>
+            </ul>
+            <ol start="2" type="1">
+              <li>
+                <p>Coat the O-ring with clean engine oil, then install the injector onto the fuel rail (D) with a new clip (E).</p>
+                <p>NOTE: When installing the injector, be sure to protect the injector from dust or debris. </p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Fuel Pipe and Fuel Injector - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015940_6.0_disp.gif" name="5131_6.0_enu_14015940_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015940_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Coat the injector holes on the cylinder head (A) with clean engine oil.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Carefully install the fuel rail (B) with the injectors into the cylinder head straight and equal.</p>
+                <p>NOTE: When installing the injector, protect the tip of the injector from dust or debris.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the nuts (C), and tighten them slowly in an alternate pattern until the fuel rail sits on the cylinder head.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Tighten the nuts and the bolts (D) to the specified torque.</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Connect the connectors (E).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Fuel Joint Pipe - Install</p>
+            <p>NOTE: </p>
+            <ul>
+              <li>
+                <p>Before you install the fuel joint pipe (A), loosen the high pressure fuel pump mounting bolts (B).</p>
+              </li>
+              <li>
+                <p>Failure to install a new fuel joint pipe will cause fuel leaks.</p>
+              </li>
+            </ul>
+            <ol start="1" type="1">
+              <li>
+                <p>Lubricate the top of the new fuel joint pipe (C) and the threaded area (D) of the fuel rail and the high pressure fuel pump with polyethylene glycol in a new fuel joint pipe kit.</p>
+                <p>NOTE: Do not reuse the fuel joint pipe.</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015941_6.0_disp.gif" name="5131_6.0_enu_14015941_6.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5131_6.0_enu_14015941_6.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015941_6.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="2" type="1">
+              <li>
+                <p>Tighten the fuel joint pipe nut (E) by hand until the end of the joint pipe is seated on the fuel rail.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Tighten the fuel joint pipe nut (F) by hand until the end of the joint pipe is seated on the high pressure fuel pump.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Set the fuel joint pipe bracket (G) to the cylinder head, and loosely install the bolt (H).</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Install the fuel joint pipe bracket (I), and harness holder (J).</p>
+              </li>
+            </ol>
+            <ol start="6" type="1">
+              <li>
+                <p>Tighten the high pressure fuel pump mounting bolts (A) loosely in an alternate pattern until the high pressure fuel pump and the cylinder head sitting surfaces are contacted.</p>
+              </li>
+            </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                <tr>
+                  <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015942_6.0_disp.gif" name="5131_6.0_enu_14015942_6.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5131_6.0_enu_14015942_6.0_disp"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="img_captionRow">
+                    <p class="img_caption">
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015942_6.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                </tr>
+              </table></span><ol start="7" type="1">
+              <li>
+                <p>Tighten the high pressure fuel pump mounting bolts to the specified torque.</p>
+              </li>
+            </ol>
+            <ol start="8" type="1">
+              <li>
+                <p>Tighten the fuel joint pipe bracket mounting bolt (B) to the specified torque.</p>
+              </li>
+            </ol>
+            <ol start="9" type="1">
+              <li>
+                <p>Tighten the high pressure fuel pump side of the fuel joint pipe nut (C) and the fuel rail side of the fuel joint pipe nut (D) to the specified torque in the numbered sequence shown.</p>
+                <p>NOTE: A crowfoot-type special tool increases the torque applied by the torque wrench. <a href="130058@a=0&t=1678">Refer to Torque Specifications for details on how to recalculate the torque wrench setting</a>.</p>
+              </li>
+            </ol>
+            <ol start="10" type="1">
+              <li>
+                <p><a href="130058@a=0&t=53257">Connect the quick-connect fitting</a> (E) and install the quick-connect fitting cover (F).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p>Fuel Leak (Low Pressure Side) - Check</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode, but do not start the engine. After the fuel pump runs for about 2 seconds, the fuel line will be pressurized. Repeat this two or three times, then check for fuel leakage.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="6" type="1">
+          <li>
+            <p><a href="130058@a=0&t=53259">Fuel Leak (High Pressure Side) - Check</a></p>
+          </li>
+        </ol>
+        <ol start="7" type="1">
+          <li>
+            <p>Fuel Rail Cover - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015943_6.0_disp.gif" name="5131_6.0_enu_14015943_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015943_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </li>
+        </ol>
+        <ol start="8" type="1">
+          <li>
+            <p>High Pressure Fuel Pump Cover - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R005131_enu/5131_6.0_enu_14015944_6.0_disp.gif" name="5131_6.0_enu_14015944_6.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5131_6.0_enu_14015944_6.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </li>
+        </ol>
+        <ol start="9" type="1">
+          <li>
+            <p><a href="130058@a=0&t=53361">Throttle Body - Install</a></p>
+          </li>
+        </ol>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 53324,
+            ArticleId: 154806,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

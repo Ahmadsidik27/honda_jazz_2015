@@ -1,0 +1,2833 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;qiUyuHeUxkSy7sLJyNZzrVU43mMPZwTHC7DTAsJDblTCLOFkDt1qqSZRqs-6O6NLXCaYK_YbNeYHbIqAQj6s91i3P_YPmmIbi4yuU_ABZKM1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB02P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153281&t=20438" style="white-space: normal !important">
+                                            Chassis Electrical
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153281&t=129" style="white-space: normal !important">
+                                            Audio/Visual &amp; Communication Systems
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153281&t=54982" style="white-space: normal !important">
+                                            Navigation System
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153281&t=37069" style="white-space: normal !important">
+                                            Navigation System Diagnostic Mode
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="Audio-Navigation Unit" data-url="130058@a=-1&t=37103">
+                                    Audio-Navigation Unit
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Audio-navigation unit button illumination does not work" data-url="130058@a=154964&t=37060">
+                                    Audio-navigation unit button illumination does not work
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Audio-navigation unit will not turn on (No information display and no sound)" data-url="130058@a=154513&t=37087">
+                                    Audio-navigation unit will not turn on (No information display and no sound)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Clock will not set to correct time" data-url="130058@a=155208&t=36971">
+                                    Clock will not set to correct time
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="GPS Antenna" data-url="130058@a=-1&t=37052">
+                                    GPS Antenna
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="GPS icon is white or not shown" data-url="130058@a=154300&t=37088">
+                                    GPS icon is white or not shown
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="LaneWatch camera image does not come on" data-url="130058@a=155395&t=37071">
+                                    LaneWatch camera image does not come on
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Component Location Index" data-url="130058@a=154529&t=37173">
+                                    Navigation System Component Location Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Diagnostic Mode" data-url="130058@a=153281&t=37069">
+                                    Navigation System Diagnostic Mode
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System DTC Troubleshooting Index" data-url="130058@a=154575&t=37094">
+                                    Navigation System DTC Troubleshooting Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Error Messages" data-url="130058@a=154990&t=37070">
+                                    Navigation System Error Messages
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation system stays on the CSF screen" data-url="130058@a=154996&t=37012">
+                                    Navigation system stays on the CSF screen
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Symptom Troubleshooting - Audio-navigation unit button illumination does not work" data-url="130058@a=153665&t=37081">
+                                    Navigation System Symptom Troubleshooting - Audio-navigation unit button illumination does not work
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Symptom Troubleshooting - Audio-navigation unit will not turn on (No information display and no sound)" data-url="130058@a=153932&t=37113">
+                                    Navigation System Symptom Troubleshooting - Audio-navigation unit will not turn on (No information display and no sound)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Symptom Troubleshooting - Rearview camera image does not change when selecting different views" data-url="130058@a=153679&t=37092">
+                                    Navigation System Symptom Troubleshooting - Rearview camera image does not change when selecting different views
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Symptom Troubleshooting - Rearview camera image does not come on" data-url="130058@a=154917&t=37047">
+                                    Navigation System Symptom Troubleshooting - Rearview camera image does not come on
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Symptom Troubleshooting - Vehicle position icon wanders across the map when driving (does not follow a displayed road) or map vehicle ICON spins" data-url="130058@a=153429&t=37086">
+                                    Navigation System Symptom Troubleshooting - Vehicle position icon wanders across the map when driving (does not follow a displayed road) or map vehicle ICON spins
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Symptom Troubleshooting - Voice control does not work/respond" data-url="130058@a=154543&t=37098">
+                                    Navigation System Symptom Troubleshooting - Voice control does not work/respond
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation System Symptom Troubleshooting Index" data-url="130058@a=155337&t=37032">
+                                    Navigation System Symptom Troubleshooting Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation touch panel does not work" data-url="130058@a=155243&t=37095">
+                                    Navigation touch panel does not work
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Navigation Unit" data-url="130058@a=-1&t=36989">
+                                    Navigation Unit
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="No HD Traffic information" data-url="130058@a=155587&t=37057">
+                                    No HD Traffic information
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Rearview camera image does not change when selecting different views" data-url="130058@a=155061&t=37101">
+                                    Rearview camera image does not change when selecting different views
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Rearview camera image does not come on" data-url="130058@a=154286&t=37038">
+                                    Rearview camera image does not come on
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="System always comes up in-line diagnostic mode" data-url="130058@a=153163&t=37078">
+                                    System always comes up in-line diagnostic mode
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Vehicle position icon wanders across the map when driving (does not follow a displayed road) or map vehicle ICON spins" data-url="130058@a=155318&t=37112">
+                                    Vehicle position icon wanders across the map when driving (does not follow a displayed road) or map vehicle ICON spins
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Voice control does not work/respond" data-url="130058@a=154560&t=37089">
+                                    Voice control does not work/respond
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c153281_257c37069"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>Navigation System Diagnostic Mode</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>Navigation System Diagnostic Mode</h6>
+        <p class="bodyText">NOTE: The screens detail indicated may change depending on equipment or specification. </p>
+        <p class="bodyText"><b>Start-Up Procedure and Diagnostic Menu</b></p>
+        <p class="bodyText">NOTE: <a href="130058@a=0&t=52655">Check the vehicle 12 volt battery condition first</a>.</p>
+        <ol start="1" type="1">
+          <li>
+            <p>Start the engine.</p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>At any screen except the HOME screen, use the audio unit buttons:</p>
+            <p>NOTE: When HOME screen is displayed, the HOME button illumination goes out, and is hard to check.</p>
+            <p>Press and hold the EJECT button, the POWER () button, and the HOME button until the Select Diagnosis Items menu screen is displayed:</p>
+            <ul>
+              <li>
+                <p>Self-Diagnosis Mode (runs the automatic diagnosis of the navigation system)</p>
+              </li>
+              <li>
+                <p>Detail Information &amp; Setting (allows you to manually diagnose the navigation system)</p>
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <p class="bodyText">Displaying Select Diagnosis Items Menu Screen</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307456_4.0_disp.gif" name="5336_4.0_enu_13307456_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307456_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307456_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>System Links</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p>Select the Self-Diagnosis Mode from the Select Diagnosis Items menu. The message at the bottom of the screen flashes indicating ‘‘Diagnosis in progress...’’ and a bong sound is heard from the speakers While the diagnosis is running, do not turn the vehicle to the OFF (LOCK) mode.</p>
+          </li>
+        </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307457_4.0_disp.gif" name="5336_4.0_enu_13307457_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307457_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307457_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="2" type="1">
+          <li>
+            <p>The diagnosis tests the following:</p>
+            <ul>
+              <li>
+                <p>Most of the wires connecting the external navigation components shown in the block diagram.</p>
+              </li>
+              <li>
+                <p>The results from the various components shown in the block diagram.</p>
+              </li>
+              <li>
+                <p>The audio-navigation unit checks the microphone by listening to the bong sound produced by the audio-navigation unit from the speakers when the diagnosis is started. This requires that the audio system be operating normally.</p>
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>When the diagnosis finishes, the icons turn different colors based on their test status.</p>
+            <p>NOTE: By selecting the Help icon, you can see a description for each color.</p><br><table class="table table-bordered repair_table">
+              <tr>
+                <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                  <p class="bodyText">Icon Colors</p>
+						 
+					</td>
+                <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                  <p class="bodyText">Description</p>
+						 
+					</td>
+              </tr>
+              <tr>
+                <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                  <p class="bodyText">Green</p>
+						 
+					</td>
+                <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                  <p class="bodyText">The system ran a diagnosis and the results are OK.</p>
+						 
+					</td>
+              </tr>
+              <tr>
+                <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                  <p class="bodyText">Red<sup>*</sup></p>
+						 
+					</td>
+                <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                  <p class="bodyText">Errors that require replacement of hardware or harness. Examples are connection error or memory diagnosis errors. <a href="130058@a=0&t=2947">Check for hard error codes</a>. Check for and troubleshooting all DTCs before continuing.</p>
+						 
+					</td>
+              </tr>
+              <tr>
+                <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                  <p class="bodyText">Yellow</p>
+						 
+					</td>
+                <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                  <ul>
+                    <li>
+                      <p>Errors that do not require hardware replacement, such as leaving the vehicle in ACCESSORY mode or because of a missing accessory.</p>
+                    </li>
+                    <li>
+                      <p>When the audio-navigation unit detects a failure, and stores DTC, the Error History icon turns yellow.</p>
+                    </li>
+                  </ul>
+						 
+					</td>
+              </tr>
+              <tr>
+                <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                  <p class="bodyText">White</p>
+						 
+					</td>
+                <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                  <p class="bodyText">The diagnosis is running. The screen functions are locked out while the diagnosis runs.</p>
+						 
+					</td>
+              </tr>
+              <tr>
+                <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                  <p class="bodyText">Gray</p>
+						 
+					</td>
+                <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                  <ul>
+                    <li>
+                      <p>The system cannot automatically check this function. You have to select the diagnosis item and manually do additional testing, like checking the audio-navigation unit buttons in the Hard Key test. When you complete the Hard Key test and return to the System Links screen, the gray icon turns green.</p>
+                    </li>
+                    <li>
+                      <p>The Vehicle Status icon anytime shows gray.</p>
+                    </li>
+                  </ul>
+						 
+					</td>
+              </tr>
+            </table><br><table class="table table-bordered repair_table">
+              <tr>
+                <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                  <p class="bodyText">*:</p>
+						 
+					</td>
+                <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                  <p class="bodyText">The F-CAN icon and the B-CAN icon turns red when the vehicle is in ACCESSORY mode. Check the System Links with the engine running, and if the F-CAN icon and the B-CAN icon turns green, the system is OK at this time. If they remain red, check for and troubleshoot and DTCs before continuing.</p>
+						 
+					</td>
+              </tr>
+            </table>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Select the icon to see the details of that diagnostic function. The icon colors on the screen may not change until you exit and reenter the Self-Diagnosis mode. In some cases, you may have to restart the engine for the indication to change. After you repair the affected component or harness, repeat this diagnosis.</p>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Factory Diagnostic Screen In Line Diag</b></p>
+        <p class="bodyText">If the vehicle left the factory in the factory diagnostic mode, you will see this screen every time you turn the vehicle to the ON mode. Sometimes this screen also appears after you replace the audio-navigation unit with a new or remanufactured unit. Normally the factory does the steps neccesary to verify proper operation and terminate the factory diagnosis. Until the proper confirmation sequence is done, the screen appears every time you turn the vehicle to the ON mode.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307458_4.0_disp.gif" name="5336_4.0_enu_13307458_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307458_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307458_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">NOTE: The system cannot complete a full diagnosis unless vehicle is in the ON mode.</p>
+        <ol start="1" type="1">
+          <li>
+            <p>Select the Start Diag icon to check the connection between the audio-navigation unit and related components. When the connection diagnosis is in progress, the icon (A) indicates Detecting... , and each icon turns white. If the connection is OK, the icon turns green. If the connection is NG, the icon turns red. Check for connection between the audio-navigation unit and related unit on the failure connection line.</p>
+            <p>NOTE: When the item is a variation equipment, the icon shows yellow, and it is not reflected in diagnosis.</p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>If the connection diagnosis is finished, press the steering commander switch buttons (the TALK button, the PICK-UP button, and the HANG-UP/BACK button) to check the HFL switch. As each button is pressed, the corresponding icon on the display should turn green.</p>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Press the TALK button, and within 6 seconds in a normal voice say ' 'testing' '. The Mic Level indicator on the screen should momentarily turn green.</p>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>If all the diagnosis are OK, the icon (A) indicates OK. Select the EXIT Diag icon to exit the diagnostic mode. The In Line Diag should not appear again.</p>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Forced Completing of In Line Diag</b></p>
+        <p class="bodyText">Follow the steps below to prevent the screen from showing up in the future:</p>
+        <ol start="1" type="1">
+          <li>
+            <p>While displaying the In Line Diag screen, press and hold the EJECT button, the POWER () button, and the HOME button until the Select Diagnosis Items menu screen is displayed.</p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>While displaying the Select Diagnosis Items menu screen, press and hold the HOME button until the In Line Diag setting screen is displayed.</p>
+          </li>
+        </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307460_4.0_disp.gif" name="5336_4.0_enu_13307460_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307460_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307460_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="3" type="1">
+          <li>
+            <p>Set the Inline Diag Setting to OK (complete). The system restarts and a normal start-up process occurs. The In Line Diag should not appear again.</p>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Detail Information &amp; Setting</b></p>
+        <p class="bodyText">This section allows you to run a specific diagnosis and allows additional setting choices for some screens that are not shown when touching an icon from the System Links screen.</p>
+        <p class="bodyText">Select the item you want to check, and the test begins. To return to the previous screen, select the Return icon.</p>
+        <ul>
+          <li>
+            <p>Monitor Check</p>
+          </li>
+          <li>
+            <p>Unit Check</p>
+          </li>
+          <li>
+            <p>Audio Check</p>
+          </li>
+          <li>
+            <p>Guideline Setup</p>
+          </li>
+          <li>
+            <p>Functional Setup</p>
+          </li>
+          <li>
+            <p>B-CAN</p>
+          </li>
+          <li>
+            <p>F-CAN</p>
+          </li>
+          <li>
+            <p>Version</p>
+          </li>
+          <li>
+            <p>Vehicle Status</p>
+          </li>
+          <li>
+            <p>GPS Information (grayed out)</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307461_4.0_disp.gif" name="5336_4.0_enu_13307461_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307461_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307461_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Monitor Check</b></p>
+        <p class="bodyText">Overview of the audio unit display.</p>
+        <p class="bodyText">These screens allow you to troubleshoot the LCD display built into the audio-navigation unit. Select the item you want to check, and follow the diagnostic instructions.</p>
+        <ul>
+          <li>
+            <p>RGB Color</p>
+          </li>
+          <li>
+            <p>Gray Tone</p>
+          </li>
+          <li>
+            <p>White Raster</p>
+          </li>
+          <li>
+            <p>Black Raster</p>
+          </li>
+          <li>
+            <p>Color Pattern</p>
+          </li>
+          <li>
+            <p>Touch Panel Check</p>
+          </li>
+          <li>
+            <p>Touch Panel Adjustment</p>
+          </li>
+          <li>
+            <p>Monitor Adjustment</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307463_4.0_disp.gif" name="5336_4.0_enu_13307463_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307463_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307463_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>RGB Color</b></p>
+        <p class="bodyText">NOTE: Displaying an anomaly in this diagnosis screen is not necessarily a failure.</p>
+        <p class="bodyText">This screen verifies that the display is receiving the video (R, G, B, and Composite sync) signals properly. The three primary colors should all appear without distortion. The combination of all three should produce a central white section. If any of the color circles are missing, <a href="130058@a=0&t=37105">replace the audio-navigation display unit</a>.</p>
+        <p class="bodyText">The diagnostic screen is displayed in full screen mode while pressing the HOME button.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307464_4.0_disp.gif" name="5336_4.0_enu_13307464_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307464_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307464_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Gray Tone</b></p>
+        <p class="bodyText">NOTE: Displaying an anomaly in this diagnosis screen is not necessarily a failure.</p>
+        <p class="bodyText">This screen checks problems with contrast in 16 gradations. You should be able to see the changes from bar to bar across the scale. It is normal for the two bars on either side to appear the same.</p>
+        <p class="bodyText">The diagnostic screen is displayed in full screen mode while pressing the HOME button.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307467_4.0_disp.gif" name="5336_4.0_enu_13307467_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307467_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307467_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>White Raster</b></p>
+        <p class="bodyText">NOTE: Displaying an anomaly in this diagnosis screen is not necessarily a failure.</p>
+        <p class="bodyText">This screen checks for pixels that may be dead (off). The entire display must be white.</p>
+        <p class="bodyText">The diagnostic screen is displayed in full screen mode while pressing the HOME button.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307469_4.0_disp.gif" name="5336_4.0_enu_13307469_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307469_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307469_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Black Raster</b></p>
+        <p class="bodyText">NOTE: Displaying an anomaly in this diagnosis screen is not necessarily a failure.</p>
+        <p class="bodyText">This screen checks for pixels that may be stuck on. The entire display must be black.</p>
+        <p class="bodyText">The diagnostic screen is displayed in full screen mode while pressing the HOME button.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307471_4.0_disp.gif" name="5336_4.0_enu_13307471_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307471_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307471_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Color Pattern</b></p>
+        <p class="bodyText">NOTE: Displaying an anomaly in this diagnosis screen is not necessarily a failure.</p>
+        <p class="bodyText">The screen shows the colors being used for the map and menu screens. This is for factory use only. To check the color signal, use the RGB Color diagnosis.</p>
+        <p class="bodyText">The diagnostic screen is displayed in full screen mode while pressing the HOME button.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307472_4.0_disp.gif" name="5336_4.0_enu_13307472_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307472_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307472_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Touch Panel Check</b></p>
+        <p class="bodyText">This check allows you to check the sensitivity of touch panel. If the screen is operated in the state while the telop (A) is displayed, the traced locus changes to black, and the action name (Tap, Double tap, Pinch, Slide, and Flick) appears on the caption (B) for 5 seconds. The screen displays the coordinates of where the screen was touched. If the BACK button is pressed, the screen returns to the Monitor Check menu. If another location other than the location pressed responds, do the Touch Panel Adjustment.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307473_4.0_disp.gif" name="5336_4.0_enu_13307473_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307473_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307473_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307474_4.0_disp.gif" name="5336_4.0_enu_13307474_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307474_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307474_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Touch Panel Adjustment</b></p>
+        <p class="bodyText">This screen adjusts the alignment of these touch locations with the location of the buttons images on the screen.</p>
+        <p class="bodyText">The screen consists of the ＋ icons. Touch the center of the five ＋ icons on order 1－5. To store the settings, touch the Set.</p>
+        <p class="bodyText">NOTE: Touch the center of the +icon correctly.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307475_4.0_disp.gif" name="5336_4.0_enu_13307475_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307475_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307475_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">When selecting the Set icon, the confirmation screen appears.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307476_4.0_disp.gif" name="5336_4.0_enu_13307476_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307476_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307476_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">When selecting the OK icon, the audio unit reflects the result of the touch panel adjustment.</p>
+        <p class="bodyText"><b>Monitor Adjustment</b></p>
+        <p class="bodyText">This screen allows you to adjust the display position of touch screen. Select the item you want to adjust.</p>
+        <ul>
+          <li>
+            <p>RGB: This allows you to center the display position.</p>
+          </li>
+          <li>
+            <p>NTSC: This allows you to adjust the rearview camera display position.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307477_4.0_disp.gif" name="5336_4.0_enu_13307477_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307477_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307477_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>RGB</b></p>
+        <p class="bodyText">Touch each arrow icon to move the picture up/down or left/right. If the BACK button is pressed, the screen returns to Monitor Check menu.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307478_4.0_disp.gif" name="5336_4.0_enu_13307478_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307478_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307478_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">Press the MENU button, then select the Set icon to store the settings. The Default icon resets the setting to factory specifications.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307479_4.0_disp.gif" name="5336_4.0_enu_13307479_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307479_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307479_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>NTSC</b></p>
+        <p class="bodyText">Touch each arrow icon to move the picture up/down or left/right. To store the settings, select the Set icon. If the BACK button is pressed, the screen returns to Monitor Check menu.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307480_4.0_disp.gif" name="5336_4.0_enu_13307480_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307480_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307480_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">If the Monitor Change icon is selected, the source sub menu is displayed. The Default icon resets the setting to factory specifications.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307481_4.0_disp.gif" name="5336_4.0_enu_13307481_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307481_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307481_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Unit Check (Quick Check)</b></p>
+        <p class="bodyText">These screens allow you to diagnose the audio-navigation unit and related units. Some of the tests and screens that are displayed under the Unit Check are same as the checks listed under the Detail Information &amp; Setting.</p>
+        <p class="bodyText">To start the test, select the item you want to check.</p>
+        <p class="bodyText">NOTE: These items describe in indication order.</p>
+        <ul>
+          <li>
+            <p>DA Unit</p>
+          </li>
+          <li>
+            <p>F-CAN</p>
+          </li>
+          <li>
+            <p>B-CAN</p>
+          </li>
+          <li>
+            <p>USB</p>
+          </li>
+          <li>
+            <p>SD</p>
+          </li>
+          <li>
+            <p>Vehicle Status</p>
+          </li>
+          <li>
+            <p>HFT/Mic</p>
+          </li>
+          <li>
+            <p>Hard Key</p>
+          </li>
+          <li>
+            <p>Error History</p>
+          </li>
+          <li>
+            <p>Rear Wide Camera</p>
+          </li>
+          <li>
+            <p>LaneWatch (with LaneWatch)</p>
+          </li>
+          <li>
+            <p>HD Radio</p>
+          </li>
+          <li>
+            <p>XM</p>
+          </li>
+          <li>
+            <p>Display</p>
+          </li>
+          <li>
+            <p>A/C</p>
+          </li>
+          <li>
+            <p>GPS Antenna</p>
+          </li>
+          <li>
+            <p>HD Traffic</p>
+          </li>
+          <li>
+            <p>Yaw Sensor</p>
+          </li>
+          <li>
+            <p>MirrorLink</p>
+          </li>
+          <li>
+            <p>iPhone</p>
+          </li>
+          <li>
+            <p>Real VNC</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307482_4.0_disp.gif" name="5336_4.0_enu_13307482_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307482_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307482_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>DA Unit</b></p>
+        <p class="bodyText">This diagnosis looks for problems in the audio-navigation unit ECU. When you start this diagnosis, the audio-navigation unit may freeze or delay up to a minute while the diagnosis runs.</p>
+        <ul>
+          <li>
+            <p>D-RAM: Displays the result of the access to the D-RAM (OK/NG). If NG, <a href="130058@a=0&t=37105">replace the audio-navigation unit</a>.</p>
+          </li>
+          <li>
+            <p>Model: For this model, the field should begin with T5A.</p>
+          </li>
+          <li>
+            <p>Serial No. : Displays the audio-navigation unit serial number. That should be the same as the serial number found on the upper side of the audio-navigation unit.</p>
+          </li>
+          <li>
+            <p>Flash: Displays the result of the access to the flash memory (OK/NG). If NG, <a href="130058@a=0&t=37105">replace the audio-navigation unit</a>.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307483_4.0_disp.gif" name="5336_4.0_enu_13307483_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307483_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307483_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>F-CAN</b></p>
+        <p class="bodyText">NOTE: This diagnosis must have the engine running.</p>
+        <p class="bodyText">This diagnosis checks whether the audio-navigation unit has received specific F-CAN data. If F-CAN shows NO ERROR, an error is not detected between the F-CAN bus and the audio-navigation unit.</p>
+        <ul>
+          <li>
+            <p>If F-CAN shows RX ERROR, <a href="130058@a=0&t=37105">replace the audio-navigation unit</a>.</p>
+          </li>
+          <li>
+            <p>If F-CAN shows TIME OUT, There is a possibility that some items are NG (red icon). When all the items from each transmitting unit is NG, check for F-CAN DTCs with the HDS. If DTCs not detected, check for continuity in the F-CAN lines between the audio-navigation unit and the transmitting unit.</p>
+          </li>
+        </ul>
+        <p class="bodyText">NOTE: When the item is a variation equipment, the item shows NG (yellow icon), and it is not reflected in diagnosis.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307484_4.0_disp.gif" name="5336_4.0_enu_13307484_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307484_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307484_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>B-CAN</b></p>
+        <p class="bodyText">NOTE: This diagnosis must have the engine running.</p>
+        <p class="bodyText">This diagnosis checks whether the audio-navigation unit has received specific B-CAN data. If B-CAN shows NO ERROR, an error is not detected between the B-CAN bus and the audio-navigation unit.</p>
+        <ul>
+          <li>
+            <p>If B-CAN shows RX ERROR, <a href="130058@a=0&t=37105">replace the audio-navigation unit</a>.</p>
+          </li>
+          <li>
+            <p>If B-CAN shows TIME OUT, There is a possibility that some items are NG (red icon). When all the items from each transmitting unit is NG, check for B-CAN DTCs with the HDS. If DTCs not detected, check for continuity in the B-CAN lines between the audio-navigation unit and the transmitting unit.</p>
+          </li>
+        </ul>
+        <p class="bodyText">NOTE: When the item is a variation equipment, the item shows NG (yellow icon), and it is not reflected in diagnosis.</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Transmitting Unit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">VSPNE, AT, ILLUMI, VINNO, STRG_ANG, ODO_TRIP, TRICOM1 - 4, METER_RMD, GUIDE_INFO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Gauge control module</p>
+						 
+					</td>
+          </tr>
+        </table><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307485_4.0_disp.gif" name="5336_4.0_enu_13307485_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307485_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307485_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>USB</b></p>
+        <p class="bodyText">This diagnosis displays the USB device status that is connected to the audio-navigation unit.</p>
+        <p class="bodyText">If the USB memory device is connected to the USB port, the screen displays the USB controller status, the Bus power status, and the device status.</p>
+        <p class="bodyText">When you connect a USB mass storage device, you can see the capacity used and the amount of free space available.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307486_4.0_disp.gif" name="5336_4.0_enu_13307486_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307486_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307486_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>SD</b></p>
+        <p class="bodyText">This diagnosis checks the SD card module status.</p>
+        <ul>
+          <li>
+            <p>Connection Status (A): Displays the result of the insert status about the SD card module (OK; Inserted, NG; Not Inserted).</p>
+          </li>
+          <li>
+            <p>Access Status: Displays the result of the access to the SD card module (OK/NG). If NG, <a href="130058@a=0&t=37461">replace the SD card module</a>, and recheck.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307487_4.0_disp.gif" name="5336_4.0_enu_13307487_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307487_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307487_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Vehicle Status</b></p>
+        <p class="bodyText">Use this screen to confirm that the audio-navigation unit is properly receiving input signals. The displayed value changes each time according to the state of input signal.</p>
+        <p class="bodyText">NOTE: These items describe in indication order.</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Input</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Description</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">VSP</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">VSP line</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <ul>
+                <li>
+                  <p>1: When the vehicle speed pulse is received from the PCM</p>
+                </li>
+                <li>
+                  <p>0: When the vehicle speed pulse is not received from the PCM</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">BACK</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">BACK LT line</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <ul>
+                <li>
+                  <p>1: When the transmission is shifted to R position/mode</p>
+                </li>
+                <li>
+                  <p>0: When the transmission is shifted to any position/mode other than R position/mode</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">IG</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <ul>
+                <li>
+                  <p>1: When the vehicle is in ON mode</p>
+                </li>
+                <li>
+                  <p>0: When vehicle is in ACCESSORY mode</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">ILL</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <ul>
+                <li>
+                  <p>1: When parking lights, or headlights are on</p>
+                </li>
+                <li>
+                  <p>0: When parking lights, or headlights are off</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">ILL CANCEL</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <ul>
+                <li>
+                  <p>1: When the dashlights brightness control knob is more than 90 % brightness with the parking lights turned on</p>
+                </li>
+                <li>
+                  <p>0: When the dashlights brightness control knob is less than 90 % brightness with the parking lights turned on</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">ILL STEP</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">With the parking lights on, use the dashlights brightness control knob to dim and brighten the gauge. The value changes from 1 (max low) to 22 (max high).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Speed</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">This item indicates the vehicle speed (km/h).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">PARK-VIDEO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">PARKING BRAKE SW line</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <ul>
+                <li>
+                  <p>1: When the parking brake is applied</p>
+                </li>
+                <li>
+                  <p>0: When the parking brake is not applied</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">PARK</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <ul>
+                <li>
+                  <p>1: When the parking brake is applied</p>
+                </li>
+                <li>
+                  <p>0: When the parking brake is not applied</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Current received VIN</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">This item indicates the VIN that received from the PCM.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Initial registered VIN</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">This item indicates the initial registration VIN that is saved in the audio-navigation unit.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Last registered VIN</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">B-CAN lines</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">This item indicates the additional registration VIN when the audio-navigation unit is substituted into another vehicle, or when a PCM is substituted or replaced into this vehicle.</p>
+						 
+					</td>
+          </tr>
+        </table><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307488_4.0_disp.gif" name="5336_4.0_enu_13307488_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307488_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307488_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HFT/Mic</b></p>
+        <p class="bodyText">This diagnosis allows you to independently test the Bluetooth module and microphone. The Bluetooth module and the microphone are built into the audio panel. To properly check the microphones, make sure you are sitting in the driver's seat.</p>
+        <p class="bodyText">If the Bluetooth Connection Diagnosis shows NG, <a href="130058@a=0&t=37388">replace the audio panel</a>. Press the TALK button, and in a normal voice say ''testing'' within 5 seconds. The Mic Level indicator on the screen should momentarily turn green. If there is no Mic Level movement when you speak, <a href="130058@a=0&t=37834">go to HFL does not respond troubleshooting</a>.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307489_4.0_disp.gif" name="5336_4.0_enu_13307489_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307489_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307489_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">If you select the Transmitter Volume Change icon, the transmitter volume can be selected from three selection (Large, Middle, Small).</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307490_4.0_disp.gif" name="5336_4.0_enu_13307490_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307490_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307490_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Hard Key</b></p>
+        <p class="bodyText">This diagnosis checks the audio-navigation unit hard buttons, face switches (AUDIO, HOME, MENU, VOL+, VOL－, BACK), the audio remote switch, and the HFL switch.</p>
+        <p class="bodyText">To complete the test, press each buttons. As each function is tested, the corresponding button on the display should highlight.</p>
+        <ul>
+          <li>
+            <p>If any button of the audio-navigation unit does not respond, <a href="130058@a=0&t=37105">replace the audio panel or the audio-navigation unit</a>.</p>
+          </li>
+          <li>
+            <p>If any button of the audio remote switch does not respond, <a href="130058@a=0&t=37745">do the audio remote switch test</a>.</p>
+          </li>
+          <li>
+            <p>If any button of the HFL switch does not respond, <a href="130058@a=0&t=37816">do the HFL switch test</a>.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307491_4.0_disp.gif" name="5336_4.0_enu_13307491_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307491_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307491_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Error History</b></p>
+        <p class="bodyText">If you select Hard Error or Soft Error, you can see the error information. <a href="130058@a=0&t=2947">Refer to How to Check for Error History to use this diagnosis</a>.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307492_4.0_disp.gif" name="5336_4.0_enu_13307492_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307492_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307492_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Rear Wide Camera</b></p>
+        <p class="bodyText">This diagnosis checks the rearview camera connection.</p>
+        <ul>
+          <li>
+            <p>If Connection shows NG, <a href="130058@a=0&t=2947">check for hard error codes</a>.</p>
+          </li>
+          <li>
+            <p>If Connection shows OK, press the HOME button to display the rearview camera image. To return to the previous screen, press the HOME button again.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307493_4.0_disp.gif" name="5336_4.0_enu_13307493_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307493_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307493_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>LaneWatch</b></p>
+        <p class="bodyText">This diagnosis checks the LaneWatch camera connection.</p>
+        <ul>
+          <li>
+            <p>If Connection shows NG, <a href="130058@a=0&t=2947">check for hard error codes</a>.</p>
+          </li>
+          <li>
+            <p>If Connection shows OK, press the HOME button to display the LaneWatch camera image. To return to the previous screen, press the HOME button again.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307494_4.0_disp.gif" name="5336_4.0_enu_13307494_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307494_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307494_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HD Radio</b></p>
+        <p class="bodyText">This diagnosis displays the radio tuner status.</p>
+        <p class="bodyText">NOTE: When the radio tuner is built in the audio unit, a diagnostic result is displayed as always OK.</p>
+        <ul>
+          <li>
+            <p>Frequency can be changed by selecting each icon (A).</p>
+          </li>
+          <li>
+            <p>Source can be changed in this order: AM→FM by selecting the Band Change icon.</p>
+          </li>
+          <li>
+            <p>Electric Field Intensity displays radio reception sensitivity (dBμV).</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307495_4.0_disp.gif" name="5336_4.0_enu_13307495_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307495_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307495_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>XM</b></p>
+        <p class="bodyText">This diagnosis checks the GA-Net bus between the audio-navigation unit and the XM receiver.</p>
+        <p class="bodyText">If Connection shows NG, the connection may be open or short between the XM receiver and the audio-navigation unit. <a href="130058@a=0&t=2947">Check for hard error codes</a>.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307496_4.0_disp.gif" name="5336_4.0_enu_13307496_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307496_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307496_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Display</b></p>
+        <p class="bodyText">This diagnosis checks the display controller. In this model, OK is always indicated.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307497_4.0_disp.gif" name="5336_4.0_enu_13307497_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307497_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307497_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>A/C</b></p>
+        <p class="bodyText">This diagnosis detects if the vehicle is in ON mode using information provided over the F-CAN bus, then it tests the climate control signal via the B-CAN bus between the audio-navigation unit and the climate control unit. Make sure the engine is running for this test.</p>
+        <p class="bodyText">If Connection shows NG, <a href="130058@a=0&t=2947">check for hard error codes</a>.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307498_4.0_disp.gif" name="5336_4.0_enu_13307498_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307498_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307498_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>GPS Antenna</b></p>
+        <p class="bodyText">This diagnosis checks the GPS antenna connection.</p>
+        <p class="bodyText">If Antenna shows NG, the GPS antenna may be failure. <a href="130058@a=0&t=2947">Check for hard error codes</a>.</p>
+        <p class="bodyText">Select Information to see the GPS satellite details.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307499_4.0_disp.gif" name="5336_4.0_enu_13307499_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307499_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307499_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HD Traffic</b></p>
+        <p class="bodyText">This diagnosis displays the HD traffic status.</p>
+        <ul>
+          <li>
+            <p>Service Status: Displays the HD traffic service status on (1) or off (except 1).</p>
+          </li>
+          <li>
+            <p>Frequency can be changed by selecting each icon (A).</p>
+          </li>
+          <li>
+            <p>Electric Field Intensity displays radio reception sensitivity (dB).</p>
+          </li>
+          <li>
+            <p>Receive Status: Displays the reception status of HD traffic.</p>
+          </li>
+          <li>
+            <p>01h: Reception is stopped</p>
+          </li>
+          <li>
+            <p>02h: Seek station</p>
+          </li>
+          <li>
+            <p>03h: Under reception</p>
+          </li>
+          <li>
+            <p>Reserved: Other status</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307500_4.0_disp.gif" name="5336_4.0_enu_13307500_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307500_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307500_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Yaw Sensor</b></p>
+        <p class="bodyText">This diagnosis checks the gyro and the acceleration sensor in the audio-navigation unit. This devices detect how the vehicle moves, and repositions the vehicle position icon on the map screen. Select the item you want to check.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307501_4.0_disp.gif" name="5336_4.0_enu_13307501_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307501_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307501_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">Yaw Rate</p>
+        <ul>
+          <li>
+            <p>Sensor: Indicates the voltage output from the gyro. It should indicate about 2.100 V－2.900 V when the vehicle is stopped.</p>
+          </li>
+          <li>
+            <p>Offset: Indicates the reference voltage or standard within the gyro. It also should indicate about 2.100 V－2.900 V when the vehicle is stopped.</p>
+          </li>
+          <li>
+            <p>The Offset and Sensor should both indicate about 2.100 V－2.900 V when the vehicle is stopped. If either reads below 2.100 V, or above 2.901 V, <a href="130058@a=0&t=37105">replace the audio-navigation unit</a>.</p>
+          </li>
+          <li>
+            <p>The Offset and Sensor should be within ＋/－0.05 V of each other when the vehicle is stopped. The Sensor value should change relative to the Offset as the vehicle turns while driving. If not, <a href="130058@a=0&t=37105">replace the audio-navigation unit</a>.</p>
+          </li>
+          <li>
+            <p>A sensor voltage higher than the offset voltage indicates that the vehicle is turning to the right.</p>
+          </li>
+          <li>
+            <p>A sensor voltage lower than the offset voltage indicates that the vehicle is turning to the left.</p>
+          </li>
+          <li>
+            <p>Temperature: Indicates the temperature of the gyro.</p>
+          </li>
+          <li>
+            <p>Auto Tuning: For factory use only. This setting should be On.</p>
+          </li>
+          <li>
+            <p>Learning Level: Displays the status of the internal tuning function. At initialization, this value starts at 0 and increases to 10 as the internal correction values become more accurate.</p>
+          </li>
+          <li>
+            <p>CCW Factor, CW Factor: For factory use only.</p>
+          </li>
+          <li>
+            <p>Gyro AD: Displays the result of the AD value (OK/NG). If NG, <a href="130058@a=0&t=2947">check for hard error codes</a>.</p>
+          </li>
+          <li>
+            <p>Gyro Zero: Displays the result of the zero point output voltage (OK/NG). If NG, <a href="130058@a=0&t=2947">check for hard error codes</a>.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307502_4.0_disp.gif" name="5336_4.0_enu_13307502_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307502_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307502_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">Slant Angle</p>
+        <ul>
+          <li>
+            <p>Offset: Indicates the reference voltage or standard within the acceleration sensor. It also should indicate about 1.550 V －2.350 V when the vehicle is stopped.</p>
+          </li>
+          <li>
+            <p>Sensor: Indicates the voltage output from the acceleration sensor. It should indicate about 1.550 V －2.350 V when the vehicle is stopped.</p>
+          </li>
+          <li>
+            <p>The Offset and Sensor should both indicate about 1.550 V －2.350 V when the vehicle is stopped. If either reads below 1.550 V, or above 2.351 V, <a href="130058@a=0&t=37105">replace the audio-navigation unit</a>.</p>
+          </li>
+          <li>
+            <p>A sensor voltage higher than the offset voltage indicates that the vehicle is stopped on an upward slope.</p>
+          </li>
+          <li>
+            <p>A sensor voltage lower than the offset voltage indicates that the vehicle is stopped on a downward slope.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307503_4.0_disp.gif" name="5336_4.0_enu_13307503_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307503_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307503_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>MirrorLink</b></p>
+        <p class="bodyText">This screen shows the information about the connected smartphone by MirrorLink.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307504_4.0_disp.gif" name="5336_4.0_enu_13307504_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307504_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307504_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>iPhone</b></p>
+        <p class="bodyText">This screen shows the information about the connected iPhone<sup>(R)</sup> by App Mode.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307505_4.0_disp.gif" name="5336_4.0_enu_13307505_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307505_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307505_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Real VNC</b></p>
+        <p class="bodyText">This screen shows the information about the connected smartphone by Real VNC.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307506_4.0_disp.gif" name="5336_4.0_enu_13307506_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307506_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307506_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Audio Check</b></p>
+        <p class="bodyText">These screens allow you to troubleshoot the audio function. The ANC Check is not supported in this model.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307507_4.0_disp.gif" name="5336_4.0_enu_13307507_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307507_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307507_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Speaker Check</b></p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Make sure the audio system is off before this diagnosis.</p>
+          </li>
+          <li>
+            <p>While doing the diagnosis, the fader and the balance positions are set to the center.</p>
+          </li>
+        </ul>
+        <p class="bodyText">This diagnosis checks the audio speakers individually.</p>
+        <p class="bodyText">This diagnosis checks the audio speakers individually. Select the UP icon or the Down icon to check speakers. A tone should sound from the speaker.</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Each time you select the Up icon, the system checks the speakers in this order: →→→→→→→</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Each time you select the Down icon, the system checks the speakers in this order: →→→→→→→</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Display Message</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Vehicle Test Condition</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FL</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">You should hear a tone from the driver's door speaker.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FR</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">You should hear a tone from the front passenger's door speaker.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">RR</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">You should hear a tone from the right rear door speaker.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">RL</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">You should hear a tone from the left rear door speaker.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FL-TW</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">You should hear a tone from the left front tweeter.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">FR-TW</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">You should hear a tone from the right front tweeter.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">All</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">You should hear a tone from all speakers.</p>
+						 
+					</td>
+          </tr>
+        </table><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307508_4.0_disp.gif" name="5336_4.0_enu_13307508_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307508_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307508_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Guideline Setup</b></p>
+        <p class="bodyText">These screens adjusts the rearview camera image guide lines. Select the Rear Wide Camera icon to adjust the guide lines.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307509_4.0_disp.gif" name="5336_4.0_enu_13307509_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307509_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307509_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Rear Wide Camera</b></p>
+        <p class="bodyText">Select the item you want to adjust.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307510_4.0_disp.gif" name="5336_4.0_enu_13307510_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307510_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307510_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">Select the view mode icons (Wide View, Normal View, Top Down View) you want to adjust.</p>
+        <p class="bodyText">NOTE: The Top Down View cannot be selected when the dynamic guideline is selected.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307511_4.0_disp.gif" name="5336_4.0_enu_13307511_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307511_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307511_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">Press the MENU button to display the sub menu.</p>
+        <ul>
+          <li>
+            <p>Default: All guidelines can be reset to the factory specification.</p>
+          </li>
+          <li>
+            <p>Save: Reflects the result of the guideline adjustment.</p>
+          </li>
+          <li>
+            <p>Guideline Setup: Adjust the guideline.</p>
+          </li>
+          <li>
+            <p>Message Setup: Adjust the caution message position.</p>
+          </li>
+          <li>
+            <p>Rudder Angle: The steering angle which adjusts the position of the chosen guideline.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307512_4.0_disp.gif" name="5336_4.0_enu_13307512_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307512_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307512_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Guideline Setup</b></p>
+        <p class="bodyText">Touch each arrow icon to move the guidelines up/down or left/right. The screen displays the information about the adjusted distance and its direction.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307513_4.0_disp.gif" name="5336_4.0_enu_13307513_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307513_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307513_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Message Setup</b></p>
+        <p class="bodyText">Touch each arrow to move the message (A) up/down or left/right.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307514_4.0_disp.gif" name="5336_4.0_enu_13307514_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307514_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307514_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Rudder Angle</b></p>
+        <p class="bodyText">Select different steering angles (90° - Lock end) from the sub menu, After selecting, do the Guideline Adjustment. The adjustment method for the guideline locations is the same as the Fixed Guideline.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307515_4.0_disp.gif" name="5336_4.0_enu_13307515_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307515_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307515_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Functional Setup</b></p>
+        <p class="bodyText">Select the item you want to check.</p>
+        <ul>
+          <li>
+            <p>Backup Data Clear</p>
+          </li>
+          <li>
+            <p>Save Users Memory</p>
+          </li>
+          <li>
+            <p>LaneWatch (with LaneWatch)</p>
+          </li>
+          <li>
+            <p>Photo Picture</p>
+          </li>
+          <li>
+            <p>Anti-Theft Skip</p>
+          </li>
+          <li>
+            <p>Other</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307516_4.0_disp.gif" name="5336_4.0_enu_13307516_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307516_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307516_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Backup Data Clear</b></p>
+        <p class="bodyText">This screen initializes the back-up data in the audio-navigation unit.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307517_4.0_disp.gif" name="5336_4.0_enu_13307517_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307517_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307517_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>All Clear</b></p>
+        <p class="bodyText">The all clear function deletes the data in the audio-navigation unit, and restores it to the factory defaults.</p>
+        <p class="bodyText">When selecting the All Clear icon, the confirmation screen appears.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307518_4.0_disp.gif" name="5336_4.0_enu_13307518_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307518_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307518_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">When selecting the Yes icon, the second confirmation screen appears.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307519_4.0_disp.gif" name="5336_4.0_enu_13307519_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307519_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307519_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">When selecting the Yes icon, the system restarts after performing the All Clear process. After the restart, a normal start-up process occurs.</p>
+        <p class="bodyText"><b>Save User's Memory</b></p>
+        <p class="bodyText">When replacing the audio-navigation unit, this function allows the technician to transfer the customer's personal data to the new audio unit. The transferred information includes their setup settings and personal addresses. The dealer inserts a USB device into the USB port, and then selects the Save Users Memory function. The two functions in this diagnostic screen are Export and Import. Export saves the customer's data to the USB device, and Import moves the USB device files to the new audio-navigation unit.</p>
+        <p class="bodyText">This function does not start until you connect a USB device to the USB port.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307520_4.0_disp.gif" name="5336_4.0_enu_13307520_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307520_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307520_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="1" type="1">
+          <li>
+            <p>Select the Export icon to move the customer's data from the original audio-navigation unit to the USB device. Select the Yes icon on the Export User Data Confirmation screen. The process takes only a couple of seconds. The system stores .DAT files on the USB device.</p>
+            <p>NOTE: If the Export icon is grayed out, check the USB port.</p>
+          </li>
+        </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307521_4.0_disp.gif" name="5336_4.0_enu_13307521_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307521_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307521_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="2" type="1">
+          <li>
+            <p>After replacing the new audio-navigation unit, allow the system to boot up. Insert the USB device into the USB port and enter the Save Users Memory in the System Diagnostic Mode.</p>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Select the Import icon to move the two files stored by the Export process from the USB device to the new audio-navigation unit. Select the Yes icon on the Import User Data Confirmation screen. When the transfer is finished (a few seconds) the system automatically reboots. After the system reboots, remove the USB device from the USB port.</p>
+            <p>NOTE: If the Import icon is grayed out, check if the Model and the Program Version shown on the DA Unit and Version screens are the same.</p>
+          </li>
+        </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307522_4.0_disp.gif" name="5336_4.0_enu_13307522_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307522_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307522_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>LaneWatch</b></p>
+        <p class="bodyText">This diagnosis checks the LaneWatch status.</p>
+        <ul>
+          <li>
+            <p>If Connection shows NG, <a href="130058@a=0&t=2947">check for hard error codes</a>.</p>
+          </li>
+          <li>
+            <p>Error Status: Indicates LaneWatch camera status OK or NG. If Error Status shows NG, <a href="130058@a=0&t=36588">replace the LaneWatch camera</a>. When the LaneWatch camera is disconnected, the status shows hyphen ( - ).</p>
+          </li>
+          <li>
+            <p>If Error Status shows OK, press the HOME button to display the LaneWatch camera image. To return to the previous screen, press the HOME button again.</p>
+          </li>
+          <li>
+            <p>LaneWatch Switch: LaneWatch switch status on or off. When the LaneWatch switch is pressing, the status shows ON. When the LaneWatch switch is released, the status shows hyphen ( - ).</p>
+          </li>
+          <li>
+            <p>B-CAN: Checks whether the audio-navigation unit has received specific B-CAN data from the MICU. If B-CAN shows NG, check for B-CAN DTCs with the HDS. If DTCs are not detected, check for B-CAN lines continuity between the audio-navigation unit and the MICU.</p>
+          </li>
+          <li>
+            <p>If Connection, Error Status, LaneWatch Switch, and B-CAN shows OK, the LaneWatch camera aiming procedure is available. If the LaneWatch camera need to aiming, <a href="130058@a=0&t=18791">refer to the LaneWatch Camera Aiming</a>. When the aiming fails, Aiming shows NG.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307523_4.0_disp.gif" name="5336_4.0_enu_13307523_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307523_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307523_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Photo Picture</b></p>
+        <p class="bodyText">This screen allows you to enable or disable the Show Contact Picture with On/Off.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307524_4.0_disp.gif" name="5336_4.0_enu_13307524_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307524_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307524_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Anti-Theft Skip</b></p>
+        <p class="bodyText">This selection can cancel the anti-theft mode temporarily (for 150 seconds).</p>
+        <p class="bodyText">The Anti-Theft Skip icon is grayed out when the anti-theft mode is already canceled.</p>
+        <p class="bodyText"><b>Other</b></p>
+        <p class="bodyText">Select the item you want to check.</p>
+        <ul>
+          <li>
+            <p>Pandora Setting</p>
+          </li>
+          <li>
+            <p>HIR Setting</p>
+          </li>
+          <li>
+            <p>Demo Mode</p>
+          </li>
+          <li>
+            <p>HD Radio Setting</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307525_4.0_disp.gif" name="5336_4.0_enu_13307525_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307525_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307525_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Pandora Setting</b></p>
+        <p class="bodyText">This screen allows you to restrict the Pandora function to the running vehicle. Refer to the Owner's Manual for more information about the Pandora setting function.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307526_4.0_disp.gif" name="5336_4.0_enu_13307526_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307526_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307526_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HIR Settings</b></p>
+        <p class="bodyText">This screen allows you to restrict the internet radio function. Refer to the Owner's Manual for more information about the internet radio setting function.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307527_4.0_disp.gif" name="5336_4.0_enu_13307527_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307527_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307527_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Demo Mode</b></p>
+        <p class="bodyText">This screen is for factory use only, and should always be set to OFF. Occasionally DEMO setting is turned ON when vehicles are being used at auto shows or similar events. Turning this feature on, allows the navigation system to automatically follow a route to a destination when the vehicle is stationary. Speed Rate changes the speed of the demo mode.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307528_4.0_disp.gif" name="5336_4.0_enu_13307528_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307528_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307528_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HD Radio Setting</b></p>
+        <p class="bodyText">This screen allows you to restrict the HD radio album art function to the running vehicle. Refer to the Owner's Manual for more information about the album art function.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307529_4.0_disp.gif" name="5336_4.0_enu_13307529_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307529_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307529_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>B-CAN</b></p>
+        <p class="bodyText">Refer to the B-CAN in the Unit Check for details.</p>
+        <p class="bodyText"><b>F-CAN</b></p>
+        <p class="bodyText">Refer to the F-CAN in the Unit Check for details.</p>
+        <p class="bodyText"><b>Version</b></p>
+        <p class="bodyText">This screen displays the current version information about each module in the audio-navigation unit.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307530_4.0_disp.gif" name="5336_4.0_enu_13307530_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307530_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307530_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Vehicle Status</b></p>
+        <p class="bodyText">Refer to the Vehicle Status in the Unit Check for details.</p>
+        <p class="bodyText"><b>GPS Information</b></p>
+        <p class="bodyText">This screen shows the current status of GPS reception. The circular diagram shows the current location of the GPS satellites (yellow numbers) as they would appear in the sky. The outer circle represents the horizon (0 degrees elevation). The middle and inner circles represents 30 and 60 degrees respectively. The very center of the diagram (90 degrees elevation) is directly overhead. Nearby obstructions, like tall buildings will block satellites in that direction. That is why it is necessary to be in an open area to effectively troubleshoot GPS reception issues. The satellite numbers shown on the diagram while pressing the HOME button that correspond to the PRN (satellite ID number). There are always at least 24 active GPS satellites in orbit. Because satellites fail, and have to be removed from service, spares are always parked in orbit, ready to be activated. This is why the PRN can be greater than 24.</p>
+        <p class="bodyText">NOTE: When you use this screen for troubleshooting, park the vehicle outside, away from buildings, tall trees, and hightension wires for at least 10 minutes with the engine running.</p>
+        <ul>
+          <li>
+            <p>The Number of Satellites box shows the number of acquired satellites (maximum of 12). It should contain three or more icons.</p>
+          </li>
+          <li>
+            <p>The Current Position shows latitude, longitude, and elevation (in feet). If there are less than four satellites, the elevation can be grossly inaccurate.</p>
+          </li>
+          <li>
+            <p>The date/time field shows the current date, and also a time that includes daylight savings and other offsets entered by the customer in Setup screen 2 Adjust Time Zone/Clock.</p>
+          </li>
+        </ul><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307531_4.0_disp.gif" name="5336_4.0_enu_13307531_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5336_4.0_enu_13307531_4.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005336_enu/5336_4.0_enu_13307531_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span></div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 37069,
+            ArticleId: 153281,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

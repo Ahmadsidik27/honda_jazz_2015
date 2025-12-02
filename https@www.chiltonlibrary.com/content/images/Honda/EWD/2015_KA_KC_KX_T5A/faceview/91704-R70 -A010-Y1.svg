@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generator: Adobe Illustrator 13.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  --><svg xmlns="http://www.w3.org/2000/svg" xmlns:a="../../../../ns.adobe.com/AdobeSVGViewerExtensions/3.0/default.htm" xmlns:graph="../../../../ns.adobe.com/Graphs/1.0/default.htm" xmlns:i="../../../../ns.adobe.com/AdobeIllustrator/10.0/default.htm" xmlns:mlx="../../../../schemas.honda.com/svg/lc-able/extensions/default.htm" xmlns:x="../../../../ns.adobe.com/Extensibility/1.0/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 55.654 55.761" height="55.761px" i:pageBounds="0 840.8896 595.2754 -1" i:rulerOrigin="0 1" i:viewOrigin="281.0146 382.333" onload="svgfig_onLoad('faceview')" version="1.0" viewBox="0 0 55.654 55.761" width="55.654px" x="0px" xml:space="preserve" y="0px">
+<metadata>
+	<variableSets xmlns="http://ns.adobe.com/Variables/1.0/">
+		<variableSet locked="none" varSetName="binding1">
+			<variables/>
+			<v:sampleDataSets xmlns="http://ns.adobe.com/GenericCustomNamespace/1.0/" xmlns:v="../../../../ns.adobe.com/Variables/1.0/default.htm">
+				</v:sampleDataSets>
+		</variableSet>
+	</variableSets>
+</metadata>
+<switch>
+	
+	<g i:extraneous="self" mlx:gender="male" mlx:type="Coupler">
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#4F008000FFFF" id="_x32_55">
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="27.826" x2="27.826" y1="32.497" y2="55.311"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="50.641" y1="32.497" y2="32.497"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="27.826" x2="27.826" y1="9.684" y2="32.497"/>
+			<path d="M5.013,25.652H0.45V21.09h4.563v-7.414     c0-2.207,1.787-3.992,3.992-3.992h37.645c1.059,0,2.073,0.42,2.822,1.169s1.169,1.764,1.169,2.823v7.414h4.563v4.563h-4.563     v25.666c0,2.205-1.787,3.992-3.991,3.992H9.005c-1.059,0-2.074-0.421-2.824-1.169c-0.749-0.748-1.168-1.765-1.168-2.823V25.652z" fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.9"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.9" x1="47.219" x2="47.219" y1="0.557" y2="9.684"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.9" x1="8.434" x2="8.434" y1="0.557" y2="9.684"/>
+			<polyline fill="none" i:knockout="Off" points="15.278,9.684 27.826,0.557 40.374,9.684         " stroke="#000000" stroke-width="0.9"/>
+			<path d="M43.797,8.998V0.557h3.422     c1.889,0,3.422,1.533,3.422,3.422v10.267" fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.9"/>
+			<path d="M11.856,8.998V0.557H8.434     c-1.89,0-3.421,1.533-3.421,3.422v10.267" fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.9"/>
+			<polyline fill="none" i:knockout="Off" points="20.983,9.684 27.826,5.12 34.671,9.684         " stroke="#000000" stroke-width="0.9"/>
+			<g>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="7.457" x2="8.434" y1="0.699" y2="0.699"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="7.066" x2="8.434" y1="0.843" y2="0.843"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.778" x2="8.434" y1="0.984" y2="0.984"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.543" x2="8.434" y1="1.127" y2="1.127"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.343" x2="8.434" y1="1.271" y2="1.271"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.17" x2="8.434" y1="1.412" y2="1.412"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.019" x2="8.434" y1="1.555" y2="1.555"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.885" x2="8.434" y1="1.698" y2="1.698"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.763" x2="8.434" y1="1.84" y2="1.84"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.655" x2="8.434" y1="1.982" y2="1.982"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.557" x2="8.434" y1="2.125" y2="2.125"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.471" x2="8.434" y1="2.267" y2="2.267"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.393" x2="8.434" y1="2.411" y2="2.411"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.323" x2="8.434" y1="2.553" y2="2.553"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.262" x2="8.434" y1="2.694" y2="2.694"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.209" x2="8.434" y1="2.839" y2="2.839"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.162" x2="8.434" y1="2.98" y2="2.98"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.121" x2="8.434" y1="3.124" y2="3.124"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.087" x2="8.434" y1="3.267" y2="3.267"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.061" x2="8.434" y1="3.408" y2="3.408"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.04" x2="8.434" y1="3.551" y2="3.551"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.024" x2="8.434" y1="3.694" y2="3.694"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.015" x2="8.434" y1="3.836" y2="3.836"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="3.979" y2="3.979"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.122" y2="4.122"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.264" y2="4.264"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.406" y2="4.406"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.55" y2="4.55"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.691" y2="4.691"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.835" y2="4.835"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.977" y2="4.977"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.12" y2="5.12"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.263" y2="5.263"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.404" y2="5.404"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.548" y2="5.548"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.69" y2="5.69"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.832" y2="5.832"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.975" y2="5.975"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.118" y2="6.118"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.26" y2="6.26"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.402" y2="6.402"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.546" y2="6.546"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.688" y2="6.688"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.83" y2="6.83"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.974" y2="6.974"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.115" y2="7.115"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.259" y2="7.259"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.4" y2="7.4"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.544" y2="7.544"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.687" y2="7.687"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.828" y2="7.828"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.972" y2="7.972"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.114" y2="8.114"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.256" y2="8.256"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.399" y2="8.399"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.542" y2="8.542"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.684" y2="8.684"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.826" y2="8.826"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.97" y2="8.97"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.111" y2="9.111"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.256" y2="9.256"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.397" y2="9.397"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.54" y2="9.54"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.684" y2="9.684"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="7.947" y1="9.825" y2="9.825"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="7.523" y1="9.968" y2="9.968"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="7.207" y1="10.11" y2="10.11"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.949" y1="10.252" y2="10.252"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.729" y1="10.396" y2="10.396"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.535" y1="10.538" y2="10.538"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.364" y1="10.68" y2="10.68"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.211" y1="10.823" y2="10.823"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.072" y1="10.966" y2="10.966"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.946" y1="11.107" y2="11.107"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.832" y1="11.251" y2="11.251"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.729" y1="11.394" y2="11.394"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.634" y1="11.535" y2="11.535"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.547" y1="11.68" y2="11.68"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.469" y1="11.821" y2="11.821"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.397" y1="11.964" y2="11.964"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.333" y1="12.107" y2="12.107"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.275" y1="12.249" y2="12.249"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.224" y1="12.392" y2="12.392"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.179" y1="12.535" y2="12.535"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.139" y1="12.677" y2="12.677"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.105" y1="12.819" y2="12.819"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.077" y1="12.962" y2="12.962"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.054" y1="13.104" y2="13.104"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.036" y1="13.247" y2="13.247"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.022" y1="13.39" y2="13.39"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.015" y1="13.531" y2="13.531"/>
+			</g>
+			<g>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="48.196" y1="0.699" y2="0.699"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="48.586" y1="0.843" y2="0.843"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="48.876" y1="0.984" y2="0.984"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.111" y1="1.127" y2="1.127"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.31" y1="1.271" y2="1.271"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.481" y1="1.412" y2="1.412"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.635" y1="1.555" y2="1.555"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.768" y1="1.698" y2="1.698"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.892" y1="1.84" y2="1.84"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.997" y1="1.982" y2="1.982"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.096" y1="2.125" y2="2.125"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.184" y1="2.267" y2="2.267"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.261" y1="2.411" y2="2.411"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.329" y1="2.553" y2="2.553"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.391" y1="2.694" y2="2.694"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.444" y1="2.839" y2="2.839"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.491" y1="2.98" y2="2.98"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.532" y1="3.124" y2="3.124"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.566" y1="3.267" y2="3.267"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.594" y1="3.408" y2="3.408"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.614" y1="3.551" y2="3.551"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.629" y1="3.694" y2="3.694"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.637" y1="3.836" y2="3.836"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="3.979" y2="3.979"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.122" y2="4.122"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.264" y2="4.264"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.406" y2="4.406"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.55" y2="4.55"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.691" y2="4.691"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.835" y2="4.835"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.977" y2="4.977"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.12" y2="5.12"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.263" y2="5.263"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.404" y2="5.404"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.548" y2="5.548"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.69" y2="5.69"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.832" y2="5.832"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.975" y2="5.975"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.118" y2="6.118"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.26" y2="6.26"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.402" y2="6.402"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.546" y2="6.546"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.688" y2="6.688"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.83" y2="6.83"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.974" y2="6.974"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.115" y2="7.115"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.259" y2="7.259"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.4" y2="7.4"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.544" y2="7.544"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.687" y2="7.687"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.828" y2="7.828"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.972" y2="7.972"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.114" y2="8.114"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.256" y2="8.256"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.399" y2="8.399"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.542" y2="8.542"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.684" y2="8.684"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.826" y2="8.826"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.97" y2="8.97"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.111" y2="9.111"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.256" y2="9.256"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.397" y2="9.397"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.54" y2="9.54"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.684" y2="9.684"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.706" x2="50.641" y1="9.825" y2="9.825"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="48.13" x2="50.641" y1="9.968" y2="9.968"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="48.446" x2="50.641" y1="10.11" y2="10.11"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="48.706" x2="50.641" y1="10.252" y2="10.252"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="48.926" x2="50.641" y1="10.396" y2="10.396"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.118" x2="50.641" y1="10.538" y2="10.538"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.289" x2="50.641" y1="10.68" y2="10.68"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.441" x2="50.641" y1="10.823" y2="10.823"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.581" x2="50.641" y1="10.966" y2="10.966"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.706" x2="50.641" y1="11.107" y2="11.107"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.821" x2="50.641" y1="11.251" y2="11.251"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.926" x2="50.641" y1="11.394" y2="11.394"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.02" x2="50.641" y1="11.535" y2="11.535"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.104" x2="50.641" y1="11.68" y2="11.68"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.186" x2="50.641" y1="11.821" y2="11.821"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.255" x2="50.641" y1="11.964" y2="11.964"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.32" x2="50.641" y1="12.107" y2="12.107"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.378" x2="50.641" y1="12.249" y2="12.249"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.429" x2="50.641" y1="12.392" y2="12.392"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.474" x2="50.641" y1="12.535" y2="12.535"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.513" x2="50.641" y1="12.677" y2="12.677"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.548" x2="50.641" y1="12.819" y2="12.819"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.576" x2="50.641" y1="12.962" y2="12.962"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.6" x2="50.641" y1="13.104" y2="13.104"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.616" x2="50.641" y1="13.247" y2="13.247"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.629" x2="50.641" y1="13.39" y2="13.39"/>
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.64" x2="50.641" y1="13.531" y2="13.531"/>
+			</g>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="7.457" x2="8.434" y1="0.699" y2="0.699"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="7.066" x2="8.434" y1="0.843" y2="0.843"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.778" x2="8.434" y1="0.984" y2="0.984"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.543" x2="8.434" y1="1.127" y2="1.127"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.343" x2="8.434" y1="1.271" y2="1.271"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.17" x2="8.434" y1="1.412" y2="1.412"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="6.019" x2="8.434" y1="1.555" y2="1.555"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.885" x2="8.434" y1="1.698" y2="1.698"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.763" x2="8.434" y1="1.84" y2="1.84"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.655" x2="8.434" y1="1.982" y2="1.982"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.557" x2="8.434" y1="2.125" y2="2.125"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.471" x2="8.434" y1="2.267" y2="2.267"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.393" x2="8.434" y1="2.411" y2="2.411"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.323" x2="8.434" y1="2.553" y2="2.553"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.262" x2="8.434" y1="2.694" y2="2.694"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.209" x2="8.434" y1="2.839" y2="2.839"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.162" x2="8.434" y1="2.98" y2="2.98"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.121" x2="8.434" y1="3.124" y2="3.124"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.087" x2="8.434" y1="3.267" y2="3.267"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.061" x2="8.434" y1="3.408" y2="3.408"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.04" x2="8.434" y1="3.551" y2="3.551"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.024" x2="8.434" y1="3.694" y2="3.694"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.015" x2="8.434" y1="3.836" y2="3.836"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="3.979" y2="3.979"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.122" y2="4.122"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.264" y2="4.264"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.406" y2="4.406"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.55" y2="4.55"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.691" y2="4.691"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.835" y2="4.835"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="4.977" y2="4.977"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.12" y2="5.12"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.263" y2="5.263"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.404" y2="5.404"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.548" y2="5.548"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.69" y2="5.69"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.832" y2="5.832"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="5.975" y2="5.975"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.118" y2="6.118"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.26" y2="6.26"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.402" y2="6.402"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.546" y2="6.546"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.688" y2="6.688"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.83" y2="6.83"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="6.974" y2="6.974"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.115" y2="7.115"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.259" y2="7.259"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.4" y2="7.4"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.544" y2="7.544"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.687" y2="7.687"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.828" y2="7.828"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="7.972" y2="7.972"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.114" y2="8.114"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.256" y2="8.256"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.399" y2="8.399"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.542" y2="8.542"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.684" y2="8.684"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.826" y2="8.826"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="8.97" y2="8.97"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.111" y2="9.111"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.256" y2="9.256"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.397" y2="9.397"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.54" y2="9.54"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="8.434" y1="9.684" y2="9.684"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="7.947" y1="9.825" y2="9.825"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="7.523" y1="9.968" y2="9.968"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="7.207" y1="10.11" y2="10.11"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.949" y1="10.252" y2="10.252"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.729" y1="10.396" y2="10.396"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.535" y1="10.538" y2="10.538"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.364" y1="10.68" y2="10.68"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.211" y1="10.823" y2="10.823"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="6.072" y1="10.966" y2="10.966"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.946" y1="11.107" y2="11.107"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.832" y1="11.251" y2="11.251"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.729" y1="11.394" y2="11.394"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.634" y1="11.535" y2="11.535"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.547" y1="11.68" y2="11.68"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.469" y1="11.821" y2="11.821"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.397" y1="11.964" y2="11.964"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.333" y1="12.107" y2="12.107"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.275" y1="12.249" y2="12.249"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.224" y1="12.392" y2="12.392"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.179" y1="12.535" y2="12.535"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.139" y1="12.677" y2="12.677"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.105" y1="12.819" y2="12.819"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.077" y1="12.962" y2="12.962"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.054" y1="13.104" y2="13.104"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.036" y1="13.247" y2="13.247"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.022" y1="13.39" y2="13.39"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="5.013" x2="5.015" y1="13.531" y2="13.531"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="48.196" y1="0.699" y2="0.699"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="48.586" y1="0.843" y2="0.843"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="48.876" y1="0.984" y2="0.984"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.111" y1="1.127" y2="1.127"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.31" y1="1.271" y2="1.271"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.481" y1="1.412" y2="1.412"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.635" y1="1.555" y2="1.555"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.768" y1="1.698" y2="1.698"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.892" y1="1.84" y2="1.84"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="49.997" y1="1.982" y2="1.982"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.096" y1="2.125" y2="2.125"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.184" y1="2.267" y2="2.267"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.261" y1="2.411" y2="2.411"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.329" y1="2.553" y2="2.553"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.391" y1="2.694" y2="2.694"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.444" y1="2.839" y2="2.839"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.491" y1="2.98" y2="2.98"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.532" y1="3.124" y2="3.124"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.566" y1="3.267" y2="3.267"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.594" y1="3.408" y2="3.408"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.614" y1="3.551" y2="3.551"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.629" y1="3.694" y2="3.694"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.637" y1="3.836" y2="3.836"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="3.979" y2="3.979"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.122" y2="4.122"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.264" y2="4.264"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.406" y2="4.406"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.55" y2="4.55"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.691" y2="4.691"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.835" y2="4.835"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="4.977" y2="4.977"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.12" y2="5.12"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.263" y2="5.263"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.404" y2="5.404"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.548" y2="5.548"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.69" y2="5.69"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.832" y2="5.832"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="5.975" y2="5.975"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.118" y2="6.118"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.26" y2="6.26"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.402" y2="6.402"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.546" y2="6.546"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.688" y2="6.688"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.83" y2="6.83"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="6.974" y2="6.974"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.115" y2="7.115"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.259" y2="7.259"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.4" y2="7.4"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.544" y2="7.544"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.687" y2="7.687"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.828" y2="7.828"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="7.972" y2="7.972"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.114" y2="8.114"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.256" y2="8.256"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.399" y2="8.399"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.542" y2="8.542"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.684" y2="8.684"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.826" y2="8.826"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="8.97" y2="8.97"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.111" y2="9.111"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.256" y2="9.256"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.397" y2="9.397"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.54" y2="9.54"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.219" x2="50.641" y1="9.684" y2="9.684"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="47.706" x2="50.641" y1="9.825" y2="9.825"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="48.13" x2="50.641" y1="9.968" y2="9.968"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="48.446" x2="50.641" y1="10.11" y2="10.11"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="48.706" x2="50.641" y1="10.252" y2="10.252"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="48.926" x2="50.641" y1="10.396" y2="10.396"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.118" x2="50.641" y1="10.538" y2="10.538"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.289" x2="50.641" y1="10.68" y2="10.68"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.441" x2="50.641" y1="10.823" y2="10.823"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.581" x2="50.641" y1="10.966" y2="10.966"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.706" x2="50.641" y1="11.107" y2="11.107"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.821" x2="50.641" y1="11.251" y2="11.251"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="49.926" x2="50.641" y1="11.394" y2="11.394"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.02" x2="50.641" y1="11.535" y2="11.535"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.104" x2="50.641" y1="11.68" y2="11.68"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.186" x2="50.641" y1="11.821" y2="11.821"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.255" x2="50.641" y1="11.964" y2="11.964"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.32" x2="50.641" y1="12.107" y2="12.107"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.378" x2="50.641" y1="12.249" y2="12.249"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.429" x2="50.641" y1="12.392" y2="12.392"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.474" x2="50.641" y1="12.535" y2="12.535"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.513" x2="50.641" y1="12.677" y2="12.677"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.548" x2="50.641" y1="12.819" y2="12.819"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.576" x2="50.641" y1="12.962" y2="12.962"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.6" x2="50.641" y1="13.104" y2="13.104"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.616" x2="50.641" y1="13.247" y2="13.247"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.629" x2="50.641" y1="13.39" y2="13.39"/>
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.55" x1="50.64" x2="50.641" y1="13.531" y2="13.531"/>
+		</g>
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#FFFF4F004F00" id="_x30_">
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_1_" transform="matrix(1 0 0 1 13.9697 47.5449)">3</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_2_" transform="matrix(1 0 0 1 37.3545 47.5449)">4</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_3_" transform="matrix(1 0 0 1 37.3545 24.7314)">2</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_4_" transform="matrix(1 0 0 1 13.9697 24.6855)">1</text>
+			</switch>
+		</g>
+	</g>
+</switch>
+
+<script type="text/javascript" xlink:href="../../scripts/svgfig_faceview.js"/></svg>

@@ -1,0 +1,1090 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;xFQEqg4Nyx0ZetUKs-WG8tkBsISZc_ZjD47Sj_9ogygjCxdIvWbApjgy6TpNV2dWImNV6oShhPBCvqKWyeDUCMWXDc5vXI65ifhatEL0ajs1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB01P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154886&t=81" style="white-space: normal !important">
+                                            Body
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154886&t=20437" style="white-space: normal !important">
+                                            Restraints
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154886&t=87" style="white-space: normal !important">
+                                            Air Bags (Supplemental Restraint System)
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154886&t=25903" style="white-space: normal !important">
+                                            SRS Unit
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154886&t=25906" style="white-space: normal !important">
+                                            How to Troubleshoot the SRS
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="How to Troubleshoot the SRS" data-url="130058@a=154886&t=25906">
+                                    How to Troubleshoot the SRS
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="SRS Component Location Index" data-url="130058@a=153841&t=25905">
+                                    SRS Component Location Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="SRS DTC Troubleshooting Index" data-url="130058@a=154184&t=54638">
+                                    SRS DTC Troubleshooting Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="SRS Unit Removal and Installation" data-url="130058@a=155142&t=54635">
+                                    SRS Unit Removal and Installation
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="SRS Unit Update" data-url="130058@a=153827&t=54636">
+                                    SRS Unit Update
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c154886_257c25906"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>How to Troubleshoot the SRS</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>How to Troubleshoot the SRS</h6>
+        <p class="bodyText"><b>SRS Indicator</b></p>
+        <p class="bodyText">The SRS indicator (A) indicates problems related with SRS function.</p>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307000_4.0_disp.gif" name="3954_4.0_enu_13307000_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307000_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <p class="bodyText">If the system is OK, the SRS indicator should come on when you turn the vehicle to the ON mode, and then go off 6 seconds later. If it does not, there is a problem with the system.</p>
+        <p class="bodyText">NOTE: If the SRS indicator comes on, and SRS DTCs are not indicated, do the SRS symptom troubleshooting.</p>
+        <p class="bodyText"><b>How to Troubleshoot Circuits at the SRS Unit Connectors</b></p>
+        <p class="bodyText"><b>Special Tools Required</b></p>
+        <p class="bodyText"><b>Pin Probe Male 07ZAJ-RDJA110</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p>When diagnosing or troubleshooting at an SRS unit connector (A), use the terminal test port below the terminal you need to check. Gently insert the pin probes of the tester or jumper wire at the terminal test port from the terminal side.</p>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307002_4.0_disp.gif" name="3954_4.0_enu_13307002_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307002_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Do not insert the pin probes of the tester or a jumper wire at the terminal or the SRS short canceller terminal port.</p>
+          </li>
+          <li>
+            <p>To prevent damage to the connector terminals, do not insert the test equipment probes, paper clips, or other substitutes as they can damage the terminals. Damaged terminals cause a poor connection and an incorrect measurement.</p>
+          </li>
+        </ul>
+        <ol start="2" type="1">
+          <li>
+            <p>Connect one side of the patch cord terminals (A) to a commercially available digital multimeter (B), and connect the other side of the terminals (C) to the pin probe male.</p>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307003_4.0_disp.gif" name="3954_4.0_enu_13307003_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307003_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>Gently contact the pin probe male at the terminal test port from the terminal side. Do not force the tips into the terminals.</p>
+            <p>NOTE:</p>
+            <ul>
+              <li>
+                <p>For accurate results, always use the pin probe male.</p>
+              </li>
+              <li>
+                <p>To prevent damage to the connector terminals, do not insert test equipment probes, paper clips, or other substitutes. Damaged terminals cause a poor connection and an incorrect measurement.</p>
+              </li>
+              <li>
+                <p>Do not puncture the insulation on a wire. Punctures can cause poor or intermittent electrical connections.</p>
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <p class="bodyText"><b>How to Troubleshoot Circuits at the Waterproof SRS Connectors</b></p>
+        <p class="bodyText"><b>Special Tools Required</b></p>
+        <p class="bodyText"><b>Pin Probe Male 07ZAJ-RDJA110</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p>When diagnosis or troubleshooting is done at waterproof SRS connectors (A), use the terminal test port above the terminal you need to check. Gently insert the pin probe of the tester or jumper wire at the terminal test port from the terminal side.</p>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307006_4.0_disp.gif" name="3954_4.0_enu_13307006_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307006_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Do not insert the pin probes of the tester or a jumper wire into the terminal.</p>
+          </li>
+          <li>
+            <p>To prevent damage to the connector terminals, do not insert the test equipment probes, paper clips, or other substitutes as they can damage the terminals. Damaged terminals can cause a poor connection and an incorrect measurement.</p>
+          </li>
+        </ul>
+        <ol start="2" type="1">
+          <li>
+            <p>Connect one side of the patch cord terminals (A) to a commercially available digital multimeter (B), and connect the other side of the terminals (C) to the pin probe male.</p>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307007_4.0_disp.gif" name="3954_4.0_enu_13307007_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307007_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>Gently contact the pin probe male at the terminal test port from the terminal side. Do not force the tips into the terminals.</p>
+            <p>NOTE:</p>
+            <ul>
+              <li>
+                <p>For accurate results, always use the pin probe male.</p>
+              </li>
+              <li>
+                <p>To prevent damage to the connector terminals, do not insert test equipment probes, paper clips, or other substitutes. Damaged terminals cause a poor connection and an incorrect measurement.</p>
+              </li>
+              <li>
+                <p>Do not puncture the insulation on a wire. Punctures can cause poor or intermittent electrical connections.</p>
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <p class="bodyText"><b>How to Troubleshoot Circuits at the SRS Inflator Connectors</b></p>
+        <p class="bodyText"><b>Special Tools Required</b></p>
+        <p class="bodyText"><b>Pin Probe Male 07ZAJ-RDJA110</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p>When diagnosis or troubleshooting is done at SRS inflator connectors (A), use the terminal test port below the terminal you need to check. Gently insert the pin probe of the tester or jumper wire at the terminal test port from the terminal side.</p>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307008_4.0_disp.gif" name="3954_4.0_enu_13307008_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307008_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Do not insert the pin probes of the tester or a jumper wire into the terminal.</p>
+          </li>
+          <li>
+            <p>To prevent damage to the connector terminals, do not insert the test equipment probes, paper clips, or other substitutes as they can damage the terminals. Damaged terminals can cause a poor connection and an incorrect measurement.</p>
+          </li>
+        </ul>
+        <ol start="2" type="1">
+          <li>
+            <p>Connect one side of the patch cord terminals (A) to a commercially available digital multimeter (B), and connect the other side of the terminals (C) to the pin probe male.</p>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307009_4.0_disp.gif" name="3954_4.0_enu_13307009_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307009_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>Gently contact the pin probe male at the terminal test port from the terminal side. Do not force the tips into the terminals.</p>
+            <p>NOTE:</p>
+            <ul>
+              <li>
+                <p>For accurate results, always use the pin probe male.</p>
+              </li>
+              <li>
+                <p>To prevent damage to the connector terminals, do not insert test equipment probes, paper clips, or other substitutes. Damaged terminals cause a poor connection and an incorrect measurement.</p>
+              </li>
+              <li>
+                <p>Do not puncture the insulation on a wire. Punctures can cause poor or intermittent electrical connections.</p>
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <p class="bodyText"><b>How to Troubleshoot Circuits at the Connectors Except for SRS Unit Connectors, Waterproof SRS Connectors, and SRS Inflator Connectors</b></p>
+        <p class="bodyText"><b>Special Tools Required</b></p>
+        <p class="bodyText"><b>Back Probe Adapter, 17 mm 07TAZ-001020A</b></p>
+        <p class="bodyText">When using electrical test equipment, insert the back probe adapter, 17 mm of the tester into the wire side of the connector (except SRS unit connector, waterproof SRS connector, and SRS inflator connector).</p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Make sure the 12 volt battery is fully charged when doing an electrical test. If the 12 volt battery is not fully charged, the results of the tests may not be accurate.</p>
+          </li>
+          <li>
+            <p>Do not insert the probe of the tester into the terminal side of the connector, and do not tamper with the connector.</p>
+          </li>
+          <li>
+            <p>To prevent damage to the connector, do not insert test equipment probes, paper clips, or other substitutes. Damaged terminals cause a poor connection and an incorrect measurement.</p>
+          </li>
+          <li>
+            <p>Do not puncture the insulation on a wire. Punctures can cause poor or intermittent electrical connections.</p>
+          </li>
+          <li>
+            <p>Do not insert the probe forcibly.</p>
+          </li>
+          <li>
+            <p>Use specified service connectors in troubleshooting. Using improper tools could cause a diagnostic error due to poor metal-to-metal contact.</p>
+          </li>
+        </ul>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307010_4.0_disp.gif" name="3954_4.0_enu_13307010_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307010_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <p class="bodyText"><b>Opening the SRS Unit Shorting Connectors for Diagnosis</b></p>
+        <p class="bodyText"><b>Special Tools Required</b></p>
+        <p class="bodyText"><b>SRS Short Canceller 070AZ-SAA0100</b></p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>To prevent damage to the connector cavity, insert an SRS short canceller straight into the cavity from the terminal side.</p>
+          </li>
+          <li>
+            <p>Before installing an SRS short canceller, wash it with electrical contact cleaner, then dry it with compressed air.</p>
+          </li>
+          <li>
+            <p>Do not use an SRS short canceller if it is damaged.</p>
+          </li>
+          <li>
+            <p>Make sure to remove an SRS short canceller before reconnecting the SRS unit connector.</p>
+          </li>
+          <li>
+            <p>Some systems store data in memory that is lost when the 12 volt battery is disconnected. Before disconnecting the 12 volt battery, <a href="130058@a=0&t=52671">refer to 12 Volt Battery Terminal Disconnection and Reconnection</a>.</p>
+          </li>
+        </ul>
+        <p class="bodyText">When SRS unit connectors A (39P) and B (39P) are disconnected, short circuits are automatically created in the connector to prevent accidental deployment of an airbag or tensioner. The circuit may need to be opened sometimes when diagnosing the system. Insert an SRS short canceller in the specified cavities when necessary to keep the circuit open for diagnosis.</p>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307011_4.0_disp.gif" name="3954_4.0_enu_13307011_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307011_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <p class="bodyText">Terminal numbers are shown on the terminal side of the female terminals. Insert the SRS short canceller(s) into the cavities on the terminal side of the connector.</p>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307012_4.0_disp.gif" name="3954_4.0_enu_13307012_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307012_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307013_4.0_disp.gif" name="3954_4.0_enu_13307013_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307013_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <p class="bodyText"><b>DTC (Diagnostic Trouble Codes)</b></p>
+        <p class="bodyText">The self-diagnostic function of the SRS unit allows it to locate the causes of system problems and store this information in memory. For easier troubleshooting, this data can be retrieved with the HDS via the data link circuit.</p>
+        <ul>
+          <li>
+            <p>When you turn the vehicle to the ON mode, the SRS indicator should come on. If it goes off after 6 seconds, the system is normal, and is not currently detecting any problems.</p>
+          </li>
+          <li>
+            <p>If there is a problem, the system locates and defines the problem, stores this information in the memory, and turns on the SRS indicator. The data remains in the memory even if the vehicle is turned to the OFF (LOCK) mode or the 12 volt battery is disconnected.</p>
+          </li>
+          <li>
+            <p>The data is stored in memory as a diagnostic trouble code (DTC).</p>
+          </li>
+          <li>
+            <p>DTCs are either latching or resetting depending on the malfunction. With resetting DTCs, the SRS indicator goes off the next time the vehicle is turned to the ON mode, and the system is normal, but the DTC is still stored. With latching DTCs, the SRS indicator does not turn off until the malfunction is repaired and the DTC is cleared.</p>
+          </li>
+          <li>
+            <p>When you connect the HDS to the data link connector (DLC), you can retrieve a more detailed DTC in the HDS ''SRS'' menu.</p>
+          </li>
+          <li>
+            <p>After reading and recording the DTC, go to the troubleshooting procedure for that code.</p>
+          </li>
+        </ul>
+        <p class="bodyText"><b>Precautions</b></p>
+        <ul>
+          <li>
+            <p>Make sure the 12 volt battery is fully charged. If the 12 volt battery is dead or low, electrical measurements values may not be correct.</p>
+          </li>
+          <li>
+            <p>Use only a digital multimeter to check the system. Make sure its output is 10 mA (0.01 A) or less when switched to the smallest value in the ohmmeter range. A tester with a higher output could damage the airbag circuit or cause accidental airbag deployment and possible injury.</p>
+          </li>
+          <li>
+            <p>Whenever the vehicle is turned to the ON mode, or the vehicle is turned to the OFF (LOCK) mode for less than 3 minutes, be careful not to bump the SRS unit; the airbags could accidentally deploy and cause damage or injuries.</p>
+          </li>
+          <li>
+            <p>Before removing the dashboard wire harness or floor wire harness, disconnect the driver's airbag inflator connector, the front passenger's airbag inflator connector, both side airbag inflator connectors, both side curtain airbag inflator connectors, driver's seat belt outer lap tensioner, and both front seat belt tensioner connectors.</p>
+          </li>
+        </ul>
+        <p class="bodyText"><b>How to Read DTCs</b></p>
+        <p class="bodyText">NOTE: Make sure the 12 volt battery is fully charged before you begin.</p>
+        <ol start="1" type="1">
+          <li>
+            <p>Turn the vehicle to the OFF (LOCK) mode, then wait for 10 seconds.</p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Connect the HDS to the data link connector (DLC) (A).</p>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307014_4.0_disp.gif" name="3954_4.0_enu_13307014_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307014_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>Turn the vehicle to the ON mode.</p>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Make sure the HDS communicates with the vehicle and the SRS unit. If it does not communicate, <a href="130058@a=0&t=39445">go to the DLC circuit troubleshooting</a>.</p>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p>Use the HDS to check for DTCs of necessary systems.</p>
+            <p>NOTE: SRS menu has a sub-menu ("SRS", "SWS", and "Failure Control Unit Check"). If you know the unit to check the DTC, go to the menu of each unit. If you do not know which is a unit that stores the DTC, it is possible to determine the unit by selecting the "Failure Control Unit Check", which stores the DTC.</p>
+          </li>
+        </ol>
+        <ol start="6" type="1">
+          <li>
+            <p>Read and record the DTC.</p>
+            <p>NOTE: Do not clear the DTC until instructed by the troubleshooting procedure.</p>
+          </li>
+        </ol>
+        <ol start="7" type="1">
+          <li>
+            <p>Turn the vehicle to the OFF (LOCK) mode, then wait for 10 seconds.</p>
+          </li>
+        </ol>
+        <ol start="8" type="1">
+          <li>
+            <p>Do the troubleshooting procedure for the DTC.</p>
+          </li>
+        </ol>
+        <p class="bodyText"><b>How to Clear DTCs</b></p>
+        <p class="bodyText">NOTE: Make sure the 12 volt battery is fully charged before you begin.</p>
+        <ol start="1" type="1">
+          <li>
+            <p>Turn the vehicle to the OFF (LOCK) mode, then wait for 10 seconds.</p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Connect the HDS to the data link connector (DLC) (A).</p>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T003954_enu/3954_4.0_enu_13307015_4.0_disp.gif" name="3954_4.0_enu_13307015_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X3954_4.0_enu_13307015_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>Turn the vehicle to the ON mode.</p>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Make sure the HDS communicates with the vehicle and the SRS unit. If it does not communicate, <a href="130058@a=0&t=39445">go to the DLC circuit troubleshooting</a>.</p>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p>In the SRS MENU of the HDS, select SRS, then DTC to clear DTCs.</p>
+          </li>
+        </ol>
+        <ol start="6" type="1">
+          <li>
+            <p>Turn the vehicle to the OFF (LOCK) mode, then wait for 10 seconds.</p>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Troubleshooting Intermittent Failures</b></p>
+        <p class="bodyText">If there was a malfunction that sets a DTC, but it does not recur, a DTC will be stored in the memory, and the SRS indicator may come on depending on the malfunction detected.</p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p><a href="130058@a=0&t=52655">Check the condition of the 12 volt battery</a>. Low battery voltage may cause some intermittent failures.</p>
+          </li>
+          <li>
+            <p>A faulty or damaged cable reel can cause intermittent problems related to the driver's airbag inflator DTCs.</p>
+          </li>
+        </ul>
+        <p class="bodyText">After checking the DTC, troubleshoot as follows:</p>
+        <ol start="1" type="1">
+          <li>
+            <p>Check for DTCs with the HDS.</p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Clear the DTCs with the HDS.</p>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Set the parking brake, then start the engine, and let it idle.</p>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>The SRS indicator comes on for about 6 seconds and then goes off.</p>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p>Shake the related wire harnesses and the connectors, and look for loose connections, poor pin fits, and poor grounds.</p>
+          </li>
+        </ol>
+        <ol start="6" type="1">
+          <li>
+            <p>Take a test-drive (quick acceleration, quick braking, and cornering), turn the steering wheel fully left and right, and hold it there for 5 to 10 seconds. If the problem recurs, the SRS indicator will come on.</p>
+          </li>
+        </ol>
+        <ol start="7" type="1">
+          <li>
+            <p>If you cannot duplicate the concern, ask the customer about the conditions when it occurred, or ask the customer to demonstrate the concern.</p>
+          </li>
+        </ol>
+        <ol start="8" type="1">
+          <li>
+            <p>If you cannot duplicate the intermittent failure, the system is OK at this time.</p>
+          </li>
+        </ol>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 25906,
+            ArticleId: 154886,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

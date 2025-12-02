@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  --><svg xmlns="http://www.w3.org/2000/svg" xmlns:a="../../../../ns.adobe.com/AdobeSVGViewerExtensions/3.0/default.htm" xmlns:graph="../../../../ns.adobe.com/Graphs/1.0/default.htm" xmlns:i="../../../../ns.adobe.com/AdobeIllustrator/10.0/default.htm" xmlns:mlx="../../../../schemas.honda.com/svg/lc-able/extensions/default.htm" xmlns:x="../../../../ns.adobe.com/Extensibility/1.0/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 108.967 94.09" height="94.09px" i:pageBounds="0 861.7324 680.3154 0" i:rulerOrigin="0 0" i:viewOrigin="307.502 383.0586" onload="svgfig_onLoad('faceview')" version="1.0" viewBox="0 0 108.967 94.09" width="108.967px" x="0px" xml:space="preserve" y="0px">
+<metadata>
+	<variableSets xmlns="http://ns.adobe.com/Variables/1.0/">
+		<variableSet locked="none" varSetName="binding1">
+			<variables/>
+			<v:sampleDataSets xmlns="http://ns.adobe.com/GenericCustomNamespace/1.0/" xmlns:v="../../../../ns.adobe.com/Variables/1.0/default.htm">
+				</v:sampleDataSets>
+		</variableSet>
+	</variableSets>
+</metadata>
+<switch>
+	
+	<g i:extraneous="self" mlx:gender="male" mlx:type="Coupler">
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#4F00FFFFFFFF" id="_x32_55_1_">
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="96.471" x2="96.471" y1="34.991" y2="22.836"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="87.445" x2="87.445" y1="32.402" y2="23.008"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="62.774" x2="87.445" y1="32.489" y2="32.489"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="62.774" x2="62.774" y1="32.402" y2="23.008"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="87.445" x2="96.471" y1="22.836" y2="22.836"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="0.375" x2="62.776" y1="22.836" y2="22.836"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="0.375" x2="0.375" y1="71.031" y2="22.836"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="64.841" x2="74.211" y1="39.646" y2="39.646"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="64.841" x2="64.841" y1="47.059" y2="39.646"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="74.211" x2="74.211" y1="39.646" y2="47.059"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="96.473" x2="96.473" y1="71.031" y2="59.477"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="0.377" x2="96.473" y1="71.031" y2="71.031"/>
+			<path d="M43.695,48.269     c0,8.794-7.137,15.949-15.9,15.949c-8.598,0-15.73-7.155-15.73-15.949c0-8.707,7.134-15.862,15.73-15.862     C36.561,32.406,43.695,39.562,43.695,48.269" fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75"/>
+			<polyline fill="none" points="     96.473,34.991 108.592,34.991 108.592,59.48 96.473,59.48    " stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75"/>
+			<polyline fill="none" points="     45.242,67.579 10.26,67.579 10.26,71.027 45.242,71.027 45.242,67.579    " stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75"/>
+			<polyline fill="none" points="     14.297,40.162 8.625,34.387 14.557,28.353 20.402,34.387    " stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="64.841" x2="64.841" y1="54.561" y2="47.059"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="74.211" x2="64.841" y1="54.561" y2="54.561"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="74.211" x2="74.211" y1="47.059" y2="54.561"/>
+			<path d="M40.517,48.269     c0,7.067-5.759,12.847-12.722,12.847c-6.965,0-12.638-5.779-12.638-12.847c0-6.897,5.674-12.677,12.638-12.677     C34.758,35.592,40.517,41.371,40.517,48.269" fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75"/>
+			<path d="M28.14,63.776c-0.602,0.088-1.205-0.175-1.289-0.775c-0.174-0.517,0.257-1.122,0.856-1.209     c0.518-0.171,1.119,0.171,1.291,0.775C29.084,63.085,28.741,63.602,28.14,63.776" fill="#040000"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.55" x1="27.966" x2="27.966" y1="62.838" y2="84.308"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.75" x1="74.211" x2="64.841" y1="47.059" y2="47.059"/>
+			<path d="M68.97,42.652c0.515-0.346,1.118-0.43,1.462,0c0.346,0.434,0.173,1.034-0.261,1.38     c-0.428,0.434-1.026,0.434-1.372,0C68.455,43.687,68.538,43.082,68.97,42.652" fill="#040000"/>
+			
+				<line fill="none" stroke="#040000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="0.55" x1="69.57" x2="69.57" y1="42.146" y2="8.092"/>
+		</g>
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#FFFF4F00FFFF" id="_x30__1_">
+			<switch enable-background="new    " i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText" id="_x33__3_">
+				
+				<text fill="#040000" font-family="'ArialMT'" font-size="8" id="_x33__1_" transform="matrix(1 0 0 1 25.7417 91.4922)">3</text>
+			</switch>
+			<switch enable-background="new    " i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText" id="_x32__3_">
+				
+				<text fill="#040000" font-family="'ArialMT'" font-size="8" id="_x32__1_" transform="matrix(1 0 0 1 25.7417 51.4248)">2</text>
+			</switch>
+			<switch enable-background="new    " i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText" id="_x31__3_">
+				
+				<text fill="#040000" font-family="'ArialMT'" font-size="8" id="_x31__1_" transform="matrix(1 0 0 1 67.3457 6.8643)">1</text>
+			</switch>
+		</g>
+	</g>
+</switch>
+
+<script type="text/javascript" xlink:href="../../scripts/svgfig_faceview.js"/></svg>

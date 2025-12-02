@@ -1,0 +1,394 @@
+﻿/* Smartphones (portrait and landscape) ----------- */
+@media(max-device-width: 480px){
+    h1, .h1{
+        font-size: calc(75% + 2vh);
+    }
+
+    h4, .h4 {
+        font-size: calc(50% + 1.5vh);
+    }
+
+    h5, .h5 {
+        font-size: calc(50% + 1.3vh);
+    }
+
+    h6, .h6 {
+        font-size: calc(50% + 1.1vh);
+    }    
+
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 3px;
+    }   
+
+    .col-lg-3 {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+     .col-lg-12{
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .logo img {
+        max-height: 20px;
+    }
+
+    .gale-logo {
+        max-height: 40px;
+    }
+
+    .toc-list {
+        margin-bottom: 0;
+    }
+
+    .dv-toc-nav {
+        max-width: 375px;
+        min-width: 100%;
+    }    
+
+    .fa.fa-home.fa-2x, .fa.fa-envelope.fa-2x {
+        font-size: 1.5em;
+    }
+
+    .panel-footer {
+        padding: 5px 5px;
+    }
+
+        .panel-footer > .btn {
+            /*font-size: calc(50% + 1vh);*/
+            padding: 6px 12px;
+            line-height: 1.46666667;
+        }
+
+            .panel-footer > .btn + .btn {
+                margin-left: 20px;
+            }
+
+    .footer {
+        margin-top: 5px;
+        right: 1px;
+        bottom: 0;
+        left: 1px;
+        margin-bottom: 2px;        
+    }
+
+        .footer > .panel-body {
+            padding: 3px;
+        }
+
+        .footer .btn > a {
+            font-size: 0.8rem;
+            padding-right: 10px;
+        }
+
+        .footer ul {
+            padding: 0;
+            margin-bottom: 0;
+            display: block;
+        }
+
+    .navbar {
+        min-height: 30px;
+    }
+
+    .navbar-header > .navbar-toggle {
+        margin-right: 6px;
+        margin-top: 6px;
+        margin-bottom: 6px;
+    }
+    
+    .title {
+        font-size: 1.2em;
+        margin-left: .2em;
+        margin-top: 0;
+        padding-bottom: .7em;
+        border-bottom: 1px solid #333;
+    }
+
+    .dv-content{
+        display:inline-block;
+    }
+    .container-fluid {
+        padding: 3px;
+    }
+
+        .container-fluid > .navbar-collapse, .container-fluid > .navbar-header, .container > .navbar-collapse, .container > .navbar-header {
+            margin: 0;
+        }
+
+    .cl-cr {
+        max-width: 460px;
+        font-size: .9em;
+        font-size: 3.2vw;
+    }
+
+    .feature-list {
+        margin-top: .5em;
+    }
+
+    #dvVehicleSelector > .panel-body {
+        margin: 0;
+        padding: 0 8px 15px 8px;
+    }
+
+    #dvVSel-Title > h4 {
+        margin: 5px 0 0 0;
+    }
+
+    .navbar-search{
+        padding-left: 12%;
+    }
+
+    h4.cl-title {
+        padding-top: 10px;
+        margin-bottom: 0;
+        margin-left: 0;
+    }   
+}
+
+/* Smartphones (landscape) ----------- */
+@media only screen and (min-width : 319px) {
+    /* Styles */
+}
+
+/* Smartphones (portrait) ----------- */
+@media only screen and (max-width : 480px) {
+    /* Styles */
+}
+
+/* iPhone 4 ----------- */
+@media only screen and (min-device-width : 320px) and (max-device-width : 480px) and (orientation : landscape) and (-webkit-min-device-pixel-ratio : 2) {
+    /* Styles */
+}
+
+@media only screen and (min-device-width : 320px) and (max-device-width : 480px) and (orientation : portrait) and (-webkit-min-device-pixel-ratio : 2) {
+    /* Styles */
+}
+
+/* iPhone 5 ----------- */
+@media only screen and (min-device-width: 320px) and (max-device-height: 568px) and (orientation : landscape) and (-webkit-device-pixel-ratio: 2) {
+    /* Styles */
+}
+
+@media only screen and (min-device-width: 320px) and (max-device-height: 568px) and (orientation : portrait) and (-webkit-device-pixel-ratio: 2) {
+    /* Styles */
+}
+
+/* iPhone 6 ----------- */
+@media only screen and (min-device-width: 375px) and (max-device-height: 667px) and (orientation : landscape) and (-webkit-device-pixel-ratio: 2) {
+    /* Styles */
+}
+
+@media only screen and (min-device-width: 375px) and (max-device-height: 667px) and (orientation : portrait) and (-webkit-device-pixel-ratio: 2) {
+    /* Styles */
+}
+
+/* iPhone 6+ ----------- */
+@media only screen and (min-device-width: 414px) and (max-device-height: 736px) and (orientation : landscape) and (-webkit-device-pixel-ratio: 2) {
+    /* Styles */
+}
+
+@media only screen and (min-device-width: 414px) and (max-device-height: 736px) and (orientation : portrait) and (-webkit-device-pixel-ratio: 2) {
+    /* Styles */
+}
+
+/* Samsung Galaxy S3 ----------- */
+@media only screen and (min-device-width: 320px) and (max-device-height: 640px) and (orientation : landscape) and (-webkit-device-pixel-ratio: 2) {
+    /* Styles */
+}
+
+@media only screen and (min-device-width: 320px) and (max-device-height: 640px) and (orientation : portrait) and (-webkit-device-pixel-ratio: 2) {
+    /* Styles */
+}
+
+/* Samsung Galaxy S4 ----------- */
+@media only screen and (min-device-width: 320px) and (max-device-height: 640px) and (orientation : landscape) and (-webkit-device-pixel-ratio: 3) {
+    /* Styles */
+}
+
+@media only screen and (min-device-width: 320px) and (max-device-height: 640px) and (orientation : portrait) and (-webkit-device-pixel-ratio: 3) {
+    /* Styles */
+}
+
+/* Samsung Galaxy S5 ----------- */
+@media only screen and (min-device-width: 360px) and (max-device-height: 640px) and (orientation : landscape) and (-webkit-device-pixel-ratio: 3) {
+    /* Styles */
+}
+
+@media only screen and (min-device-width: 360px) and (max-device-height: 640px) and (orientation : portrait) and (-webkit-device-pixel-ratio: 3) {
+    /* Styles */
+}
+
+@media (max-width: 750px) {
+    .article-print-content {
+        display: inline-block;
+    }
+
+    .col-xs-12{
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+@media(max-width:768px) {
+    .ch-nav-text {
+        display: inline-block;
+        margin-left: 8px;
+    }
+
+    .container-fluid > .navbar-collapse, .container-fluid > .navbar-header, .container > .navbar-collapse, .container > .navbar-header {
+         margin-right: 6px; 
+         margin-left: 6px; 
+    }
+}
+
+@media (min-width:767px) and (max-width:799px) {
+
+    .navbar-header {
+        float: right;
+    }
+
+	.navbar-toggle {
+        display: block;       
+    }   
+    
+        .navbar-collapse.collapse {
+            display: none!important; 
+        }
+}
+
+@media (max-width:799px) {
+    .logo img {
+        max-height: 25px;
+    }
+}
+/* iPads (portrait and landscape) ----------- */
+@media(min-width : 768px) and (max-width : 1024px) {    
+    .container{
+        width: auto;
+        min-width: 750px;
+    }
+
+    .fa.fa-home.fa-2x, .fa.fa-envelope.fa-2x {
+        font-size: 1.5em;
+    }
+
+    .panel-footer {
+        padding: 5px 5px;
+    }
+
+        .panel-footer > .btn {
+            padding: 6px 12px;
+            line-height: 1.46666667;
+        }
+
+    .navbar {
+        min-height: 40px;
+    }
+
+    #main-nav-bar.navbar-nav > li > a {
+        padding-bottom: 10px;
+    }
+}
+
+/* iPads (landscape) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : landscape) {
+    /* Styles */
+}
+
+/* iPads (portrait) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : portrait) {
+    /* Styles */
+}
+/**********
+iPad 3
+**********/
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : landscape) and (-webkit-min-device-pixel-ratio : 2) {
+    /* Styles */
+}
+
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : portrait) and (-webkit-min-device-pixel-ratio : 2) {
+    /* Styles */
+}
+
+/* Desktops and laptops ----------- */
+
+@media(max-width: 992px) {
+    a.btn {
+        font-size: smaller;
+    }
+
+    .alert-warning {
+        font-size: smaller;
+    }
+}
+
+@media(min-width: 992px) {
+    .container{
+        width: auto;
+        min-width: 970px;
+    }
+
+    .panel-md-primary02 {
+        border-style: solid;
+
+    }
+    .cr-content{
+        min-width: 50%;
+        max-width: 66.66666667%;
+        float: left;
+    }
+    .cr-left-pnl{
+         float: left;
+    }    
+}
+
+@media(max-width: 1100px) {
+    .container{
+        width: 100%;
+    }
+}
+
+@media(max-width : 1144px) {
+    .navbar-collapse{
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+@media(min-width: 1200px){
+    .container{
+        width: auto;
+        min-width: 1170px;
+    }
+}
+
+
+/* Desktops and laptops ----------- */
+@media only screen and (max-width : 1400px) {
+    /* Styles */
+}
+
+/* Large screens ----------- */
+@media only screen and (min-width : 1824px) {
+    /* Styles */
+}
+
+
+/* IE */
+@media screen and (min-width:0\0) {
+    .btn{
+        padding-bottom: 5px;
+    }
+}
+
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+
+    .btn{
+        padding-bottom: 5px;
+    }
+}

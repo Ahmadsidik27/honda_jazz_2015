@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  --><svg xmlns="http://www.w3.org/2000/svg" xmlns:a="../../../../ns.adobe.com/AdobeSVGViewerExtensions/3.0/default.htm" xmlns:graph="../../../../ns.adobe.com/Graphs/1.0/default.htm" xmlns:i="../../../../ns.adobe.com/AdobeIllustrator/10.0/default.htm" xmlns:mlx="../../../../schemas.honda.com/svg/lc-able/extensions/default.htm" xmlns:x="../../../../ns.adobe.com/Extensibility/1.0/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 74.994 28.271" height="28.271px" i:pageBounds="0 360 480 0" i:rulerOrigin="0 0" i:viewOrigin="198.4941 183.1689" onload="svgfig_onLoad('faceview')" version="1.0" viewBox="0 0 74.994 28.271" width="74.994px" x="0px" xml:space="preserve" y="0px">
+<metadata>
+	<variableSets xmlns="http://ns.adobe.com/Variables/1.0/">
+		<variableSet locked="none" varSetName="binding1">
+			<variables/>
+			<v:sampleDataSets xmlns="http://ns.adobe.com/GenericCustomNamespace/1.0/" xmlns:v="../../../../ns.adobe.com/Variables/1.0/default.htm"/>
+		</variableSet>
+	</variableSets>
+</metadata>
+<switch>
+	
+	<g i:extraneous="self" mlx:gender="male" mlx:type="Coupler">
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#4F008000FFFF" id="_x32_55">
+			<g id="BLOCK_x5F_RECORD">
+				<g id="LWPOLYLINE_4_">
+					
+						<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="59.313" x2="28.871" y1="27.896" y2="27.896"/>
+				</g>
+				<g id="LWPOLYLINE_5_">
+					
+						<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="59.313" x2="59.313" y1="18.722" y2="27.896"/>
+				</g>
+				<g id="LWPOLYLINE_6_">
+					
+						<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="74.619" x2="59.313" y1="18.722" y2="18.722"/>
+				</g>
+				<g id="LWPOLYLINE_7_">
+					
+						<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="74.619" x2="74.619" y1="0.375" y2="18.722"/>
+				</g>
+				<g id="LWPOLYLINE_8_">
+					
+						<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="74.619" x2="23.308" y1="0.375" y2="0.375"/>
+				</g>
+				<g id="LWPOLYLINE_9_">
+					
+						<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.308" x2="23.308" y1="0.375" y2="18.722"/>
+				</g>
+				<g id="LWPOLYLINE_10_">
+					
+						<polyline fill="none" i:knockout="Off" points="       41.31,7.255 39.968,7.388 38.677,7.779 37.487,8.415 36.444,9.271 35.589,10.313 34.954,11.503 34.563,12.793 34.43,14.136        34.563,15.478 34.954,16.769 35.589,17.958 36.444,19.001 37.487,19.855 38.677,20.492 39.968,20.883 41.31,21.016      " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+				</g>
+				<g id="LWPOLYLINE_11_">
+					
+						<polyline fill="none" i:knockout="Off" points="       41.31,21.016 42.652,20.883 43.942,20.492 45.132,19.855 46.174,19.001 47.03,17.958 47.666,16.769 48.058,15.478        48.189,14.136 48.058,12.793 47.666,11.503 47.03,10.313 46.174,9.271 45.132,8.415 43.942,7.779 42.652,7.388 41.31,7.255             " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+				</g>
+				<g id="LWPOLYLINE_12_">
+					
+						<polyline fill="none" i:knockout="Off" points="       11.841,2.669 9.604,2.889 7.453,3.542 5.471,4.602 3.733,6.027 2.307,7.765 1.248,9.747 0.595,11.898 0.375,14.136        0.595,16.373 1.248,18.523 2.307,20.506 3.733,22.243 5.471,23.669 7.453,24.729 9.604,25.382 11.841,25.602      " stroke="#000000" stroke-dasharray="3.884,3.884" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+				</g>
+				<g id="LWPOLYLINE_13_">
+					
+						<polyline fill="none" i:knockout="Off" points="       11.841,25.602 14.078,25.382 16.229,24.729 18.211,23.669 19.949,22.243 21.375,20.506 22.435,18.523 23.087,16.373        23.308,14.136 23.087,11.898 22.435,9.747 21.375,7.765 19.949,6.027 18.211,4.602 16.229,3.542 14.078,2.889 11.841,2.669             " stroke="#000000" stroke-dasharray="3.884,3.884" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+				</g>
+				<g id="LWPOLYLINE_14_">
+					
+						<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="28.871" x2="28.871" y1="18.722" y2="27.896"/>
+				</g>
+				<g id="LWPOLYLINE_15_">
+					
+						<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="28.871" x2="23.308" y1="18.722" y2="18.722"/>
+				</g>
+			</g>
+		</g>
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#FFFF4F004F00" id="_x30_">
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_1_" transform="matrix(1 0 0 1 9.5757 16.1279)">1</text>
+			</switch>
+		</g>
+	</g>
+</switch>
+
+<script type="text/javascript" xlink:href="../../scripts/svgfig_faceview.js"/></svg>

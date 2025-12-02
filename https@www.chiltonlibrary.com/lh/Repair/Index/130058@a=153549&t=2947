@@ -1,0 +1,1128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;tHEni9o6IohwVXVO2EiTpzzIs10e-4JXqi6u71jIoshCsMrwHEwXdCAn_KYjgoy8F1RboWVSn6pe1occt2Y4txGvKUcduGMyRk9AGq7dWP81&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB02P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153549&t=20438" style="white-space: normal !important">
+                                            Chassis Electrical
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153549&t=129" style="white-space: normal !important">
+                                            Audio/Visual &amp; Communication Systems
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153549&t=54982" style="white-space: normal !important">
+                                            Navigation System
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153549&t=36989" style="white-space: normal !important">
+                                            Navigation Unit
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153549&t=2947" style="white-space: normal !important">
+                                            How to Troubleshoot the Navigation System
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="How to Troubleshoot the Navigation System" data-url="130058@a=153549&t=2947">
+                                    How to Troubleshoot the Navigation System
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c153549_257c2947"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>How to Troubleshoot the Navigation System</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>How to Troubleshoot the Navigation System</h6>
+        <p class="bodyText"><b>General Operation</b></p>
+        <p class="bodyText">Refer to the Navigation Manual for the navigation system operating procedures.</p>
+        <p class="bodyText"><b>How to Recognize Audio unit and Audio-Navigation Unit (With Display Audio (7-Inch Screen Type))</b></p>
+        <p class="bodyText">There are two kinds of 7-inch display audio units according to a vehicle model. these units exist as an audio unit (without navigation) and an audio-navigation unit (with navigation), and are look like a same, but the audio-navigation unit displays a Honda Globe screen after displaying a Honda logo screen every time when you turn the vehicle to the ACCESSORY mode. If the unit does not displayed any screen according to failure of the unit or the vehicle, remove the unit, and check for connector C (24P) terminal No. 14. If the terminal is using a BLU wire (VSP line), the unit can be recognized as an audio-navigation unit.</p>
+        <p class="bodyText"><b>Anti-Theft Feature</b></p>
+        <p class="bodyText">The audio-navigation unit has an anti-theft protection circuit. When one of the following occurs, the unit enters the anti-theft mode:</p>
+        <ul>
+          <li>
+            <p>Disconnecting the 12 volt battery.</p>
+          </li>
+          <li>
+            <p>Disconnecting audio-navigation unit connector A (24P).</p>
+          </li>
+          <li>
+            <p>Removing the No. A2 (70 A) fuse from the 12 volt battery terminal fuse box or the No. B21 (15 A) fuse from the under-hood fuse/relay box.</p>
+          </li>
+        </ul>
+        <p class="bodyText">After the service, reconnect power to the audio-navigation unit, and turn the vehicle to the ON mode. There are two ways to exit the anti-theft mode:</p>
+        <ul>
+          <li>
+            <p>Press and hold the POWER () button for at least 2 seconds. The audio-navigation unit automatically exits the anti-theft mode. If the audio-navigation unit does not exit anti-theft mode, like in cases where a known-good unit was substituted for testing, enter the 5-digit anti-theft code.</p>
+          </li>
+          <li>
+            <p>Enter the 5-digit anti-theft code. If the input of code fails 10 times in a row, the screen is locked for 60 minutes.</p>
+          </li>
+        </ul>
+        <p class="bodyText">If the code is unavailable, you can get the code from the iN using the audio-navigation unit serial number. The serial number can easily be obtained without removing the audio-navigation unit. To get the serial number and the code, do the following:</p>
+        <ul>
+          <li>
+            <p>Press and hold the EJECT button, the POWER () button, and the HOME button until the Select Diagnosis Items menu screen is displayed.</p>
+          </li>
+          <li>
+            <p>At the select diagnosis items screen, select the Detail Information &amp; Setting, select the Unit Check, then the DA Unit. The system runs a brief diagnosis, then the audio-navigation unit serial number is displayed.</p>
+          </li>
+          <li>
+            <p>Use the anti-theft code inquiry option on the iN to look up the 5-digit anti-theft code. The iN may display more than one code for a given serial number. This is because serial numbers are not unique. You may have to try more than one 5-digit code. If no code is shown, or if the code given do not work in the audio-navigation unit, contact the Automobile Warranty department.</p>
+          </li>
+        </ul>
+        <p class="bodyText">When replacing the audio-navigation unit, be sure to give the customer the new anti-theft security code.</p>
+        <p class="bodyText"><b>Symptom Diagnosis</b></p>
+        <p class="bodyText">Certain circumstances and system limitations may result in occasional vehicle positioning errors. Some customers may think this indicates a problem with the navigation system when, in fact, the system is normal. Keep the following items in mind when interviewing customers about symptoms of the navigation system.</p>
+        <p class="bodyText"><b>Self-Inertial Navigation Limitations</b></p>
+        <p class="bodyText">The limitations of the self-inertial portion of the navigation system (the gyro and the vehicle speed signal) can cause discrepancies between the vehicle's actual position and the indicated vehicle's position (GPS vehicle position).</p>
+        <p class="bodyText">The following circumstances may cause vehicle positioning errors:</p>
+        <ul>
+          <li>
+            <p>Moving the vehicle with the engine stopped and the vehicle stopped, such as by ferry or tow truck, or if the vehicle is spun on a turn table.</p>
+          </li>
+          <li>
+            <p>Tire slippage, changes in tire rolling diameters, and some driving situations may cause discrepancies in travel distances. Examples of this include;</p>
+          </li>
+          <li>
+            <p>Continuous tire slippage on a slippery surface</p>
+          </li>
+          <li>
+            <p>Driving with snow chains mounted</p>
+          </li>
+          <li>
+            <p>Abnormal tire pressure</p>
+          </li>
+          <li>
+            <p>Incorrect tire size</p>
+          </li>
+          <li>
+            <p>Frequent lane changes across a wide highway</p>
+          </li>
+          <li>
+            <p>Very bumpy roads</p>
+          </li>
+          <li>
+            <p>Tolerances in the system and map inaccuracies sometimes limit how precisely the vehicle's position is indicated. Examples of this include;</p>
+          </li>
+          <li>
+            <p>Driving on roads not shown on the map (map matching is not possible)</p>
+          </li>
+          <li>
+            <p>Driving on a road that winds in one direction, such as a loop bridge, an interchange, or a spiral parking garage</p>
+          </li>
+          <li>
+            <p>Driving on a road with a series of sharp hair-pin turns</p>
+          </li>
+          <li>
+            <p>Driving near a gradual highway exit or transition</p>
+          </li>
+          <li>
+            <p>Driving on one of two close parallel roads</p>
+          </li>
+          <li>
+            <p>Making many 90 degree turns</p>
+          </li>
+        </ul>
+        <p class="bodyText"><b>Global Positioning System (GPS) Limitations</b></p>
+        <p class="bodyText">The GPS cannot detect the vehicle's position or elevation during the following instances:</p>
+        <ul>
+          <li>
+            <p>For the first 5 to 10 minutes after reconnecting the battery (this process can take as long as 45 minutes).</p>
+          </li>
+          <li>
+            <p>When the satellite signals are blocked by tall buildings, mountains, tunnels, large trees, inside parking structures or large trucks.</p>
+          </li>
+          <li>
+            <p>When the GPS antenna is blocked by metallic window tinting or by an object placed above it in the vehicle. The GPS antenna requires a clear unobstructed view of the sky.</p>
+          </li>
+          <li>
+            <p>When there is no satellite signal output (signal output is sometimes stopped for satellite servicing).</p>
+          </li>
+          <li>
+            <p>When the satellite signals are blocked by the operation of some electronic aftermarket accessories including, but not limited to non-OEM in-dash entertainment units (amp, CD players/changers, radar detectors, theft recovery systems, etc.) and cell phones placed near the navigation system.</p>
+          </li>
+        </ul>
+        <p class="bodyText">The accuracy of the GPS is reduced during these instances:</p>
+        <ul>
+          <li>
+            <p>Metallic window tinting above the GPS antenna.</p>
+          </li>
+          <li>
+            <p>When only three or fewer satellite signals are received (Four satellite signals are required for accurate positioning).</p>
+          </li>
+          <li>
+            <p>When driving near high tension power lines.</p>
+          </li>
+          <li>
+            <p>When the satellite signals are blocked by the operation of some electronic aftermarket accessories including, but not limited to non-OEM in-dash entertainment units (amp, CD players/changers, radar detectors, theft recovery systems, etc.) and cell phones placed near the navigation system.</p>
+          </li>
+          <li>
+            <p>When the satellite control centers are experiencing problems.</p>
+          </li>
+        </ul>
+        <p class="bodyText"><b>LCD Unit Limitations</b></p>
+        <p class="bodyText">The LCD display built into the audio-navigation unit is touch sensitive. Touch the display directly to select items on the screen.</p>
+        <ul>
+          <li>
+            <p>Heavy gloves, fingernails or pens cannot be used on the touch panel.</p>
+          </li>
+          <li>
+            <p>In cold temperatures, the display may stay dark for the first minute until it warms up.</p>
+          </li>
+          <li>
+            <p>When the display is too hot because of direct summer sunlight, it remains dark until the temperature drops (you may see an error message displayed stating this fact).</p>
+          </li>
+          <li>
+            <p>Fingerprints on the screen may be noticeable. Clean the screen with a soft, damp cloth. You may use a mild cleaner intended for eye glasses or computer screens. To avoid scratching the panel, do not rub too hard or use abrasive cleaners or shop towels.</p>
+          </li>
+        </ul>
+        <p class="bodyText"><b>Symptom Duplication</b></p>
+        <p class="bodyText">When the symptom can be duplicated, verify that it is not a characteristic of the system. Review the Navigation System Manual and compare it to a known-good vehicle (with the same software and database), under the same conditions. If the symptom is not the same as the known-good vehicle, follow the self-diagnostic procedures and the appropriate troubleshooting procedures.</p>
+        <p class="bodyText">When the symptom does not reappear or only reappears intermittently, ask the customer about the conditions when the symptom occurred.</p>
+        <ul>
+          <li>
+            <p>Always ask the customer to demonstrate the problem.</p>
+          </li>
+          <li>
+            <p>Try to establish possible user error or misunderstanding of the system.</p>
+          </li>
+          <li>
+            <p>Try to establish if outside interference may have been the cause.</p>
+          </li>
+          <li>
+            <p>Vibration, temperature extremes, and moisture (dew, humidity) are factors that are difficult to duplicate.</p>
+          </li>
+          <li>
+            <p>Inspect the vehicle for after-market electronic devices (vehicle locators, amps, radar detectors, etc.) that may be hidden.</p>
+          </li>
+        </ul>
+        <p class="bodyText">When troubleshooting navigation system problems, ensure that the known-good vehicle is the same software version year and model as the vehicle being serviced. Mixing incompatible navigation systems or other system components can delay the troubleshooting process by creating symptoms or issues unrelated to the original problem.</p>
+        <p class="bodyText"><b>SD Card Module Service Precautions</b></p>
+        <p class="bodyText">The audio-navigation unit and the SD card module cannot be substituted separately for testing purposes. You can substitute a combined audio-navigation unit and SD card module with a known-good combined audio-navigation unit and SD card module. When the audio-navigation unit and the SD card module are connected to a vehicle, and powered up for the first time, the audio-navigation unit and the SD card module go through a mating process where the SD card module writes the audio-navigation unit's serial number to its memory. The audio-navigation unit and the SD card module are available separately.</p>
+        <p class="bodyText">When you get a replacement audio-navigation unit, it does not come with an SD card module, but the unit is able to mate one time to an SD card module. When you connect the audio-navigation unit to the SD card module and power it up for the first time, the two components are mated. Once the audio-navigation unit is mated, it does not accept an SD card module that is already mated to another audio-navigation unit. It does accept a new SD card module.</p>
+        <p class="bodyText">The SD card module is removable from the audio-navigation unit. If the audio-navigation unit is replaced, install the original SD card module into the new audio-navigation unit. When you transfer the SD card module, the map data, the system data, the application program, and all the customer's settings are transferred.</p>
+        <p class="bodyText">The SD card module is able to mate more than once, allowing you to transfer the SD card module with the customer's information to a new audio-navigation unit. The SD card module must mate to a new audio-navigation unit. It cannot mate to an audio-navigation unit that has been mated to another SD card module.</p>
+        <p class="bodyText">A new audio-navigation unit is defined as a unit that has not been mated to an SD card module. A new unit may be new or remanufactured.</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Audio Unit</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SD Card</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Result</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">OK</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Audio Unit</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">SD Card</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Result</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Original</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">OK</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Original</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">OK</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Original</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">An audio-navigation unit mated to a different SD card module</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">NG</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">An audio-navigation unit mated to a different SD card module</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Original</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">NG</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText"><b>System Initialization</b></p>
+        <p class="bodyText">If the navigation system loses power (like the 12 volt battery was disconnected), the navigation system requires initialization. Once completed, your system is ready to use.</p>
+        <p class="bodyText">This initialization requires the following:</p>
+        <ul>
+          <li>
+            <p>Press and hold the POWER () button for at least 2 seconds. The audio-navigation unit exits the anti-theft mode. Or you can enter the 5-digit anti-theft code.</p>
+          </li>
+          <li>
+            <p>GPS initialization (may not be needed depending of the length of time the system was without power).</p>
+          </li>
+          <li>
+            <p>Map matching aligns the GPS to a location on the map.</p>
+          </li>
+        </ul>
+        <p class="bodyText"><b>GPS Initialization</b></p>
+        <p class="bodyText">NOTE: You must park the vehicle outside with a clear view of the sky.</p>
+        <p class="bodyText">Depending on the length of time the battery was disconnected, your system may require GPS initialization. If it does, the CSF screen appears:</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307447_3.0_disp.gif" name="4874_3.0_enu_13307447_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307447_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307447_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">If this procedure is not necessary, the system proceeds directly to the Disclaimer screen. During initialization, the system searches for all available GPS satellites, and obtains their orbital information. Park the vehicle out in the open with a clear view of the sky for this procedure.</p>
+        <p class="bodyText">If the navigation system finds the satellites properly, the CSF screen changes to the Disclaimer screen. If within 10 minutes the system fails to locate a sufficient number of satellites to locate your position, the confirmation screen appears.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307448_3.0_disp.gif" name="4874_3.0_enu_13307448_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307448_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307448_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">If this screen appears, turn off the engine, then restart the vehicle and move it to a different location. If the Disclaimer screen appears, the GPS initialization is complete.</p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>The average acquiring time is less than 10 minutes, but it can take as long as 45 minutes.</p>
+          </li>
+          <li>
+            <p>If the system is still unable to acquire a signal, follow the instructions on the screen. If this screen appears again, go to GPS icon is white or not shown troubleshooting.</p>
+          </li>
+          <li>
+            <p>Skip a CSF screen by pressing the DAY/NIGHT () button and the HOME button at the same time and you can move to the Disclaimer screen.</p>
+          </li>
+        </ul>
+        <p class="bodyText"><b>Map Matching</b></p>
+        <p class="bodyText">This part of the initialization matches the GPS coordinates with a road on the map screen. To do this part of the procedure, make sure that the navigation system displays a map, and drive the vehicle on a mapped road shown on the map screen. Do not enter a destination at this time. When the name of the current road you are driving on appears at the bottom of the screen, the entire procedure is complete. Your system is now ready to use.</p>
+        <p class="bodyText"><b>Ordering Update Navigation Software</b></p>
+        <p class="bodyText">If the customer wants a yearly navigation software, update, there are two ways to purchase one. They can either call 1-888-628-6275, or order on-line at www.hondanavi.com.</p>
+        <p class="bodyText">When customers order an update navigation software, they need:</p>
+        <ul>
+          <li>
+            <p>VIN</p>
+          </li>
+          <li>
+            <p>Device number (found on the System/Device Information screen)</p>
+          </li>
+          <li>
+            <p>Credit card</p>
+          </li>
+        </ul>
+        <p class="bodyText">Update navigation software is available for purchase usually in the fall of each year. They may contain the following:</p>
+        <ul>
+          <li>
+            <p>Enhanced maps and points of interest (POI) coverage</p>
+          </li>
+          <li>
+            <p>Fixes for minor software bugs</p>
+          </li>
+          <li>
+            <p>Additional features</p>
+          </li>
+        </ul>
+        <p class="bodyText">The update is loaded on a USB device which is mailed to the customer along with the passkey.</p>
+        <p class="bodyText">When the customer receives the USB device with the update, insert the USB device into the USB port. The customer is prompted to enter the passkey that is shipped with the update USB device. The navigation system automatically updates the navigation software.</p>
+        <p class="bodyText">NOTE: The update USB device is designed to update the vehicle with the submitted VIN. If a customer has more than one vehicle that needs updating, they need to order a separate update USB device for that vehicle.</p>
+        <p class="bodyText">Never promise your customer future free updates. There are no free programs for updating the navigation software. Updates are generally available for purchase each fall. The online navigation software order site provides information when an update is available.</p>
+        <p class="bodyText"><b>Lever-Locked Connector</b></p>
+        <p class="bodyText"><b>Disconnecting</b></p>
+        <p class="bodyText">To disconnect the connector, pull the lever (A) while pushing the lock tab (B) down, then pull the connector (C).</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307449_3.0_disp.gif" name="4874_3.0_enu_13307449_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307449_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307449_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Connecting</b></p>
+        <p class="bodyText">To connect the connector, push the connector into the connector sleeve (A). As the connector is pressed in, the lever (B) moves to the locked position.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307450_3.0_disp.gif" name="4874_3.0_enu_13307450_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307450_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307450_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>How to Check Error History (Navigation DTCs)</b></p>
+        <p class="bodyText">NOTE: The navigation DTCs cannot be retrieved with the HDS.</p>
+        <p class="bodyText">The Error History feature is to record intermittent audio/navigation issues that occur while the customer is using the system. Sometimes the customer complaint cannot be duplicated. The error history may record the information needed to diagnose the problem. To check the error history:</p>
+        <ol start="1" type="1">
+          <li>
+            <p>Turn the vehicle to the ON mode.</p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>At any screen except the HOME screen, press and hold the EJECT button, the POWER () button, and the HOME button until the Select Diagnosis Items menu screen is displayed.</p>
+            <p>NOTE: When HOME screen is displayed, the HOME button illumination goes out, and is hard to check.</p>
+          </li>
+        </ol>
+        <p class="bodyText">Displaying Select Diagnosis Items Menu Screen</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307451_3.0_disp.gif" name="4874_3.0_enu_13307451_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307451_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307451_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="3" type="1">
+          <li>
+            <p>When the Select Diagnosis Items menu appears, select the Self-Diagnosis Mode.</p>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>When the audio-navigation unit has hard error codes, the Error History icon (A) appears yellow. When no hard error codes are stored, the icon appears gray. To view the errors with their navigation DTC, select the Error History icon.</p>
+          </li>
+        </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307452_3.0_disp.gif" name="4874_3.0_enu_13307452_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307452_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307452_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="5" type="1">
+          <li>
+            <p>Select the Hard Error icon in the Error History menu.</p>
+            <p>NOTE: The Soft Error feature is for factory use only.</p>
+          </li>
+        </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307453_3.0_disp.gif" name="4874_3.0_enu_13307453_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307453_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307453_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="6" type="1">
+          <li>
+            <p>The Hard Error screen displays the following information by selecting the Date_Time icon (A):</p>
+            <ul>
+              <li>
+                <p>The date and time when the error occurred.</p>
+              </li>
+              <li>
+                <p>The navigation DTC for the error.</p>
+              </li>
+              <li>
+                <p>A brief description of the navigation DTC.</p>
+              </li>
+            </ul>
+            <p>NOTE: The Save feature is for factory use only.</p>
+          </li>
+        </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307454_3.0_disp.gif" name="4874_3.0_enu_13307454_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307454_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307454_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="7" type="1">
+          <li>
+            <p>Use the navigation DTC Troubleshooting table to troubleshoot the error. Select the Return icon to exit the Error History main menu.</p>
+          </li>
+        </ol>
+        <p class="bodyText"><b>How to Clear Error History</b></p>
+        <p class="bodyText">NOTE: The navigation DTCs cannot be deleted with the HDS.</p>
+        <ol start="8" type="1">
+          <li>
+            <p>Select the Clear icon in the Hard Error. The confirmation screen appears.</p>
+          </li>
+        </ol><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307455_3.0_disp.gif" name="4874_3.0_enu_13307455_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X4874_3.0_enu_13307455_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T004874_enu/4874_3.0_enu_13307455_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><ol start="9" type="1">
+          <li>
+            <p>Select the Yes icon. All Hard Error histories are cleared. The system returns to the Error History menu automatically.</p>
+          </li>
+        </ol>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 2947,
+            ArticleId: 153549,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>
