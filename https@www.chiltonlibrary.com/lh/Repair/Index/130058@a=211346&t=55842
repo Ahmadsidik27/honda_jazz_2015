@@ -1,0 +1,2452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;dXvYrS4rr_Gbd66e4kkk84_Fe0C7Ti8amgOkWMVE7ffc8wE5qg-3rIkTfIhE4hHnqefhdfksi9KUuHZBoCrhAa_gbhyTR3MZ-FLOS6Sq06A1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB02P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211346&t=55565" style="white-space: normal !important">
+                                            Wiring Diagrams
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211346&t=55703" style="white-space: normal !important">
+                                            Chassis Electrical
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211346&t=55724" style="white-space: normal !important">
+                                            Wiring System
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211346&t=55841" style="white-space: normal !important">
+                                            Power Distribution
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=211346&t=55842" style="white-space: normal !important">
+                                            Fuse to Components Index
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="Fuse to Components Index" data-url="130058@a=211346&t=55842">
+                                    Fuse to Components Index
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c211346_257c55842"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>Fuse to Components Index</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>Fuse to Components Index</h6>
+        <p class="bodyText">12 Volt Battery Terminal Fuse Box (A)</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fuse Number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Amps</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Component(s) or Circuit(s) Protected</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">A1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">100 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">12 volt battery, No. D1-1, No. D1-2, No. D1-3, No. D1-4, No. D1-5, No. D1-6, No. D3, No. D4, No. D5, No. D9, No. D10, and No. D11 fuses in the auxiliary under-dash fuse box, Power supply</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">A2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">70 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. B13, No. B14, No. B15, No. B18, No. B19, No. B21, No. B22, and No. B23 fuses in the under-hood fuse/relay box</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">A3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">80 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. B1, No. B3, No. B4, No. B5, No. B6, No. B7, No. B8, No. B10, and No. B12 fuses in the under-hood fuse/relay box</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">A4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+        </table><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/EWD/E005532_enu/5532_3.0_enu_13307603_3.0_disp.gif" name="5532_3.0_enu_13307603_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5532_3.0_enu_13307603_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/EWD/E005532_enu/5532_3.0_enu_13307603_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">Under-Hood Fuse/Relay Box (B)</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fuse Number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Amps</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Component(s) or Circuit(s) Protected</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. B32 and No. B33 fuses (via headlight low beam relay), Headlight low beam relay</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">MICU (+B HAZARD), MICU (HAZARD SW) (via hazard warning switch)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. B30 and No. B31 fuses (via ETCS control relay), PCM (VBDBW) (via ETCS control relay)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B5</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">30 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Via windshield wiper motor relay<sup>*2</sup>:</p>
+              <p class="bodyText">Windshield wiper motor (via windshield wiper intermittent relay and windshield wiper high/low relay)<sup>*2</sup>, Windshield wiper high/low relay<sup>*2</sup>, Windshield wiper intermittent relay<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: Without keyless access system</p>
+        <p class="bodyText">*2: With keyless access system</p>
+        <p class="bodyText">*3: With security horn</p>
+        <p class="bodyText">*4: With fog light</p>
+        <p class="bodyText">*5: Without navigation</p>
+        <p class="bodyText">*6: With navigation</p>
+        <p class="bodyText">*7: USA and Canada models</p>
+        <p class="bodyText">*8: With automatic lighting</p>
+        <p class="bodyText">*9: With security</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fuse Number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Amps</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Component(s) or Circuit(s) Protected</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B6</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Brake lights (via brake pedal position switch), Keyless access control unit (STOP LT) (via brake pedal position switch)<sup>*2</sup>, MICU (STOP LT) (via brake pedal position switch), PCM (STOP LT) (via brake pedal position switch)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B7</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">CKP sensor (via PGM-FI main relay 1), CMP sensor (via PGM-FI main relay 1), ETCS control relay (via PGM-FI main relay 1), Injectors (via PGM-FI main relay 1), Injector relay (via PGM-FI main relay 1), PCM (FI MAIN RLY OUT) (via PGM-FI main relay 1), PGM-FI main relay 1, PGM-FI main relay 2</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B8</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Ignition coil relay, Ignition coils (via ignition coil relay)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B9</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B10</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">PCM (INJ RLY OUT) (via injector relay)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B11</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B12</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">30 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Radiator fan motor (via radiator fan relay)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B13</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">30 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. B25 fuse (via starter cut relay 1)<sup>*2</sup>, Starter (via starter cut relay 1 and starter cut relay 2)<sup>*2</sup>, Starter magnet diode<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B14</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">A/C compressor clutch (via A/C compressor clutch relay)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B15</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">12 volt battery sensor</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B16</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B17</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B18</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">12 volt battery sensor, Horns (via horn relay), Horn relay, Security horn relay<sup>*9</sup>, Security horn (via security horn relay)<sup>*3</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B19</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fog light relay<sup>*4</sup>, Left fog light (via fog light relay)<sup>*4</sup>, Right fog light (via fog light relay)<sup>*4</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B20</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B21</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. B29 fuse, Audio unit (+B BACK UP MAIN)<sup>*5</sup>, Audio-navigation unit (+B BACK UP MAIN)<sup>*6</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B22</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Cargo area light, Ceiling light, Front individual map lights</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B23</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">30 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">A/C condenser fan motor (via A/C condenser fan motor relay), Radiator fan motor (via A/C condenser fan motor relay and fan control relay)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B24</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B25</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">PCM (START DIAG)<sup>*2</sup>, Starter magnet diode<sup>*1</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B26</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B27</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B28</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B29</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Automatic lighting control unit/sensor (+B BACK UP)<sup>*8</sup>, Data link connector (DLC), Gauge control module (+B BACK UP), Immobilizer-keyless control unit (+B BACK UP)<sup>*1</sup>, Keyless access control unit (+B BACK UP)<sup>*2</sup>, MICU (+B BACK UP)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B30</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">A/F sensor (sensor 1), EVAP canister vent shut valve<sup>*7</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B31</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">A/C condenser fan motor relay, Fan control relay</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B32</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Right headlight</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">B33</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Left headlight</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: Without keyless access system</p>
+        <p class="bodyText">*2: With keyless access system</p>
+        <p class="bodyText">*3: With security horn</p>
+        <p class="bodyText">*4: With fog light</p>
+        <p class="bodyText">*5: Without navigation</p>
+        <p class="bodyText">*6: With navigation</p>
+        <p class="bodyText">*7: USA and Canada models</p>
+        <p class="bodyText">*8: With automatic lighting</p>
+        <p class="bodyText">*9: With security</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/EWD/E005532_enu/5532_3.0_enu_13307604_3.0_disp.gif" name="5532_3.0_enu_13307604_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5532_3.0_enu_13307604_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/EWD/E005532_enu/5532_3.0_enu_13307604_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">Under-Dash Fuse/Relay Box (C)</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fuse Number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Amps</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Component(s) or Circuit(s) Protected</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. C4 and No. C5 fuses (via power door lock relay circuit (unlock) (built into the under-dash fuse/relay box)), No. C6 fuse (via power door lock relay circuit (DR unlock) (built into the under-dash fuse/relay box))<sup>*10</sup>, No. C7, No. C12, and No. C13 fuses (via power door lock relay circuit (lock) (built into the under-dash fuse/relay box)), Tailgate release actuator (via tailgate release actuator relay circuit (built into the under-dash fuse/relay box))<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Electric steering lock (+B SMART)<sup>*2*11</sup>, Engine start/stop switch<sup>*2</sup>, Keyless access control unit (+B SMART)<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front passenger's door lock actuator<sup>*19</sup>, Right rear door lock actuator<sup>*19</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C5</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Driver's door lock actuator<sup>*9</sup>, Left rear door lock actuator<sup>*19</sup>, Tailgate lock actuator<sup>*1</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C6</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Driver's door lock actuator<sup>*10</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C7</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Driver's door lock actuator<sup>*10</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C8</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Power window master switch (+B P/W DR)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C9</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front Passenger's power window switch, Power window master switch (+B P/W AS)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C10</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Left rear power window switch, Power window master switch (+B P/W RR L)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C11</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Power window master switch (+B P/W RR R), Right rear power window switch</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C12</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front passenger's door lock actuator<sup>*19</sup>, Right rear door lock actuator<sup>*19</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C13</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Driver's door lock actuator<sup>*9</sup>, Left rear door lock actuator<sup>*19</sup>, Tailgate lock actuator<sup>*1</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C14</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C15</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">MICU (+B R H/L HI)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C16</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C17</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C18</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Moonroof control unit/motor (+B SUNROOF)<sup>*12</sup></p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">*1: Without keyless access system</p>
+              <p class="bodyText">*2: With keyless access system</p>
+              <p class="bodyText">*3: Without climate control</p>
+              <p class="bodyText">*4: With climate control</p>
+              <p class="bodyText">*5: M/T</p>
+              <p class="bodyText">*6: CVT</p>
+              <p class="bodyText">*7: Without color audio</p>
+              <p class="bodyText">*8: With center console armrest</p>
+              <p class="bodyText">*9: Without selectable unlock</p>
+              <p class="bodyText">*10: With selectable unlock</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">*11: With electric steering lock</p>
+              <p class="bodyText">*12: With moonroof</p>
+              <p class="bodyText">*13: With seat heater</p>
+              <p class="bodyText">*14: With VSA system</p>
+              <p class="bodyText">*15: USA and Canada models</p>
+              <p class="bodyText">*16: Mexico models</p>
+              <p class="bodyText">*17: Without navigation</p>
+              <p class="bodyText">*18: With navigation</p>
+              <p class="bodyText">*19: With security</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fuse Number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Amps</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Component(s) or Circuit(s) Protected</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C19</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Driver's seat heater (via seat heater relays)<sup>*13</sup>, Rear seat heater (via seat heater relays)<sup>*13</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C20</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C21</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C22</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rear window washer motor relay circuit (built into the under-dash fuse/relay box), Windshield/rear window washer motor (via rear window washer motor relay circuit and windshield washer motor relay circuit (built into the under-dash fuse/relay box)), Windshield washer motor relay circuit (built into the under-dash fuse/relay box)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C23</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rear window wiper motor (via rear wiper motor relay)<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C24</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">A/C compressor clutch relay, A/C switch<sup>*3</sup>, Blower motor relay, Climate control unit (IG2 A/C)<sup>*4</sup>, Driver's seat heater switch<sup>*13</sup>, Front passenger's seat heater switch<sup>*13</sup>, Left power mirror actuator (via power mirror switch), Power mirror switch, Radiator fan relay, Rear window defogger relay, Rear window defogger switch, Right power mirror actuator (via power mirror switch)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C25</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C26</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Starter cut relay 1<sup>*2</sup>, Starter cut relay 2<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C27</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">ABS modulator-control unit (IG1 VSA/ABS), EPS control unit (IG1 VSA/ABS), Steering angle sensor, VSA modulator-control unit (IG1 VSA/ABS)<sup>*14</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C28</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">SRS unit (VB)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C29</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">MICU (+B L H/L HI)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C30</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">EVAP canister purge valve, MAF sensor, PCM (BKSWNC) (via brake pedal position switch), Reverse lockout solenoid<sup>*5</sup>, Secondary HO2S (sensor 2)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C31</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C32</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">15 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Electric steering lock (IG1 FUEL PUMP)<sup>*2*11</sup>, Fuel pump (via PGM-FI main relay 2), Immobilizer-keyless control unit (IG1 FUEL PUMP)<sup>*1</sup>, Keyless access control unit (IG1 FUEL PUMP)<sup>*2</sup>, PCM (IG1 FUEL PUMP)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C33</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front passenger's airbag cutoff indicator<sup>*15</sup>, Front passenger's airbag ON/OFF indicator<sup>*16</sup>, Front passenger's weight sensor unit (POW SWS)<sup>*15</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C34</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Audio unit (BACK LT) (via reverse relay circuit (built into the under-dash fuse/relay box))<sup>*7</sup>, Gauge control module (IG1 METER), Left back-up light (via back-up light switch)<sup>*5</sup>, Left back-up light (via reverse relay circuit (built into the under-dash fuse/relay box))<sup>*6</sup>, MICU (BACK LT) (via reverse relay circuit (built into the under-dash fuse/relay box))<sup>*6</sup>, MICU (IG1 METER), Reverse relay circuit (built into the under-dash fuse/relay box)<sup>*6</sup>, Right back-up light (via back-up light switch)<sup>*5</sup>, Right back-up light (via reverse relay circuit (built into the under-dash fuse/relay box))<sup>*6</sup>, Shift lock solenoid<sup>*6</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C35</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">PCM (IG1 MISS SOL)<sup>*6</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C36</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front accessory power socket</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C37</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Audio unit (ACC)<sup>*17</sup>, Audio-navigation unit (ACC)<sup>*18</sup>, Console accessory power socket relay<sup>*8</sup>, MICU (ACC)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C38</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Key interlock solenoid<sup>*1</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C39</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Moonroof control unit/motor (IG1 OPTION)<sup>*12</sup></p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">*1: Without keyless access system</p>
+              <p class="bodyText">*2: With keyless access system</p>
+              <p class="bodyText">*3: Without climate control</p>
+              <p class="bodyText">*4: With climate control</p>
+              <p class="bodyText">*5: M/T</p>
+              <p class="bodyText">*6: CVT</p>
+              <p class="bodyText">*7: Without color audio</p>
+              <p class="bodyText">*8: With center console armrest</p>
+              <p class="bodyText">*9: Without selectable unlock</p>
+              <p class="bodyText">*10: With selectable unlock</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">*11: With electric steering lock</p>
+              <p class="bodyText">*12: With moonroof</p>
+              <p class="bodyText">*13: With seat heater</p>
+              <p class="bodyText">*14: With VSA system</p>
+              <p class="bodyText">*15: USA and Canada models</p>
+              <p class="bodyText">*16: Mexico models</p>
+              <p class="bodyText">*17: Without navigation</p>
+              <p class="bodyText">*18: With navigation</p>
+              <p class="bodyText">*19: With security</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fuse Number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Amps</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Component(s) or Circuit(s) Protected</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C40</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rear window wiper motor<sup>*1</sup>, Rear wiper motor relay<sup>*2</sup>, Windshield wiper motor relay<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C41</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">C42</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">*1: Without keyless access system</p>
+              <p class="bodyText">*2: With keyless access system</p>
+              <p class="bodyText">*3: Without climate control</p>
+              <p class="bodyText">*4: With climate control</p>
+              <p class="bodyText">*5: M/T</p>
+              <p class="bodyText">*6: CVT</p>
+              <p class="bodyText">*7: Without color audio</p>
+              <p class="bodyText">*8: With center console armrest</p>
+              <p class="bodyText">*9: Without selectable unlock</p>
+              <p class="bodyText">*10: With selectable unlock</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">*11: With electric steering lock</p>
+              <p class="bodyText">*12: With moonroof</p>
+              <p class="bodyText">*13: With seat heater</p>
+              <p class="bodyText">*14: With VSA system</p>
+              <p class="bodyText">*15: USA and Canada models</p>
+              <p class="bodyText">*16: Mexico models</p>
+              <p class="bodyText">*17: Without navigation</p>
+              <p class="bodyText">*18: With navigation</p>
+              <p class="bodyText">*19: With security</p>
+						 
+					</td>
+          </tr>
+        </table><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/EWD/E005532_enu/5532_3.0_enu_13307605_3.0_disp.gif" name="5532_3.0_enu_13307605_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5532_3.0_enu_13307605_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/EWD/E005532_enu/5532_3.0_enu_13307605_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText">Auxiliary Under-Dash Fuse Box (D)</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">Fuse Number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Amps</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Component(s) or Circuit(s) Protected</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="9">
+              <p class="bodyText">D1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">D1-1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">+B EPS</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">70 A<sup>*3</sup></p>
+              <p class="bodyText">60 A<sup>*4</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">EPS control unit (+B EPS)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="3">
+              <p class="bodyText">D1-2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="3">
+              <p class="bodyText">+B IG MAIN</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">50 A<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Ignition switch<sup>*1</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">30 A<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Via IG2 relay circuit (built into the under-dash subrelay box)<sup>*2</sup>:</p>
+              <p class="bodyText">No. C24<sup>*2</sup> fuse in the under-dash fuse/relay box, Keyless access control unit (IG2 SIG)<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Via IG1A relay circuit (built into the under-dash subrelay box)<sup>*2</sup>:</p>
+              <p class="bodyText">No. C26<sup>*2</sup>, No. C27<sup>*2</sup>, No. C28<sup>*2</sup>, No. C30<sup>*2</sup>, and No. C32<sup>*2</sup> fuses in the under-dash fuse/relay box, Keyless access control unit (IG1-A SIG)<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">D1-3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">+B F/BOX MAIN 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="" rowspan="2">
+              <p class="bodyText">50 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">No. C1, No. C3, and No. C8 fuses in the under-dash fuse/relay box, Power window relay circuit (built into the under-dash fuse/relay box)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Via power window relay circuit (built into the under-dash fuse/relay box):</p>
+              <p class="bodyText">No. C9, No. C10, and No. C11 fuses in the under-dash fuse/relay box</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">D1-4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">+B ABS/VSA MTR</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">40 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ABS modulator-control unit (+B ABS/VSA MTR), VSA modulator-control unit (+B ABS/VSA MTR)<sup>*10</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">D1-5</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">+B F/BOX MAIN</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">30 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">No. C15, No. C22, No. C23<sup>*2</sup>, and No. C29 fuses in the under-dash fuse/relay box</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">D1-6</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">+B SUNROOF</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">40 A<sup>*12</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">No. C18<sup>*12</sup> and No. C19<sup>*12</sup> fuses in the under-dash fuse/relay box</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: Without keyless access system</p>
+        <p class="bodyText">*2: With keyless access system</p>
+        <p class="bodyText">*3: USA and Canada models</p>
+        <p class="bodyText">*4: Mexico models</p>
+        <p class="bodyText">*5: CVT</p>
+        <p class="bodyText">*6: With ECON switch</p>
+        <p class="bodyText">*7: With manual A/C</p>
+        <p class="bodyText">*8: Without climate control</p>
+        <p class="bodyText">*9: With console accessory power socket</p>
+        <p class="bodyText">*10: With VSA system</p>
+        <p class="bodyText">*11: With normal audio</p>
+        <p class="bodyText">*12: With moonroof</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">Fuse Number</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Amps</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Component(s) or Circuit(s) Protected</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="6">
+              <p class="bodyText">D2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">D2-1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">D2-2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">D2-3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">D2-4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">D2-5</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">D2-6</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">30 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Blower motor (via blower motor relay)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3" rowspan="2">
+              <p class="bodyText">D4</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">30 A<sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Via IG1B relay circuit (built into the under-dash subrelay box)<sup>*2</sup>:</p>
+              <p class="bodyText">No. C33<sup>*2</sup>, No. C34<sup>*2</sup>, No. C35<sup>*2</sup>, No. C39<sup>*2*11</sup>, and No. C40<sup>*2</sup> fuses in the under-dash fuse/relay box, Keyless access control unit (IG1-B SIG)<sup>*2</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Via accessory relay<sup>*2</sup>:</p>
+              <p class="bodyText">No. C36<sup>*2</sup> and No. C37<sup>*2</sup> fuses in the under-dash fuse/relay box</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D5</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">30 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">ABS modulator-control unit (+B ABS/VSA FSR), VSA modulator-control unit (+B ABS/VSA FSR)<sup>*10</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D6</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D7</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D8</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3" rowspan="2">
+              <p class="bodyText">D9</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">10 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Taillight relay</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Via taillight relay:</p>
+              <p class="bodyText">A/C swtch light<sup>*7</sup>, A/T gear position indicator<sup>*5</sup>, Audio remote switch light, Audio unit (ILLUMI+)<sup>*11</sup>, Beverage holder light, ECON switch light<sup>*6</sup>, Hazard warning switch light, Left front side marker light, Left license plate light, Left lower taillight, Power window master switch light, Rear window defogger switch light, Right front side marker light, Right license plate light, Right lower taillight, VSA off switch light<sup>*10</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D10</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">20 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Console accessory power socket (via console accessory power socket relay)<sup>*9</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D11</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">30 A</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rear window defogger (via rear window defogger relay)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D12</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D13</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Not used</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D14</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.5 A<sup>*8</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">MICU (BLOWER HI)<sup>*8</sup></p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="3">
+              <p class="bodyText">D15</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">30 A<sup>*1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Windshield wiper motor (via windshield wiper high/low relay and windshield wiper intermittent relay)<sup>*1</sup>, Windshield wiper high/low relay<sup>*1</sup>, Windshield wiper intermittent relay<sup>*1</sup></p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">*1: Without keyless access system</p>
+        <p class="bodyText">*2: With keyless access system</p>
+        <p class="bodyText">*3: USA and Canada models</p>
+        <p class="bodyText">*4: Mexico models</p>
+        <p class="bodyText">*5: CVT</p>
+        <p class="bodyText">*6: With ECON switch</p>
+        <p class="bodyText">*7: With manual A/C</p>
+        <p class="bodyText">*8: Without climate control</p>
+        <p class="bodyText">*9: With console accessory power socket</p>
+        <p class="bodyText">*10: With VSA system</p>
+        <p class="bodyText">*11: With normal audio</p>
+        <p class="bodyText">*12: With moonroof</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/EWD/E005532_enu/5532_3.0_enu_13307606_3.0_disp.gif" name="5532_3.0_enu_13307606_3.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5532_3.0_enu_13307606_3.0_disp"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/EWD/E005532_enu/5532_3.0_enu_13307606_3.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span></div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 55842,
+            ArticleId: 211346,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

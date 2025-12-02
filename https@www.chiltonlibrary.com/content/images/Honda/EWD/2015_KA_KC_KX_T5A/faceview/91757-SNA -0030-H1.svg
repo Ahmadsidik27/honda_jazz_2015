@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generator: Adobe Illustrator 13.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  --><svg xmlns="http://www.w3.org/2000/svg" xmlns:a="../../../../ns.adobe.com/AdobeSVGViewerExtensions/3.0/default.htm" xmlns:graph="../../../../ns.adobe.com/Graphs/1.0/default.htm" xmlns:i="../../../../ns.adobe.com/AdobeIllustrator/10.0/default.htm" xmlns:mlx="../../../../schemas.honda.com/svg/lc-able/extensions/default.htm" xmlns:x="../../../../ns.adobe.com/Extensibility/1.0/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 55.553 32.875" height="32.875px" i:pageBounds="0 841.8896 595.2754 0" i:rulerOrigin="0 0" i:viewOrigin="269.7236 540.0405" onload="svgfig_onLoad('faceview')" version="1.0" viewBox="0 0 55.553 32.875" width="55.553px" x="0px" xml:space="preserve" y="0px">
+<metadata>
+	<variableSets xmlns="http://ns.adobe.com/Variables/1.0/">
+		<variableSet locked="none" varSetName="binding1">
+			<variables/>
+			<v:sampleDataSets xmlns="http://ns.adobe.com/GenericCustomNamespace/1.0/" xmlns:v="../../../../ns.adobe.com/Variables/1.0/default.htm">
+				</v:sampleDataSets>
+		</variableSet>
+	</variableSets>
+</metadata>
+<switch>
+	
+	<g i:extraneous="self" mlx:gender="male" mlx:type="Coupler">
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#4F008000FFFF" id="_x32_55">
+			<g id="LWPOLYLINE">
+				
+					<polyline fill="none" i:knockout="Off" points="      0.375,32.5 0.375,6.044 4.154,6.044 4.154,9.824 7.934,9.824 7.934,4.154 11.713,4.154 11.713,9.824     " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+			</g>
+			<g id="LINE">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="0.375" x2="23.052" y1="32.5" y2="32.5"/>
+			</g>
+			<g id="LWPOLYLINE_1_">
+				
+					<polyline fill="none" i:knockout="Off" points="      55.178,32.5 55.178,6.044 51.398,6.044 51.398,9.824 47.618,9.824 47.618,4.154 43.839,4.154 43.839,9.824     " stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+			</g>
+			<g id="LINE_1_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="32.501" x2="55.178" y1="32.5" y2="32.5"/>
+			</g>
+			<g id="LINE_2_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="18.328" x2="37.225" y1="0.375" y2="0.375"/>
+			</g>
+			<g id="LINE_3_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="18.328" x2="18.328" y1="9.824" y2="0.375"/>
+			</g>
+			<g id="LINE_4_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="37.225" x2="37.225" y1="9.824" y2="0.375"/>
+			</g>
+			<g id="LINE_5_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.052" x2="32.501" y1="32.5" y2="32.5"/>
+			</g>
+			<g id="LINE_6_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.052" x2="32.501" y1="9.824" y2="9.824"/>
+			</g>
+			<g id="LINE_7_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="32.501" x2="32.501" y1="32.5" y2="9.824"/>
+			</g>
+			<g id="LINE_8_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="32.501" x2="43.839" y1="9.824" y2="9.824"/>
+			</g>
+			<g id="LINE_9_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.052" x2="23.052" y1="32.5" y2="9.824"/>
+			</g>
+			<g id="LINE_10_">
+				
+					<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="11.713" x2="23.052" y1="9.824" y2="9.824"/>
+			</g>
+		</g>
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#FFFF4F004F00" id="_x30_">
+			<g id="TEXT_1_">
+				<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+					
+					<text font-family="'ArialMT'" font-size="8" id="SVGID_1_" transform="matrix(1 0 0 1 41.6143 24.0054)">2</text>
+				</switch>
+			</g>
+			<g id="TEXT_3_">
+				<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+					
+					<text font-family="'ArialMT'" font-size="8" id="SVGID_2_" transform="matrix(1 0 0 1 9.4888 24.0054)">1</text>
+				</switch>
+			</g>
+		</g>
+	</g>
+</switch>
+
+<script type="text/javascript" xlink:href="../../scripts/svgfig_faceview.js"/></svg>

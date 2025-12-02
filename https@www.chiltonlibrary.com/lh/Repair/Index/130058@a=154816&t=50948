@@ -1,0 +1,1524 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;dxiIzJw17UBJvsnPH4YbCsm7O56fFOGhTEGBe8yEi3qH5YaAjXMJmnnEGv1ewsJwLNMqql-1bpMtIh4YCgonAZchmtkh2H9493m3cP6cmfE1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB02P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154816&t=22170" style="white-space: normal !important">
+                                            Transmission, Clutch, &amp; Transfer Case
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154816&t=501" style="white-space: normal !important">
+                                            Clutch
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154816&t=50948" style="white-space: normal !important">
+                                            Clutch Removal and Installation
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="Clutch Component Location Index" data-url="130058@a=154709&t=22265">
+                                    Clutch Component Location Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Clutch Hose" data-url="130058@a=-1&t=9224">
+                                    Clutch Hose
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Clutch Hydraulic System Bleeding" data-url="130058@a=155540&t=22264">
+                                    Clutch Hydraulic System Bleeding
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Clutch Master Cylinder" data-url="130058@a=-1&t=22258">
+                                    Clutch Master Cylinder
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Clutch Pedal" data-url="130058@a=-1&t=22299">
+                                    Clutch Pedal
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Clutch Pedal Position Switch" data-url="130058@a=-1&t=22281">
+                                    Clutch Pedal Position Switch
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Clutch Removal and Installation" data-url="130058@a=154816&t=50948">
+                                    Clutch Removal and Installation
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Clutch Slave Cylinder" data-url="130058@a=-1&t=22289">
+                                    Clutch Slave Cylinder
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c154816_257c50948"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>Clutch Removal and Installation</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; M/T</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>Clutch Removal and Installation</h6>
+        <p class="bodyText"><b>Special Tool Required</b></p><br><table class="table table-bordered repair_table">
+          <thead class="repair_table_header">
+            <tr>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="1">Image</th>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="2">Description/Tool Number</th>
+            </tr>
+          </thead>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/420116.gif" name="420116" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X420116"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/420116.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Weight, Remover 07741-0010201</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/6541335.gif" name="6541335" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X6541335"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/6541335.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Pilot, 28 mm 07746-0041100</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310169.gif" name="310169" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310169"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310169.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Driver Handle, 15 x 135L 07749-0010000</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <thead class="repair_table_header">
+            <tr>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="1">Image</th>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="2">Description/Tool Number</th>
+            </tr>
+          </thead>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310176.gif" name="310176" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310176"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310176.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Remover Handle 07936-3710100</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/1498125.gif" name="1498125" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X1498125"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/1498125.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Remover Shaft, 15 mm 07936-KC10100</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/1498149.gif" name="1498149" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X1498149"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/1498149.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Remover Head, 15 mm 07936-KC10200</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310216.gif" name="310216" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310216"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310216.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Clutch Alignment Disc 07JAF-PM7011A</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <thead class="repair_table_header">
+            <tr>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="1">Image</th>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="2">Description/Tool Number</th>
+            </tr>
+          </thead>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/1498009.gif" name="1498009" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X1498009"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/1498009.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Clutch Alignment Shaft 07JAF-PM7012A</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310223.gif" name="310223" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310223"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310223.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Ring Gear Holder 07LAB-PV00100</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310265.gif" name="310265" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310265"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/310265.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Clutch Alignment Shaft 07ZAF-PR8A100</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText"><b>Removal</b></p>
+        <p class="bodyText"><b>Engine Side</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p><a href="130058@a=0&t=50455">Transmission - Remove</a></p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Height of Diaphragm Spring Finger - Check</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015895_4.0_disp.gif" name="4318_4.0_enu_14015895_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015895_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Check the evenness of the height of the diaphragm spring fingers using the clutch alignment disc, clutch alignment shaft, remover handle, and a feeler gauge (A). If the height difference is more than the standard, replace the pressure plate.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Standard (New):</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>0.6 mm (0.023 in) max.</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Pressure Plate - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015896_4.0_disp.gif" name="4318_4.0_enu_14015896_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015896_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the ring gear holder, the remover handle, and the clutch alignment shaft.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>To prevent warping, loosen the pressure plate mounting bolts (A) in a crisscross pattern in several steps, then remove the pressure plate (B).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Pressure Plate - Inspect</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015897_4.0_disp.gif" name="4318_4.0_enu_14015897_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015897_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Inspect the fingers of the diaphragm spring (A) for wear at the release bearing contact area.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015898_4.0_disp.gif" name="4318_4.0_enu_14015898_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015898_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="2" type="1">
+              <li>
+                <p>Inspect the pressure plate surface (A) for wear, cracks, and burning.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p>Clutch Disc - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015899_4.0_disp.gif" name="4318_4.0_enu_14015899_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015899_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the clutch disc (A), the remover handle, and the clutch alignment shaft.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="6" type="1">
+          <li>
+            <p>Clutch Disc - Inspect</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015900_4.0_disp.gif" name="4318_4.0_enu_14015900_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015900_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Inspect the lining of the clutch disc for signs of slippage or oil. If the clutch disc looks burnt or is oil soaked, replace the clutch disc. If the clutch disc is oil soaked, find and repair the source of the oil leak.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Measure the clutch disc thickness. If the measurement is less than the service limit, replace the clutch disc.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Standard (New):</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>7.25－7.95 mm (0.2854－0.3130 in)</b></p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Service Limit:</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>5.95 mm (0.2343 in)</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015901_4.0_disp.gif" name="4318_4.0_enu_14015901_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015901_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="3" type="1">
+              <li>
+                <p>Measure the depth of the rivet from the clutch disc lining surface (A) to the rivets (B) on both sides. If the measurement is less than the service limit, replace the clutch disc.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Standard (New):</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>1.0－1.5 mm (0.039－0.059 in)</b></p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Service Limit:</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>0.5 mm (0.020 in)</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="7" type="1">
+          <li>
+            <p>Flywheel - Inspect</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015902_4.0_disp.gif" name="4318_4.0_enu_14015902_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015902_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the ring gear holder.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Inspect the ring gear teeth for wear and damage.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Inspect the clutch disc mating surface on the flywheel for wear, cracks, and burning.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Measure the flywheel (A) runout using a dial indicator (B). Through at least two full turns with pushing against the flywheel each time you turn it to take up the crankshaft thrust washer clearance. If the measurement is not within the standard, replace the flywheel, and recheck the runout.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Standard (New):</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>0.05 mm (0.0020 in) max.</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="8" type="1">
+          <li>
+            <p>Pilot Bearing - Check</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015903_4.0_disp.gif" name="4318_4.0_enu_14015903_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015903_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the ring gear holder.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Check the pilot bearing for wear and damage.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Check the inside surface of the pilot bearing with your finger. If the crankshaft pilot bearing is not smooth, replace it.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="9" type="1">
+          <li>
+            <p>Pilot Bearing - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015904_4.0_disp.gif" name="4318_4.0_enu_14015904_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015904_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the pilot bearing (A) using the remover weight, the 15 mm remover shaft, and the 15 mm remover head.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="10" type="1">
+          <li>
+            <p>Flywheel - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015905_4.0_disp.gif" name="4318_4.0_enu_14015905_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015905_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Loosen the flywheel mounting bolts in a crisscross pattern in several steps. Remove the bolts, then remove the flywheel and the ring gear holder.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Transmission Side</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p><a href="130058@a=0&t=50455">Transmission - Remove</a></p>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Release Bearing - Remove</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015906_4.0_disp.gif" name="4318_4.0_enu_14015906_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015906_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the release fork boot (A).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Remove the release fork (B) from the clutch housing (C) by squeezing the release fork set spring (D). Remove the release bearing (E).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Release Bearing - Check</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015907_4.0_disp.gif" name="4318_4.0_enu_14015907_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015907_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Check the play of the release bearing by spinning it by hand. If there is excessive play or noise, replace the release bearing.</p>
+                <p>NOTE: The release bearing is packed with grease. Do not wash it in solvent.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Installation</b></p>
+        <p class="bodyText"><b>Engine Side</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p>Flywheel - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015908_4.0_disp.gif" name="4318_4.0_enu_14015908_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015908_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the flywheel (A) on the crankshaft, and install the mounting bolts (B) finger-tight.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Install the ring gear holder.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Torque the flywheel mounting bolts in a crisscross pattern in several steps.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p>Pilot Bearing - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015909_4.0_disp.gif" name="4318_4.0_enu_14015909_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015909_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install a new pilot bearing (A) into the crankshaft using the 15 x 135L driver handle and the 28 mm pilot.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="3" type="1">
+          <li>
+            <p>Clutch Disc - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015910_4.0_disp.gif" name="4318_4.0_enu_14015910_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015910_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Apply super high temp urea grease (P/N 08798-9002) to the splines (A) of the clutch disc (B).</p>
+                <p>NOTE: Wipe off any excess grease.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Temporarily install the clutch disc onto the splines of the transmission mainshaft. Make sure the clutch disc slides freely on the mainshaft.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Install the clutch disc using the remover handle, and the clutch alignment shaft.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="4" type="1">
+          <li>
+            <p>Pressure Plate - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015911_4.0_disp.gif" name="4318_4.0_enu_14015911_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015911_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Install the pressure plate (A) and the mounting bolts (B), finger-tight.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015912_4.0_disp.gif" name="4318_4.0_enu_14015912_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015912_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="2" type="1">
+              <li>
+                <p>Torque the pressure plate mounting bolts (A) in a crisscross pattern. Tighten the bolts in several steps to prevent warping the diaphragm spring. Make sure that there is not clearance between the pressure plate and the flywheel.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Specified Torque:</b></p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>25 N·m (2.5 kgf·m, 18 lbf·ft)</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Remove the ring gear holder, the remover handle, and the clutch alignment shaft.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Make sure the diaphragm spring fingers are all the same height.</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Do the release bearing inspection, and replace it if necessary.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="5" type="1">
+          <li>
+            <p><a href="130058@a=0&t=50455">Transmission - Install</a></p>
+          </li>
+        </ol>
+        <p class="bodyText"><b>Transmission Side</b></p>
+        <ol start="1" type="1">
+          <li>
+            <p>Release Bearing - Install</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015913_4.0_disp.gif" name="4318_4.0_enu_14015913_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015913_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Apply super high temp urea grease (P/N 08798-9002) to the release fork (A), the release fork bolt (B), the release bearing (C), and the release bearing guide (D) in the shaded areas.</p>
+                <p>NOTE:</p>
+                <ul>
+                  <li>
+                    <p>Do not use silicone grease.</p>
+                  </li>
+                  <li>
+                    <p>Replace the release fork bolt if necessary.</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Set the release fork set spring (E).</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015914_4.0_disp.gif" name="4318_4.0_enu_14015914_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015914_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="3" type="1">
+              <li>
+                <p>With the release fork (A) slide between the release bearing pawls (B), install the release bearing on the mainshaft while inserting the release fork through the hole (C) in the clutch housing.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Align the detent (D) of the release fork with the release fork bolt (E), then press the detent of the release fork over the release fork bolt squarely.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015916_4.0_disp.gif" name="4318_4.0_enu_14015916_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015916_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="5" type="1">
+              <li>
+                <p>Install the release fork boot (A). Make sure the boot seals around the release fork and clutch housing.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004318_enu/4318_4.0_enu_14015917_4.0_disp.gif" name="4318_4.0_enu_14015917_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4318_4.0_enu_14015917_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="6" type="1">
+              <li>
+                <p>Move the release fork (A) right and left to make sure that it fits properly against the release bearing (B) and that the release bearing slides smoothly. Wipe off any excess grease.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <ol start="2" type="1">
+          <li>
+            <p><a href="130058@a=0&t=50455">Transmission - Install</a></p>
+          </li>
+        </ol>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 50948,
+            ArticleId: 154816,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

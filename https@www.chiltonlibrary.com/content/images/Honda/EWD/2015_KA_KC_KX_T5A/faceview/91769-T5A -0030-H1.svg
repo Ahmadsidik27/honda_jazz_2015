@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  --><svg xmlns="http://www.w3.org/2000/svg" xmlns:a="../../../../ns.adobe.com/AdobeSVGViewerExtensions/3.0/default.htm" xmlns:graph="../../../../ns.adobe.com/Graphs/1.0/default.htm" xmlns:i="../../../../ns.adobe.com/AdobeIllustrator/10.0/default.htm" xmlns:mlx="../../../../schemas.honda.com/svg/lc-able/extensions/default.htm" xmlns:x="../../../../ns.adobe.com/Extensibility/1.0/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 23.427 54.167" height="54.167px" i:pageBounds="0 360 480 0" i:rulerOrigin="0 0" i:viewOrigin="266.7207 174.9375" onload="svgfig_onLoad('faceview')" version="1.0" viewBox="0 0 23.427 54.167" width="23.427px" x="0px" xml:space="preserve" y="0px">
+<metadata>
+	<variableSets xmlns="http://ns.adobe.com/Variables/1.0/">
+		<variableSet locked="none" varSetName="binding1">
+			<variables/>
+			<v:sampleDataSets xmlns="http://ns.adobe.com/GenericCustomNamespace/1.0/" xmlns:v="../../../../ns.adobe.com/Variables/1.0/default.htm"/>
+		</variableSet>
+	</variableSets>
+</metadata>
+<switch>
+	
+	<g i:extraneous="self" mlx:gender="male" mlx:type="Coupler">
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#4F008000FFFF" id="_x32_55">
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.052" x2="0.375" y1="8.438" y2="8.438"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.052" x2="0.375" y1="31.115" y2="31.115"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.052" x2="23.052" y1="8.438" y2="31.115"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="0.375" x2="0.375" y1="8.438" y2="31.115"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.052" x2="0.375" y1="53.792" y2="53.792"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="23.052" x2="23.052" y1="31.115" y2="53.792"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="0.375" x2="0.375" y1="31.115" y2="53.792"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="18.419" x2="18.419" y1="8.45" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="22.104" x2="22.104" y1="8.45" y2="0.375"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="5.27" x2="5.27" y1="8.45" y2="0.375"/>
+			
+				<polyline fill="none" i:knockout="Off" points="     1.297,8.45 1.297,0.375 22.104,0.375    " stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75" x1="5.348" x2="18.272" y1="3.192" y2="3.192"/>
+		</g>
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#FFFF4F004F00" id="_x30_">
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_1_" transform="matrix(1 0 0 1 9.4922 21.9688)">1</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_2_" transform="matrix(1 0 0 1 9.5117 44.6289)">2</text>
+			</switch>
+		</g>
+	</g>
+</switch>
+
+<script type="text/javascript" xlink:href="../../scripts/svgfig_faceview.js"/></svg>

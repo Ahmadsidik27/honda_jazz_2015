@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  --><svg xmlns="http://www.w3.org/2000/svg" xmlns:a="../../../../ns.adobe.com/AdobeSVGViewerExtensions/3.0/default.htm" xmlns:graph="../../../../ns.adobe.com/Graphs/1.0/default.htm" xmlns:i="../../../../ns.adobe.com/AdobeIllustrator/10.0/default.htm" xmlns:mlx="../../../../schemas.honda.com/svg/lc-able/extensions/default.htm" xmlns:x="../../../../ns.adobe.com/Extensibility/1.0/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 104.138 59.713" height="59.713px" i:pageBounds="0 841.8896 595.2754 0" i:rulerOrigin="0 0" i:viewOrigin="245.189 459.3394" onload="svgfig_onLoad('faceview')" version="1.0" viewBox="0 0 104.138 59.713" width="104.138px" x="0px" xml:space="preserve" y="0px">
+<metadata>
+	<variableSets xmlns="http://ns.adobe.com/Variables/1.0/">
+		<variableSet locked="none" varSetName="binding1">
+			<variables/>
+			<v:sampleDataSets xmlns="http://ns.adobe.com/GenericCustomNamespace/1.0/" xmlns:v="../../../../ns.adobe.com/Variables/1.0/default.htm">
+				</v:sampleDataSets>
+		</variableSet>
+	</variableSets>
+</metadata>
+<switch>
+	
+	<g i:extraneous="self" mlx:gender="male" mlx:type="Coupler">
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#4F008000FFFF" id="_x32_55">
+			<line fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5" x1="39.136" x2="61.068" y1="3.708" y2="3.708"/>
+			<path d="M64.441,3.708c0-1.865-1.511-3.376-3.373-3.376     H15.515c-0.895,0-1.754,0.357-2.385,0.99c-0.634,0.634-0.989,1.491-0.989,2.387 M12.141,56.008c0,0.896,0.355,1.754,0.989,2.384     c0.63,0.634,1.49,0.99,2.385,0.99h45.553c0.895,0,1.751-0.356,2.386-0.99c0.633-0.63,0.987-1.488,0.987-2.384 M0.332,5.395v47.24     c0,1.862,1.511,3.373,3.375,3.373h69.17c1.864,0,3.374-1.511,3.374-3.373V2.02c0-0.933-0.754-1.688-1.686-1.688h-3.374     c-0.933,0-1.688,0.756-1.688,1.688v10.123h-1.687c-0.933,0-1.689-0.756-1.689-1.688V7.082c0-1.864-1.511-3.374-3.374-3.374     H13.829c-0.896,0-1.754,0.354-2.386,0.988c-0.632,0.633-0.988,1.49-0.988,2.385v3.374c0,0.932-0.756,1.688-1.688,1.688H7.081     V2.02c0-0.446-0.177-0.875-0.495-1.193C6.27,0.511,5.839,0.332,5.393,0.332H2.018c-0.448,0-0.876,0.179-1.192,0.495     C0.51,1.145,0.332,1.574,0.332,2.02V5.395L0.332,5.395z" fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.663"/>
+			<path d="M63.597,32.39H53.475 M63.597,35.763V32.39      M53.475,35.763h10.122 M53.475,32.39v3.374 M50.1,32.39H39.978 M50.1,35.763V32.39 M39.978,35.763H50.1 M39.978,32.39v3.374      M36.605,32.39H26.482 M36.605,35.763V32.39 M26.482,35.763h10.123 M26.482,32.39v3.374 M23.107,32.39H12.984 M23.107,35.763     V32.39 M12.984,35.763h10.123 M12.984,32.39v3.374 M15.515,7.082V3.708 M35.762,7.082H15.515 M35.762,3.708v3.374 M15.515,3.708     h20.247 M39.136,7.082V3.708 M61.068,7.082H39.136 M61.068,3.708v3.374 M18.89,12.143V7.082 M54.318,12.143H18.89 M54.318,7.082     v5.062 M18.89,7.082h35.428 M69.503,18.892H7.081 M69.503,40.825V18.892 M66.127,44.198c1.863,0,3.376-1.511,3.376-3.373      M10.455,44.198h55.673 M7.081,40.825c0,1.862,1.511,3.373,3.374,3.373 M7.081,18.892v21.933 M5.393,10.455     c0,0.932,0.755,1.688,1.688,1.688 M5.393,5.395v5.06 M5.393,5.395c0-0.934-0.755-1.687-1.687-1.687 M2.018,3.708h1.688      M2.018,3.708c-0.931,0-1.687,0.753-1.687,1.687 M76.25,5.395c0-0.934-0.754-1.687-1.686-1.687 M72.876,3.708h1.688      M72.876,3.708c-0.931,0-1.686,0.753-1.686,1.687 M71.191,10.455v-5.06 M69.503,12.143c0.932,0,1.688-0.756,1.688-1.688      M71.191,2.02h-1.688 M71.191,0.332L71.191,0.332 M71.191,2.02v3.375 M72.876,0.332c-0.931,0-1.686,0.756-1.686,1.688      M64.441,3.708V4.16 M12.141,3.708V4.16 M5.393,2.02c0-0.933-0.755-1.688-1.687-1.688 M5.393,2.02v3.375 M5.393,0.332     L5.393,0.332 M64.441,3.708L64.441,3.708 M12.141,3.708L12.141,3.708 M69.503,52.635c1.863,0,3.373-1.512,3.373-3.377V18.892      M7.081,52.635h62.423 M3.706,49.258c0,1.865,1.51,3.377,3.375,3.377 M3.706,18.892v30.366 M5.393,2.02h1.688 M54.318,8.769     H18.89 M72.876,18.892h-3.373 M7.081,18.892H3.706" fill="none" i:knockout="Off" stroke="#000000" stroke-width="0.5"/>
+			
+				<line fill="none" i:knockout="Off" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.25" x1="69.689" x2="99.689" y1="29.358" y2="29.358"/>
+		</g>
+		<g i:dimmedPercent="50" i:layer="yes" i:rgbTrio="#FFFF4F004F00" id="_x30_">
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_1_" transform="matrix(1 0 0 1 99.689 31.9917)">5</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_2_" transform="matrix(1 0 0 1 56.0571 30.0894)">4</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_3_" transform="matrix(1 0 0 1 42.5425 30.0894)">3</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_4_" transform="matrix(1 0 0 1 29.0283 30.0894)">2</text>
+			</switch>
+			<switch i:objectNS="../../../../ns.adobe.com/Flows/1.0/default.htm" i:objectType="pointText">
+				
+				<text font-family="'ArialMT'" font-size="8" id="SVGID_5_" transform="matrix(1 0 0 1 15.5137 30.0894)">1</text>
+			</switch>
+		</g>
+	</g>
+</switch>
+
+<script type="text/javascript" xlink:href="../../scripts/svgfig_faceview.js"/></svg>

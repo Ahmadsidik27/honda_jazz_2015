@@ -1,0 +1,106 @@
+﻿.clickable {
+    cursor: pointer;
+}
+
+.footer {
+    bottom: 0;
+    clear: both;
+    left: 15px;
+    margin-bottom: 10px;
+    margin-top: 5px;    
+    right: 15px;    
+}
+.footer .nav{
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+.right {
+    float: right;
+}
+
+.separator-thin {
+    height: .1em;
+}
+
+i.fa-spinner {
+    color: #004325;
+}
+
+.btn-group-label {
+    background: #DDD;
+    color: #3F3F3F;
+    cursor: default;
+    text-align: right;
+}
+
+.content-area-list li {
+    line-height: 1.5em;
+}
+
+    .content-area-list li a {
+        text-decoration: none;
+    }
+
+.content-available-message {
+    font-weight: 700;
+    margin-left: 1em;
+    margin-top: 1em;
+}
+
+.header-nav {
+    float: right;
+}
+
+.list-group-item:hover {
+    background-color: #f7f7f7;
+    cursor: pointer;
+}
+
+.logo img {
+    max-height: 30px;
+}
+
+.panel-heading-secondary06 {
+    background-color: #575757;
+    color: #dfdfdf;
+    cursor: default;
+}
+
+    .panel-heading-secondary06:hover {
+        color: #dfdfdf;
+    }
+
+.selected-vehicle-name {
+    font-style: italic;
+    margin-left: 1em;
+}
+
+.title {
+    border-bottom: 1px solid #333;
+    color: #014826;
+    font-size: 1.5em;
+    font-weight: 700;
+    margin-left: .5em;
+    margin-top: 1em;
+}
+
+.cl-search-tgt, .CL-search-tgt {
+    font-weight: 700;
+    text-decoration: underline;
+    -moz-text-decoration-color: #c0c0c0;
+    text-decoration-color: #c0c0c0;
+    font-style: italic;
+}
+
+.body {
+    margin-bottom: 20px;
+}
+
+
+@media only screen and min-device-width 992px {
+    .panel-md-primary02 {
+        background-color: #2e9cd4;
+        border-style: solid;
+        color: #575757;
+    }
+}

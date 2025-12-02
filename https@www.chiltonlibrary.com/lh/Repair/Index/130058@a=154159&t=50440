@@ -1,0 +1,1323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;sePXMHpabeFCzGxjdnoWeZQU4ZP2RG3CufBY9KUKVF8mMGDfOC9xAiGm6aEXMWEiOcf8qqP32ljDKTe0N3SMlWp3hyXXmraupliOiHe3pZ41&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB01P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154159&t=22170" style="white-space: normal !important">
+                                            Transmission, Clutch, &amp; Transfer Case
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154159&t=116" style="white-space: normal !important">
+                                            Manual Transaxle
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154159&t=50423" style="white-space: normal !important">
+                                            M/T Shafts and Gears
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154159&t=50438" style="white-space: normal !important">
+                                            Mainshaft
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154159&t=50440" style="white-space: normal !important">
+                                            Mainshaft Thrust Clearance Adjustment
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="Mainshaft Assembly Clearance Inspection" data-url="130058@a=153304&t=50442">
+                                    Mainshaft Assembly Clearance Inspection
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Mainshaft Disassembly, Reassembly, and Inspection" data-url="130058@a=154824&t=50444">
+                                    Mainshaft Disassembly, Reassembly, and Inspection
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Mainshaft Thrust Clearance Adjustment" data-url="130058@a=154159&t=50440">
+                                    Mainshaft Thrust Clearance Adjustment
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Manual Transmission Component Location Index" data-url="130058@a=154173&t=50441">
+                                    Manual Transmission Component Location Index
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c154159_257c50440"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>Mainshaft Thrust Clearance Adjustment</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; M/T</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>Mainshaft Thrust Clearance Adjustment</h6>
+        <p class="bodyText"><b>Special Tool Required</b></p><br><table class="table table-bordered repair_table">
+          <thead class="repair_table_header">
+            <tr>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="1">Image</th>
+              <th scope="col" class="rt_leaf" depth="1" pos_this="2">Description/Tool Number</th>
+            </tr>
+          </thead>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/310198.gif" name="310198" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310198"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/310198.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Mainshaft Holder 07GAJ-PG20110</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/310199.gif" name="310199" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310199"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/310199.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Collar 07GAJ-PG20120</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header=""><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/310200.gif" name="310200" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X310200"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/310200.pdf')">
+									Click to Enlarge
+								</a></td>
+                  </tr>
+                </table></span>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Mainshaft Base 07GAJ-PG20130</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText"><b>Adjustment</b></p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Take measurements at normal room temperature.</p>
+          </li>
+          <li>
+            <p>Clean all parts thoroughly before installation.</p>
+          </li>
+        </ul>
+        <ol start="1" type="1">
+          <li>
+            <p>Mainshaft Thrust Clearance - Adjust</p>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/4348_4.0_enu_13311199_4.0_disp.gif" name="4348_4.0_enu_13311199_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4348_4.0_enu_13311199_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="1" type="1">
+              <li>
+                <p>Remove the 52 x 62 mm shim (A) and oil guide plate M.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/4348_4.0_enu_13311201_4.0_disp.gif" name="4348_4.0_enu_13311201_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4348_4.0_enu_13311201_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="2" type="1">
+              <li>
+                <p>Thoroughly clean the 36 mm spring washer (A) and the 26 mm washer (B) before installing them on the clutch housing side ball bearing (C).</p>
+                <p>NOTE: Be sure to install the spring washer in the direction shown.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Assemble all of the mainshaft components.</p>
+                <p>NOTE: <a href="130058@a=0&t=50444">Refer to the Exploded View, as needed, during the assembly</a>.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Install the mainshaft assembly into the clutch housing.</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Place the transmission housing over the mainshaft and onto the clutch housing.</p>
+              </li>
+            </ol>
+            <ol start="6" type="1">
+              <li>
+                <p><a href="130058@a=0&t=50457">Tighten the clutch and transmission housings with several 8 mm flange bolts</a>.</p>
+                <p>NOTE: It is not necessary to use sealing agent between the housings for this procedure.</p>
+              </li>
+            </ol>
+            <ol start="7" type="1">
+              <li>
+                <p>Lightly tap on the mainshaft with a plastic hammer.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/4348_4.0_enu_13311202_4.0_disp.gif" name="4348_4.0_enu_13311202_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4348_4.0_enu_13311202_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="8" type="1">
+              <li>
+                <p>Attach the mainshaft holder, the collar, and the mainshaft base to the mainshaft as shown.</p>
+              </li>
+            </ol>
+            <ol start="9" type="1">
+              <li>
+                <p>Back out the mainshaft holder bolt (A), and loosen the two hex bolts (B).</p>
+              </li>
+            </ol>
+            <ol start="10" type="1">
+              <li>
+                <p>Fit the mainshaft holder over the mainshaft so its lip is towards the transmission.</p>
+              </li>
+            </ol>
+            <ol start="11" type="1">
+              <li>
+                <p>Align the mainshaft holder lip around the groove at the inside of the mainshaft splines, then tighten the hex bolts.</p>
+              </li>
+            </ol>
+            <ol start="12" type="1">
+              <li>
+                <p>Fully seat the mainshaft by tapping its end with a soft face hammer.</p>
+              </li>
+            </ol>
+            <ol start="13" type="1">
+              <li>
+                <p>Thread the mainshaft holder bolt in until it just contacts the wide surface of the mainshaft base.</p>
+              </li>
+            </ol>
+            <table class="image" cellpadding="5" cellspacing="0" align="center">
+              <tr>
+                <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/RIN/R004348_enu/4348_4.0_enu_13311203_4.0_disp.gif" name="4348_4.0_enu_13311203_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X4348_4.0_enu_13311203_4.0_disp"></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="img_captionRow">
+                  <p class="img_caption">
+                  </p>
+                </td>
+              </tr>
+            </table>
+            <ol start="14" type="1">
+              <li>
+                <p>Zero a dial gauge (A) on the end of the mainshaft.</p>
+              </li>
+            </ol>
+            <ol start="15" type="1">
+              <li>
+                <p>Turn the mainshaft holder bolt (B) clockwise; stop turning when the dial gauge has reached its maximum movement. The reading on the dial gauge is the amount of mainshaft thrust clearance.</p>
+                <p>NOTE: Do not turn the mainshaft holder bolt more than 60 degrees after the needle of the dial gauge stops moving. Applying more pressure with the mainshaft holder bolt could damage the transmission.</p>
+              </li>
+            </ol>
+            <ol start="16" type="1">
+              <li>
+                <p>If the reading is within the standard, the clearance is correct. If the reading is not within the standard, select the appropriate shim needed from the table, and recheck the thrust clearance.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Standard:</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>0.11－0.18 mm (0.0043－0.0071 in)</b></p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="2">
+                      <p class="bodyText"><b>(Example)</b></p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText"><b>Measure reading:</b></p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText"><b>1.93 mm (0.0760 in)</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <p>Subtract the total clearance measurement from the middle of the clearance standard 0.14 mm (0.0055 in).</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="" colspan="2">
+                      <p class="bodyText"><b>1.93－0.14 mm (0.0760－0.0055 in)</b></p>
+                      <p class="bodyText"><b>=1.79 mm (0.0705 in)</b></p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <p>Select the shim closest to the amount calculated. For this example, the 1.78 mm (0.0701 in) shim is best.</p>
+              </li>
+            </ol>
+            <ol start="17" type="1">
+              <li>
+                <p>With oil guide plate M and the appropriate size shim installed in the transmission housing, check the thrust clearance again to verify the clearance is within the standard.</p>
+                <p>52 x 62 mm shim: </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Type</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Thickness</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">A</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">0.85 mm (0.0335 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">B</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">0.88 mm (0.0346 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">C</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">0.91 mm (0.0358 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">D</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">0.94 mm (0.0370 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">E</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">0.97 mm (0.0382 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">F</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.00 mm (0.0394 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">G</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.03 mm (0.0406 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">H</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.06 mm (0.0417 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">I</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.09 mm (0.0429 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">J</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.12 mm (0.0441 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">K</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.15 mm (0.0453 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">L</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.18 mm (0.0465 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">M</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.21 mm (0.0476 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">N</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.24 mm (0.0488 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">O</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.27 mm (0.0500 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">P</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.30 mm (0.0512 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Q</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.33 mm (0.0524 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">R</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.36 mm (0.0535 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">S</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.39 mm (0.0547 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">T</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.42 mm (0.0559 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">U</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.45 mm (0.0571 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">V</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.48 mm (0.0583 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">W</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.51 mm (0.0594 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">X</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.54 mm (0.0606 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Y</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.57 mm (0.0618 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Z</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.60 mm (0.0630 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AA</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.63 mm (0.0642 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AB</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.66 mm (0.0654 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AC</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.69 mm (0.0665 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AD</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.72 mm (0.0677 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AE</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.75 mm (0.0689 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AF</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.78 mm (0.0701 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AG</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.81 mm (0.0713 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AH</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.84 mm (0.0724 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AI</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.87 mm (0.0736 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AJ</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.90 mm (0.0748 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AK</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.93 mm (0.0760 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AL</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.96 mm (0.0772 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AM</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">1.99 mm (0.0783 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AN</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">2.02 mm (0.0795 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AO</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">2.05 mm (0.0807 in)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AP</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">2.08 mm (0.0819 in)</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Type</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Thickness</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">AQ</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">2.11 mm (0.0831 in)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 50440,
+            ArticleId: 154159,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

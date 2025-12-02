@@ -1,0 +1,3753 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;qazCGi_kbe67PnqFejOMnV6O9-iNsZzhp3dhCeg_nkAsYA9VCIg7K2wwrXJjveV3ug0_RP1J9DvN-u8BLQ10Oo7deugQrb8ge1o57wy9cxw1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB01P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=155342&t=20441" style="white-space: normal !important">
+                                            Engine Performance &amp; Emission Controls
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=155342&t=644" style="white-space: normal !important">
+                                            ECM/PCM
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=155342&t=9438" style="white-space: normal !important">
+                                            Fuel and Emissions Systems DTC Troubleshooting Index
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="Fuel and Emissions Systems DTC Troubleshooting Index" data-url="130058@a=155342&t=9438">
+                                    Fuel and Emissions Systems DTC Troubleshooting Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="How to Set Readiness Codes" data-url="130058@a=154468&t=1454">
+                                    How to Set Readiness Codes
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="How to Troubleshoot the Fuel and Emissions Systems" data-url="130058@a=153318&t=3490">
+                                    How to Troubleshoot the Fuel and Emissions Systems
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="PCM Power and Ground Circuit Troubleshooting" data-url="130058@a=153632&t=18825">
+                                    PCM Power and Ground Circuit Troubleshooting
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="PCM Removal and Installation" data-url="130058@a=154632&t=51809">
+                                    PCM Removal and Installation
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="PCM Reset" data-url="130058@a=155202&t=51804">
+                                    PCM Reset
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="PCM Update" data-url="130058@a=154063&t=5658">
+                                    PCM Update
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c155342_257c9438"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>Fuel and Emissions Systems DTC Troubleshooting Index</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; KA/KC models</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>Fuel and Emissions Systems DTC Troubleshooting Index</h6>
+        <p class="bodyText"><b>DTC Troubleshooting Index</b></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">DTC</p>
+              <p class="bodyText">(MIL indication<sup>*</sup>)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Two Drive</p>
+              <p class="bodyText">Cycle Detection</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detection Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">MIL</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42008">P0010 (56)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Variable Valve Timing Control (VTC) Oil Control Solenoid Valve Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42233">P0011 (56)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Variable Valve Timing Control (VTC) System Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42614">P0069 (13)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Barometric Pressure (BARO) Sensor Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42185">P0087 (197)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Rail Pressure Too Low</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42185">P0088 (197)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Rail Pressure Too High</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42208">P0096 (10)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake Air Temperature (IAT) Sensor 2 Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42969">P0097 (10)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake Air Temperature (IAT) Sensor 2 Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42400">P0098 (10)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake Air Temperature (IAT) Sensor 2 Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42728">P0101 (50)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Mass Air Flow (MAF) Sensor Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42763">P0102 (50)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Mass Air Flow (MAF) Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42774">P0103 (50)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Mass Air Flow (MAF) Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43091">P0107 (3)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Manifold Absolute Pressure (MAP) Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42802">P0108 (3)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Manifold Absolute Pressure (MAP) Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43007">P0111 (10)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake Air Temperature (IAT) Sensor Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43221">P0112 (10)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake Air Temperature (IAT) Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43372">P0113 (10)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake Air Temperature (IAT) Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42809">P0116 (86)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine Coolant Temperature (ECT) Sensor 1 Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43023">P0117 (6)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine Coolant Temperature (ECT) Sensor 1 Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42113">P0118 (6)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine Coolant Temperature (ECT) Sensor 1 Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42907">P011A (86)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine Coolant Temperature (ECT) Sensor 1 Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43007">P011B (10)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake Air Temperature (IAT) Sensor Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42796">P0122 (7)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Position (TP) Sensor A Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42849">P0123 (7)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Position (TP) Sensor A Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42371">P0125 (86)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine Coolant Temperature (ECT) Sensor 1 Malfunction/Slow Response</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42239">P0128 (87)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Cooling System Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43206">P0133 (61)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) Malfunction/Slow Response</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43312">P0134 (41)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) Heater System Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42653">P0135 (41)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) Heater Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42839">P0137 (63)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Secondary Heated Oxygen Sensor (Secondary HO2S (Sensor 2)) Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">NOTE: The above DTCs are indicated when the PGM-FI system is selected with the HDS.</p>
+        <p class="bodyText">Some automatic transmission DTCs cause the MIL to come on. If the MIL is on and no DTCs are indicated in the PGM-FI system, select the A/T system, and check for automatic transmission DTCs.</p>
+        <p class="bodyText">*: These DTCs are indicated by a blinking MIL when the SCS line is jumped with the HDS. Some DTCs do not cause the MIL to blink when the SCS line is jumped; these DTCs are shown in the gauge display.</p>
+        <p class="bodyText">*1: With keyless access system</p>
+        <p class="bodyText">*2: M/T</p>
+        <p class="bodyText">*3: CVT </p>
+        <p class="bodyText">*4: M/T with keyless access system </p>
+        <p class="bodyText">*5: With A/C</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">DTC</p>
+              <p class="bodyText">(MIL indication<sup>*</sup>)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Two Drive</p>
+              <p class="bodyText">Cycle Detection</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detection Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">MIL</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42996">P0138 (63)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Secondary Heated Oxygen Sensor (Secondary HO2S (Sensor 2)) Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43316">P0139 (63)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Secondary Heated Oxygen Sensor (Secondary HO2S (Sensor 2)) Slow Response</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42411">P0141 (65)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Secondary Heated Oxygen Sensor (Secondary HO2S (Sensor 2)) Heater Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42140">P0171 (45)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel System Too Lean</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42811">P0172 (45)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel System Too Rich</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42420">P0192 (95)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Rail Pressure Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42422">P0193 (95)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Rail Pressure Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43171">P0201 (16)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 1 Cylinder Injector Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43150">P0202 (16)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 2 Cylinder Injector Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43150">P0203 (16)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 3 Cylinder Injector Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43171">P0204 (16)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 4 Cylinder Injector Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42179">P0222 (7)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Position (TP) Sensor B Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42468">P0223 (7)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Position (TP) Sensor B Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42022">P0300 (211)</a></p>
+              <p class="bodyText">and any combination of the following: </p>
+              <p class="bodyText">P0301 (71) </p>
+              <p class="bodyText">P0302 (72) </p>
+              <p class="bodyText">P0303 (73) </p>
+              <p class="bodyText">P0304 (74)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Random Misfire Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42022">P0301 (71)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 1 Cylinder Misfire Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42022">P0302 (72)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 2 Cylinder Misfire Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42022">P0303 (73)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 3 Cylinder Misfire Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42022">P0304 (74)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 4 Cylinder Misfire Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43181">P0326 (23)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Knock Sensor Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43183">P0327 (23)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Knock Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42865">P0328 (23)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Knock Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43284">P0335 (4)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Crankshaft Position (CKP) Sensor No Signal</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43154">P0339 (4)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Crankshaft Position (CKP) Sensor Circuit Intermittent Interruption</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42869">P0340 (8)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Camshaft Position (CMP) Sensor A No Signal</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43195">P0341 (57)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Camshaft Position (CMP) Sensor A and Crankshaft Position (CKP) Sensor Incorrect Phase Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42296">P0344 (8)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Camshaft Position (CMP) Sensor A Circuit Intermittent Interruption</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42749">P0351 (71)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 1 Cylinder Ignition Coil Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42749">P0352 (72)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 2 Cylinder Ignition Coil Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42749">P0353 (73)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 3 Cylinder Ignition Coil Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42749">P0354 (74)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">No. 4 Cylinder Ignition Coil Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43102">P0400 (80)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Exhaust Gas Recirculation (EGR) System Leak Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43089">P0401 (80)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Exhaust Gas Recirculation (EGR) Insufficient Flow</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42012">P0404 (12)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Exhaust Gas Recirculation (EGR) Valve Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43179">P0406 (12)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Exhaust Gas Recirculation (EGR) Valve Position Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42300">P0420 (67)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Catalyst System Efficiency Below Threshold</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">NOTE: The above DTCs are indicated when the PGM-FI system is selected with the HDS.</p>
+        <p class="bodyText">Some automatic transmission DTCs cause the MIL to come on. If the MIL is on and no DTCs are indicated in the PGM-FI system, select the A/T system, and check for automatic transmission DTCs.</p>
+        <p class="bodyText">*: These DTCs are indicated by a blinking MIL when the SCS line is jumped with the HDS. Some DTCs do not cause the MIL to blink when the SCS line is jumped; these DTCs are shown in the gauge display.</p>
+        <p class="bodyText">*1: With keyless access system</p>
+        <p class="bodyText">*2: M/T</p>
+        <p class="bodyText">*3: CVT </p>
+        <p class="bodyText">*4: M/T with keyless access system </p>
+        <p class="bodyText">*5: With A/C</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">DTC</p>
+              <p class="bodyText">(MIL indication<sup>*</sup>)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Two Drive</p>
+              <p class="bodyText">Cycle Detection</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detection Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">MIL</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42715">P0443 (92)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) Canister Purge Valve Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42268">P0451 (91)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Tank Pressure (FTP) Sensor Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42442">P0452 (91)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Tank Pressure (FTP) Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42905">P0453 (91)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Tank Pressure (FTP) Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43294">P0455 (90)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) System Large Leak Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42492">P0456 (90)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) System Very Small Leak Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42173">P0461</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Level Sensor (Fuel Gauge Sending Unit) Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43160">P0462</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Level Sensor (Fuel Gauge Sending Unit) Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43193">P0463</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Level Sensor (Fuel Gauge Sending Unit) Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42227">P0496 (92)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) System High Purge Flow Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43261">P0497 (90)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) System Low Purge Flow Detected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42798">P0498 (117)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) Canister Vent Shut Valve Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43254">P0499 (117)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) Canister Vent Shut Valve Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42040">P0506 (14)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Idle Control System RPM Lower than Expected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43074">P0507 (14)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Idle Control System RPM Higher than Expected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42191">P050A (167)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Cold Start Idle Air Control System Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42689">P050B (167)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Cold Start Ignition Timing Control System Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42852">P0522</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rocker Arm Oil Pressure Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43185">P0523</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rocker Arm Oil Pressure Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42699">P0532</a>*<sup>5</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">A/C Pressure Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43361">P0533</a>*<sup>5</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">A/C Pressure Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43216">P0562</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Charging System Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43292">P0563</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Powertrain Control Module (PCM) Power Source Circuit Unexpected Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42357">P0571</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Brake Pedal Position Switch Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42044">P0600 (131)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Powertrain Control Module (PCM) Serial Communication Failure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43135">P0602 (196)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Powertrain Control Module (PCM) Programming Error</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43068">P060A (131)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Powertrain Control Module (PCM) Internal Control Module Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43278">P0615</a>*<sup>1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Starter Cut Relay Diagnosis Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42504">P0616</a>*<sup>1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Starter Cut Relay Diagnosis Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42350">P0617</a>*<sup>1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Starter Cut Relay Diagnosis Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42470">P062B (131)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">PCM Internal Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43363">P062F (131)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Powertrain Control Module (PCM) Internal Control Module Keep Alive Memory (KAM) Error</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42551">P0630 (139)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">VIN Not Programmed or Mismatch</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43123">P0641 (133)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor Reference Voltage A Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43061">P0651 (134)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Sensor Reference Voltage B Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">NOTE: The above DTCs are indicated when the PGM-FI system is selected with the HDS.</p>
+        <p class="bodyText">Some automatic transmission DTCs cause the MIL to come on. If the MIL is on and no DTCs are indicated in the PGM-FI system, select the A/T system, and check for automatic transmission DTCs.</p>
+        <p class="bodyText">*: These DTCs are indicated by a blinking MIL when the SCS line is jumped with the HDS. Some DTCs do not cause the MIL to blink when the SCS line is jumped; these DTCs are shown in the gauge display.</p>
+        <p class="bodyText">*1: With keyless access system</p>
+        <p class="bodyText">*2: M/T</p>
+        <p class="bodyText">*3: CVT </p>
+        <p class="bodyText">*4: M/T with keyless access system </p>
+        <p class="bodyText">*5: With A/C</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">DTC</p>
+              <p class="bodyText">(MIL indication<sup>*</sup>)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Two Drive</p>
+              <p class="bodyText">Cycle Detection</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detection Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">MIL</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42847">P065A</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">ACG No Charging Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42311">P0685 (135)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Powertrain Control Module (PCM) Power Control Circuit/Internal Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42054">P06A8 (131)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Internal VCC Power Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42000">P0703</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Brake Pedal Position Switch (NC) Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43266">P0720 (122)</a>*<sup>2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Output Shaft (Countershaft) Speed Sensor Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42761">P0831</a>*<sup>4</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Clutch Pedal Position Switch A Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42705">P0835</a>*<sup>4</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Clutch Pedal Position Switch B Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43034">P1009 (56)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Variable Valve Timing Control (VTC) Advance Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43282">P1157 (48)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) AFS Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43099">P1172 (61)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) Circuit Out of Range High</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42218">P1454 (91)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Tank Pressure (FTP) Sensor Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42967">P1458 (91)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fuel Tank Pressure (FTP) Sensor Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43245">P145C (90)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) System Purge Flow Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43272">P1549</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Charging System High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42713">P154A</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Battery Sensor Internal Failure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43368">P1658 (40)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Electronic Throttle Control System (ETCS) Control Relay ON Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43076">P1659 (40)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Electronic Throttle Control System (ETCS) Control Relay OFF Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42558">P1683 (40)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Valve Default Position Spring Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42004">P1684 (40)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Valve Return Spring Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43236">P16BB</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Alternator B Terminal Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42891">P16E2</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">PGM-FI-ACG LIN Communication Error</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42945">P16E3</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">PGM-FI-Battery Sensor LIN Communication Error</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43043">P16E4</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">ACG High-temperature</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42136">P16F3</a>*<sup>1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Starter Cut Relay 1 Control Circuit Low Voltage </p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42824">P16F4</a>*<sup>1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Starter Cut Relay 2 Control Circuit Low Voltage </p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42325">P16F5</a>*<sup>1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Starter Cut Relay 1 Control Circuit High Voltage </p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42243">P16F6</a>*<sup>1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Starter Cut Relay 2 Control Circuit High Voltage </p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=41998">P1703</a><sup>*2</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Clutch Switch Incorrect Correlation</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42726">P2073 (5)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Manifold Absolute Pressure (MAP) Sensor Signal Higher Than Expected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42596">P2074 (5)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Manifold Absolute Pressure (MAP) Sensor Signal Lower Than Expected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43027">P2096 (45)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Post Catalyst Fuel Trim System Too Lean (Bank 1)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42129">P2097 (45)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Post Catalyst Fuel Trim System Too Rich (Bank 1)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43158">P2101 (40)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Electronic Throttle Control System (ETCS) Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42669">P2118 (40)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Actuator Current Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42132">P2122 (37)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Accelerator Pedal Position (APP) Sensor A (Throttle Position (TP) Sensor D) Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">NOTE: The above DTCs are indicated when the PGM-FI system is selected with the HDS.</p>
+        <p class="bodyText">Some automatic transmission DTCs cause the MIL to come on. If the MIL is on and no DTCs are indicated in the PGM-FI system, select the A/T system, and check for automatic transmission DTCs.</p>
+        <p class="bodyText">*: These DTCs are indicated by a blinking MIL when the SCS line is jumped with the HDS. Some DTCs do not cause the MIL to blink when the SCS line is jumped; these DTCs are shown in the gauge display.</p>
+        <p class="bodyText">*1: With keyless access system</p>
+        <p class="bodyText">*2: M/T</p>
+        <p class="bodyText">*3: CVT </p>
+        <p class="bodyText">*4: M/T with keyless access system </p>
+        <p class="bodyText">*5: With A/C</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">DTC</p>
+              <p class="bodyText">(MIL indication<sup>*</sup>)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Two Drive</p>
+              <p class="bodyText">Cycle Detection</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Detection Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">MIL</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43258">P2123 (37)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Accelerator Pedal Position (APP) Sensor A (Throttle Position (TP) Sensor D) Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42452">P2127 (37)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Accelerator Pedal Position (APP) Sensor B (Throttle Position (TP) Sensor E) Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43072">P2128 (37)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Accelerator Pedal Position (APP) Sensor B (Throttle Position (TP) Sensor E) Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42155">P2135 (7)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Position (TP) Sensor A/B Incorrect Voltage Correlation</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43325">P2138 (37)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Accelerator Pedal Position (APP) Sensor A/B (Throttle Position (TP) Sensor D/E) Incorrect Voltage Correlation</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43055">P2176 (40)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Throttle Actuator Control System Idle Position Not Learned</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42429">P2183 (192)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine Coolant Temperature (ECT) Sensor 2 Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43003">P2184 (192)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine Coolant Temperature (ECT) Sensor 2 Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43162">P2185 (192)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine Coolant Temperature (ECT) Sensor 2 Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43130">P2195 (48)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) Signal Stuck Lean</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42375">P2199 (10)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">IAT Sensor 1-2 Incorrect Correlation</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42354">P219A (45)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio Variation of Cylinders</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42373">P2226 (13)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Barometric Pressure (BARO) Sensor Circuit Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42169">P2228 (13)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Barometric Pressure (BARO) Sensor Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42042">P2229 (13)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Barometric Pressure (BARO) Sensor Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42166">P2238 (48)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) AFS+ Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42390">P2252 (48)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) AFS- Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42767">P2270 (63)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Secondary Heated Oxygen Sensor (Secondary HO2S (Sensor 2)) Circuit Signal Stuck Lean</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42790">P2279 (109)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake Air System Leak</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42889">P2413 (12)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Exhaust Gas Recirculation (EGR) System Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42916">P2422 (117)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Evaporative Emission (EVAP) Canister Vent Shut Valve Stuck Closed Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42046">P2610 (132)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Powertrain Control Module (PCM) Ignition Off Internal Timer Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43021">P2623 (197)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">High Pressure Fuel Pump Spill Valve Malfunction</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43128">P2646 (22)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rocker Arm Oil Pressure Switch Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43142">P2647 (22)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rocker Arm Oil Pressure Switch Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43357">P2648 (21)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rocker Arm Oil Control Solenoid Circuit Low Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42973">P2649 (21)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Rocker Arm Oil Control Solenoid Circuit High Voltage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42194">P2A00 (61)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">○</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Air Fuel Ratio (A/F) Sensor (Sensor 1) Circuit Range/Performance Problem</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43032">U0029 (126)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">F-CAN Malfunction (BUS-OFF (Powertrain Control Module (PCM)))</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42271">U0122</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">F-CAN Malfunction (Powertrain Control Module (PCM)-VSA Modulator-Control Unit)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42538">U0131</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">F-CAN Malfunction (Powertrain Control Module (PCM)-EPS Control Unit)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42935">U0155 (126)</a></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">F-CAN Malfunction (Powertrain Control Module (PCM)-Gauge Control Module)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">ON</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43227">U0129E</a>*<sup>1</sup></p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―――</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">F-CAN Malfunction (Powertrain Control Module (PCM)-Power Control Unit (PCU))</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">OFF</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">NOTE: The above DTCs are indicated when the PGM-FI system is selected with the HDS.</p>
+        <p class="bodyText">Some automatic transmission DTCs cause the MIL to come on. If the MIL is on and no DTCs are indicated in the PGM-FI system, select the A/T system, and check for automatic transmission DTCs.</p>
+        <p class="bodyText">*: These DTCs are indicated by a blinking MIL when the SCS line is jumped with the HDS. Some DTCs do not cause the MIL to blink when the SCS line is jumped; these DTCs are shown in the gauge display.</p>
+        <p class="bodyText">*1: With keyless access system</p>
+        <p class="bodyText">*2: M/T</p>
+        <p class="bodyText">*3: CVT </p>
+        <p class="bodyText">*4: M/T with keyless access system </p>
+        <p class="bodyText">*5: With A/C</p>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 9438,
+            ArticleId: 155342,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

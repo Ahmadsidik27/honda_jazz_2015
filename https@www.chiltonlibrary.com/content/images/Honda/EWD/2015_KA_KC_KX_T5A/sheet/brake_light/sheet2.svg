@@ -1,0 +1,1698 @@
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:mlx="../../../../schemas.honda.com/lc-extensions/default.htm" xmlns:xlink="http://www.w3.org/1999/xlink" font-family="Arial" height="1077.5" onload="svgfig_onLoad('system')" viewBox="0 0 755 1077.5" width="755">
+  <mlx:info>
+    <mlx:diagram_name>Brake Lights</mlx:diagram_name>
+    <mlx:component_name>brake_light</mlx:component_name>
+    <mlx:sheet_name>sheet2</mlx:sheet_name>
+    <mlx:diagram_type>System Circuit</mlx:diagram_type>
+    <mlx:create_timestamp>2015-4-9 19-2-44</mlx:create_timestamp>
+    <mlx:update_timestamp>2015-4-9 19-2-44</mlx:update_timestamp>
+  </mlx:info>
+  <g id="layer1">
+    <g id="node_15" mlx:type="NetGroup">
+      <g id="node_16" mlx:circuit_name="BATTERY_+" mlx:harness_drawing_no="32416-T5R -DUMMY" mlx:harness_mark="--" mlx:harness_name="Terminal" mlx:name="N$52255" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="">
+        <g id="node_17" mlx:name="V$202V$200" mlx:type="Segment">
+          <polyline fill="none" id="node_18" points="35 32.5, 92.5 32.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_19" mlx:link_vertex_id="node_20" mlx:name="V$202" mlx:type="Vertex_V"/>
+          <g id="node_21" mlx:link_vertex_id="node_22" mlx:name="V$200" mlx:type="Vertex_V"/>
+        </g>
+      </g>
+      <g id="node_23" mlx:circuit_name="STOP_LT" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:harness_mark="TH" mlx:harness_name="Tailgate Wire Harness" mlx:name="N$52272" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="LG">
+        <g id="node_24" mlx:name="V$2623V$209" mlx:type="Segment">
+          <polyline fill="none" id="node_25" points="395 662.5, 395 602.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_25c_reference" mlx:link_draw_id="node_25c_entity" mlx:type="DrawReference"/>
+          <g id="node_26" mlx:link_vertex_id="node_27" mlx:name="V$2623" mlx:type="Vertex_V"/>
+          <g id="node_28" mlx:link_vertex_id="node_29" mlx:name="V$209" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_25c_entity" mlx:link_draw_id="node_25c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_25c" mlx:wire_color_cloned="True" points="395 662.5, 395 602.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+      </g>
+      <g id="node_30" mlx:circuit_name="GND" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:harness_mark="TH" mlx:harness_name="Tailgate Wire Harness" mlx:name="N$52273" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="B">
+        <g id="node_31" mlx:name="V$2621V$221" mlx:type="Segment">
+          <polyline fill="none" id="node_32" points="395 692.5, 395 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_33" mlx:link_vertex_id="node_34" mlx:name="V$2621" mlx:type="Vertex_V"/>
+          <g id="node_35" mlx:link_vertex_id="" mlx:name="V$221" mlx:type="Vertex_V">
+            <g id="node_36_reference" mlx:link_draw_id="node_36_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_37" mlx:name="V$225V$224" mlx:type="Segment">
+          <polyline fill="none" id="node_38" points="485 752.5, 485 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_39" mlx:link_vertex_id="node_40" mlx:name="V$225" mlx:type="Vertex_V"/>
+          <g id="node_41" mlx:link_vertex_id="" mlx:name="V$224" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_42" mlx:name="V$224V$222" mlx:type="Segment">
+          <polyline fill="none" id="node_43" points="485 722.5, 425 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_44" mlx:link_vertex_id="" mlx:name="V$224" mlx:type="Vertex_V"/>
+          <g id="node_45" mlx:link_vertex_id="" mlx:name="V$222" mlx:type="Vertex_V">
+            <g id="node_46_reference" mlx:link_draw_id="node_46_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_47" mlx:name="V$216V$222" mlx:type="Segment">
+          <polyline fill="none" id="node_48" points="425 752.5, 425 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_49" mlx:link_vertex_id="node_50" mlx:name="V$216" mlx:type="Vertex_V"/>
+          <g id="node_51" mlx:link_vertex_id="" mlx:name="V$222" mlx:type="Vertex_V">
+            <g id="node_52_reference" mlx:link_draw_id="node_46_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_53" mlx:name="V$222V$221" mlx:type="Segment">
+          <polyline fill="none" id="node_54" points="425 722.5, 395 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_55" mlx:link_vertex_id="" mlx:name="V$222" mlx:type="Vertex_V">
+            <g id="node_56_reference" mlx:link_draw_id="node_46_entity" mlx:type="DrawReference"/>
+          </g>
+          <g id="node_57" mlx:link_vertex_id="" mlx:name="V$221" mlx:type="Vertex_V">
+            <g id="node_58_reference" mlx:link_draw_id="node_36_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_59" mlx:name="V$221V$218" mlx:type="Segment">
+          <polyline fill="none" id="node_60" points="395 722.5, 395 812.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_61" mlx:link_vertex_id="" mlx:name="V$221" mlx:type="Vertex_V">
+            <g id="node_62_reference" mlx:link_draw_id="node_36_entity" mlx:type="DrawReference"/>
+          </g>
+          <g id="node_63" mlx:link_vertex_id="node_64" mlx:name="V$218" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_36_entity" mlx:link_draw_id="node_36_reference,node_58_reference,node_62_reference" mlx:type="DrawEntity">
+          <circle cx="395" cy="722.5" fill="black" id="node_36" r="2" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        </g>
+        <g id="node_46_entity" mlx:link_draw_id="node_46_reference,node_52_reference,node_56_reference" mlx:type="DrawEntity">
+          <circle cx="425" cy="722.5" fill="black" id="node_46" r="2" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        </g>
+      </g>
+      <g id="node_65" mlx:circuit_name="STOP_LT" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:harness_mark="BI" mlx:harness_name="Floor Wire Harness" mlx:name="N$52257" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="LG">
+        <g id="node_66" mlx:name="V$240V$241" mlx:type="Segment">
+          <polyline fill="none" id="node_67" points="125 662.5, 125 542.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_67c_reference" mlx:link_draw_id="node_67c_entity" mlx:type="DrawReference"/>
+          <g id="node_68" mlx:link_vertex_id="node_69" mlx:name="V$240" mlx:type="Vertex_V"/>
+          <g id="node_70" mlx:link_vertex_id="" mlx:name="V$241" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_71" mlx:name="V$241V$242" mlx:type="Segment">
+          <polyline fill="none" id="node_72" points="125 542.5, 395 542.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_72c_reference" mlx:link_draw_id="node_72c_entity" mlx:type="DrawReference"/>
+          <g id="node_73" mlx:link_vertex_id="" mlx:name="V$241" mlx:type="Vertex_V"/>
+          <g id="node_74" mlx:link_vertex_id="" mlx:name="V$242" mlx:type="Vertex_V">
+            <g id="node_75_reference" mlx:link_draw_id="node_75_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_76" mlx:name="V$243V$242" mlx:type="Segment">
+          <polyline fill="none" id="node_77" points="395 600, 395 542.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_77c_reference" mlx:link_draw_id="node_77c_entity" mlx:type="DrawReference"/>
+          <g id="node_78" mlx:link_vertex_id="node_79" mlx:name="V$243" mlx:type="Vertex_V"/>
+          <g id="node_80" mlx:link_vertex_id="" mlx:name="V$242" mlx:type="Vertex_V">
+            <g id="node_81_reference" mlx:link_draw_id="node_75_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_82" mlx:name="V$238V$239" mlx:type="Segment">
+          <polyline fill="none" id="node_83" points="635 662.5, 635 542.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_83c_reference" mlx:link_draw_id="node_83c_entity" mlx:type="DrawReference"/>
+          <g id="node_84" mlx:link_vertex_id="node_85" mlx:name="V$238" mlx:type="Vertex_V"/>
+          <g id="node_86" mlx:link_vertex_id="" mlx:name="V$239" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_87" mlx:name="V$239V$242" mlx:type="Segment">
+          <polyline fill="none" id="node_88" points="635 542.5, 395 542.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_88c_reference" mlx:link_draw_id="node_88c_entity" mlx:type="DrawReference"/>
+          <g id="node_89" mlx:link_vertex_id="" mlx:name="V$239" mlx:type="Vertex_V"/>
+          <g id="node_90" mlx:link_vertex_id="" mlx:name="V$242" mlx:type="Vertex_V">
+            <g id="node_91_reference" mlx:link_draw_id="node_75_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_92" mlx:name="V$242V$236" mlx:type="Segment">
+          <polyline fill="none" id="node_93" points="395 542.5, 395 425" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_93c_reference" mlx:link_draw_id="node_93c_entity" mlx:type="DrawReference"/>
+          <g id="node_94" mlx:link_vertex_id="" mlx:name="V$242" mlx:type="Vertex_V">
+            <g id="node_95_reference" mlx:link_draw_id="node_75_entity" mlx:type="DrawReference"/>
+          </g>
+          <g id="node_96" mlx:link_vertex_id="node_97" mlx:name="V$236" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_67c_entity" mlx:link_draw_id="node_67c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_67c" mlx:wire_color_cloned="True" points="125 662.5, 125 542.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_72c_entity" mlx:link_draw_id="node_72c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_72c" mlx:wire_color_cloned="True" points="125 542.5, 395 542.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_77c_entity" mlx:link_draw_id="node_77c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_77c" mlx:wire_color_cloned="True" points="395 600, 395 542.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_83c_entity" mlx:link_draw_id="node_83c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_83c" mlx:wire_color_cloned="True" points="635 662.5, 635 542.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_88c_entity" mlx:link_draw_id="node_88c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_88c" mlx:wire_color_cloned="True" points="635 542.5, 395 542.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_93c_entity" mlx:link_draw_id="node_93c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_93c" mlx:wire_color_cloned="True" points="395 542.5, 395 425" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_75_entity" mlx:link_draw_id="node_75_reference,node_81_reference,node_91_reference,node_95_reference" mlx:type="DrawEntity">
+          <circle cx="395" cy="542.5" fill="black" id="node_75" r="2" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        </g>
+      </g>
+      <g id="node_98" mlx:circuit_name="GND" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:harness_mark="BI" mlx:harness_name="Floor Wire Harness" mlx:name="N$52258" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="B">
+        <g id="node_99" mlx:name="V$256V$255" mlx:type="Segment">
+          <polyline fill="none" id="node_100" points="155 752.5, 155 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_101" mlx:link_vertex_id="node_102" mlx:name="V$256" mlx:type="Vertex_V"/>
+          <g id="node_103" mlx:link_vertex_id="" mlx:name="V$255" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_104" mlx:name="V$255V$253" mlx:type="Segment">
+          <polyline fill="none" id="node_105" points="155 722.5, 125 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_106" mlx:link_vertex_id="" mlx:name="V$255" mlx:type="Vertex_V"/>
+          <g id="node_107" mlx:link_vertex_id="" mlx:name="V$253" mlx:type="Vertex_V">
+            <g id="node_108_reference" mlx:link_draw_id="node_108_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_112" mlx:name="V$252V$253" mlx:type="Segment">
+          <polyline fill="none" id="node_113" points="125 872.5, 125 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_114" mlx:link_vertex_id="node_115" mlx:name="V$252" mlx:type="Vertex_V"/>
+          <g id="node_116" mlx:link_vertex_id="" mlx:name="V$253" mlx:type="Vertex_V">
+            <g id="node_117_reference" mlx:link_draw_id="node_108_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_121" mlx:name="V$253V$250" mlx:type="Segment">
+          <polyline fill="none" id="node_122" points="125 722.5, 125 692.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_123" mlx:link_vertex_id="" mlx:name="V$253" mlx:type="Vertex_V">
+            <g id="node_124_reference" mlx:link_draw_id="node_108_entity" mlx:type="DrawReference"/>
+          </g>
+          <g id="node_128" mlx:link_vertex_id="node_129" mlx:name="V$250" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_108_entity" mlx:link_draw_id="node_108_reference,node_117_reference,node_124_reference" mlx:type="DrawEntity">
+          <circle cx="125" cy="722.5" fill="black" id="node_108" r="2" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        </g>
+      </g>
+      <g id="node_130" mlx:circuit_name="GND" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:harness_mark="BI" mlx:harness_name="Floor Wire Harness" mlx:name="N$52259" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="B">
+        <g id="node_131" mlx:name="V$266V$265" mlx:type="Segment">
+          <polyline fill="none" id="node_132" points="635 872.5, 635 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_133" mlx:link_vertex_id="node_134" mlx:name="V$266" mlx:type="Vertex_V"/>
+          <g id="node_138" mlx:link_vertex_id="" mlx:name="V$265" mlx:type="Vertex_V">
+            <g id="node_139_reference" mlx:link_draw_id="node_139_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_140" mlx:name="V$263V$264" mlx:type="Segment">
+          <polyline fill="none" id="node_141" points="665 752.5, 665 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_142" mlx:link_vertex_id="node_143" mlx:name="V$263" mlx:type="Vertex_V"/>
+          <g id="node_144" mlx:link_vertex_id="" mlx:name="V$264" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_145" mlx:name="V$264V$265" mlx:type="Segment">
+          <polyline fill="none" id="node_146" points="665 722.5, 635 722.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_147" mlx:link_vertex_id="" mlx:name="V$264" mlx:type="Vertex_V"/>
+          <g id="node_148" mlx:link_vertex_id="" mlx:name="V$265" mlx:type="Vertex_V">
+            <g id="node_149_reference" mlx:link_draw_id="node_139_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_150" mlx:name="V$265V$261" mlx:type="Segment">
+          <polyline fill="none" id="node_151" points="635 722.5, 635 692.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_152" mlx:link_vertex_id="" mlx:name="V$265" mlx:type="Vertex_V">
+            <g id="node_153_reference" mlx:link_draw_id="node_139_entity" mlx:type="DrawReference"/>
+          </g>
+          <g id="node_154" mlx:link_vertex_id="node_155" mlx:name="V$261" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_139_entity" mlx:link_draw_id="node_139_reference,node_149_reference,node_153_reference" mlx:type="DrawEntity">
+          <circle cx="635" cy="722.5" fill="black" id="node_139" r="2" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        </g>
+      </g>
+      <g id="node_156" mlx:box_drawing_no="38200-T5A -ZZ00-" mlx:box_name="Under-Dash Fuse/Relay Box" mlx:circuit_name="STOP_LT" mlx:name="N$52260" mlx:type="BoxNet">
+        <g id="node_157" mlx:name="V$276V$275" mlx:type="Segment">
+          <polyline fill="none" id="node_158" points="395 332.5, 395 362.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+          <g id="node_159" mlx:link_vertex_id="node_160" mlx:name="V$276" mlx:type="Vertex_V"/>
+          <g id="node_161" mlx:link_vertex_id="" mlx:name="V$275" mlx:type="Vertex_V">
+            <g id="node_162_reference" mlx:link_draw_id="node_162_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_163" mlx:name="V$274V$275" mlx:type="Segment">
+          <polyline fill="none" id="node_164" points="395 422.5, 395 362.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+          <g id="node_165" mlx:link_vertex_id="node_166" mlx:name="V$274" mlx:type="Vertex_V"/>
+          <g id="node_167" mlx:link_vertex_id="" mlx:name="V$275" mlx:type="Vertex_V">
+            <g id="node_168_reference" mlx:link_draw_id="node_162_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_169" mlx:name="V$275V$272" mlx:type="Segment">
+          <polyline fill="none" id="node_170" points="395 362.5, 425 362.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+          <g id="node_171" mlx:link_vertex_id="" mlx:name="V$275" mlx:type="Vertex_V">
+            <g id="node_172_reference" mlx:link_draw_id="node_162_entity" mlx:type="DrawReference"/>
+          </g>
+          <g id="node_173" mlx:link_vertex_id="node_174" mlx:name="V$272" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_162_entity" mlx:link_draw_id="node_162_reference,node_168_reference,node_172_reference" mlx:type="DrawEntity">
+          <circle cx="395" cy="362.5" fill="black" id="node_162" r="2" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        </g>
+      </g>
+      <g id="node_175" mlx:circuit_name="+B_STOP" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:harness_mark="EA" mlx:harness_name="Left Engine Compartment Wire Harness" mlx:name="N$52261" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="G">
+        <g id="node_176" mlx:name="V$283V$282" mlx:type="Segment">
+          <polyline fill="none" id="node_177" points="307.5 32.5, 395 32.5" stroke="green" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_178" mlx:link_vertex_id="node_179" mlx:name="V$283" mlx:type="Vertex_V"/>
+          <g id="node_180" mlx:link_vertex_id="" mlx:name="V$282" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_181" mlx:name="V$282V$280" mlx:type="Segment">
+          <polyline fill="none" id="node_182" points="395 32.5, 395 152.5" stroke="green" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_183" mlx:link_vertex_id="" mlx:name="V$282" mlx:type="Vertex_V"/>
+          <g id="node_184" mlx:link_vertex_id="node_185" mlx:name="V$280" mlx:type="Vertex_V"/>
+        </g>
+      </g>
+      <g id="node_186" mlx:circuit_name="GND" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:harness_mark="BI" mlx:harness_name="Floor Wire Harness" mlx:name="N$52262" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="B">
+        <g id="node_187" mlx:name="V$289V$286" mlx:type="Segment">
+          <polyline fill="none" id="node_188" points="395 815, 395 872.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_189" mlx:link_vertex_id="node_190" mlx:name="V$289" mlx:type="Vertex_V"/>
+          <g id="node_191" mlx:link_vertex_id="node_192" mlx:name="V$286" mlx:type="Vertex_V"/>
+        </g>
+      </g>
+      <g id="node_196" mlx:circuit_name="STOP_LT" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:harness_mark="EA" mlx:harness_name="Left Engine Compartment Wire Harness" mlx:name="N$52263" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="LG">
+        <g id="node_197" mlx:name="V$296V$295" mlx:type="Segment">
+          <polyline fill="none" id="node_198" points="215 362.5, 215 242.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_198c_reference" mlx:link_draw_id="node_198c_entity" mlx:type="DrawReference"/>
+          <g id="node_199" mlx:link_vertex_id="node_200" mlx:name="V$296" mlx:type="Vertex_V"/>
+          <g id="node_201" mlx:link_vertex_id="" mlx:name="V$295" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_202" mlx:name="V$295V$294" mlx:type="Segment">
+          <polyline fill="none" id="node_203" points="215 242.5, 395 242.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_203c_reference" mlx:link_draw_id="node_203c_entity" mlx:type="DrawReference"/>
+          <g id="node_204" mlx:link_vertex_id="" mlx:name="V$295" mlx:type="Vertex_V"/>
+          <g id="node_205" mlx:link_vertex_id="" mlx:name="V$294" mlx:type="Vertex_V">
+            <g id="node_206_reference" mlx:link_draw_id="node_206_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_207" mlx:name="V$293V$294" mlx:type="Segment">
+          <polyline fill="none" id="node_208" points="395 330, 395 242.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_208c_reference" mlx:link_draw_id="node_208c_entity" mlx:type="DrawReference"/>
+          <g id="node_209" mlx:link_vertex_id="node_210" mlx:name="V$293" mlx:type="Vertex_V"/>
+          <g id="node_211" mlx:link_vertex_id="" mlx:name="V$294" mlx:type="Vertex_V">
+            <g id="node_212_reference" mlx:link_draw_id="node_206_entity" mlx:type="DrawReference"/>
+          </g>
+        </g>
+        <g id="node_213" mlx:name="V$294V$291" mlx:type="Segment">
+          <polyline fill="none" id="node_214" points="395 242.5, 395 182.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_214c_reference" mlx:link_draw_id="node_214c_entity" mlx:type="DrawReference"/>
+          <g id="node_215" mlx:link_vertex_id="" mlx:name="V$294" mlx:type="Vertex_V">
+            <g id="node_216_reference" mlx:link_draw_id="node_206_entity" mlx:type="DrawReference"/>
+          </g>
+          <g id="node_217" mlx:link_vertex_id="node_218" mlx:name="V$291" mlx:type="Vertex_V"/>
+        </g>
+        <g id="node_198c_entity" mlx:link_draw_id="node_198c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_198c" mlx:wire_color_cloned="True" points="215 362.5, 215 242.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_203c_entity" mlx:link_draw_id="node_203c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_203c" mlx:wire_color_cloned="True" points="215 242.5, 395 242.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_208c_entity" mlx:link_draw_id="node_208c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_208c" mlx:wire_color_cloned="True" points="395 330, 395 242.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_214c_entity" mlx:link_draw_id="node_214c_reference" mlx:type="DrawEntity">
+          <polyline fill="none" id="node_214c" mlx:wire_color_cloned="True" points="395 242.5, 395 182.5" stroke="lightGreen" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.575"/>
+        </g>
+        <g id="node_206_entity" mlx:link_draw_id="node_206_reference,node_212_reference,node_216_reference" mlx:type="DrawEntity">
+          <circle cx="395" cy="242.5" fill="black" id="node_206" r="2" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        </g>
+      </g>
+      <g id="node_219" mlx:box_drawing_no="38250-T5A -ZZ00-" mlx:box_name="Under-Hood Fuse/Relay Box" mlx:circuit_name="+B_STOP" mlx:name="N$52264" mlx:type="BoxNet">
+        <g id="node_220" mlx:name="V$303V$301" mlx:type="Segment">
+          <polyline fill="none" id="node_221" points="282.5 32.5, 305 32.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+          <g id="node_222" mlx:link_vertex_id="node_223" mlx:name="V$303" mlx:type="Vertex_V"/>
+          <g id="node_224" mlx:link_vertex_id="node_225" mlx:name="V$301" mlx:type="Vertex_V"/>
+        </g>
+      </g>
+      <g id="node_226" mlx:box_drawing_no="38250-T5A -ZZ00-" mlx:box_name="Under-Hood Fuse/Relay Box" mlx:circuit_name="+B_RB_MAIN" mlx:name="N$52265" mlx:type="BoxNet">
+        <g id="node_227" mlx:name="V$307V$305" mlx:type="Segment">
+          <polyline fill="none" id="node_228" points="245 32.5, 267.5 32.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+          <g id="node_229" mlx:link_vertex_id="node_230" mlx:name="V$307" mlx:type="Vertex_V"/>
+          <g id="node_231" mlx:link_vertex_id="node_232" mlx:name="V$305" mlx:type="Vertex_V"/>
+        </g>
+      </g>
+      <g id="node_233" mlx:circuit_name="+B_MAIN(ENG)" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:harness_mark="EA" mlx:harness_name="Left Engine Compartment Wire Harness" mlx:name="N$52266" mlx:type="HarnessNet" mlx:unknown_wire_color="" mlx:wire_color="B">
+        <g id="node_234" mlx:name="V$311V$309" mlx:type="Segment">
+          <polyline fill="none" id="node_235" points="242.5 32.5, 157.5 32.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+          <g id="node_236" mlx:link_vertex_id="node_237" mlx:name="V$311" mlx:type="Vertex_V"/>
+          <g id="node_238" mlx:link_vertex_id="node_239" mlx:name="V$309" mlx:type="Vertex_V"/>
+        </g>
+      </g>
+      <g id="node_240" mlx:box_drawing_no="38240-T5A -ZZ00-Y1" mlx:box_name="12 Volt Battery Terminal Fuse Box" mlx:circuit_name="RB_MAIN2" mlx:name="N$52267" mlx:type="BoxNet">
+        <g id="node_241" mlx:name="V$315V$313" mlx:type="Segment">
+          <polyline fill="none" id="node_242" points="155 32.5, 132.5 32.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+          <g id="node_243" mlx:link_vertex_id="node_244" mlx:name="V$315" mlx:type="Vertex_V"/>
+          <g id="node_245" mlx:link_vertex_id="node_246" mlx:name="V$313" mlx:type="Vertex_V"/>
+        </g>
+      </g>
+      <g id="node_247" mlx:box_drawing_no="38240-T5A -ZZ00-Y1" mlx:box_name="12 Volt Battery Terminal Fuse Box" mlx:circuit_name="BATT" mlx:name="N$52268" mlx:type="BoxNet">
+        <g id="node_248" mlx:name="V$319V$317" mlx:type="Segment">
+          <polyline fill="none" id="node_249" points="95 32.5, 117.5 32.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+          <g id="node_250" mlx:link_vertex_id="node_251" mlx:name="V$319" mlx:type="Vertex_V"/>
+          <g id="node_252" mlx:link_vertex_id="node_253" mlx:name="V$317" mlx:type="Vertex_V"/>
+        </g>
+      </g>
+    </g>
+    <g id="node_254" mlx:type="InstanceGroup">
+      <g id="node_255" mlx:name="I$51375" mlx:type="Ground">
+        <g id="T|5" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|4" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|3" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|2" mlx:name="Tooltip2" mlx:tooltip_text="Ground" mlx:type="Tooltip"/>
+        <g id="T|1" mlx:name="Tooltip1" mlx:tooltip_text="G503" mlx:type="Tooltip"/>
+        <polyline fill="none" id="node_256" points="123.5 879.5, 126.5 879.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_257" points="125 872.5, 125 875" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_258" points="121 875, 129 875" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_259" points="121.75 876.5, 128.25 876.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_260" points="122.75 878, 127.25 878" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_261" mlx:name="T$4993" mlx:prop_name="EARTH_NO" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_262" text-anchor="middle" transform="rotate(0,125,887.457)" x="125" y="887.457">G503</text>
+        </g>
+        <g id="node_288" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_289" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_290" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="Wjkx" mlx:circuit_terminal_no="WjkxQTAwMg==" mlx:coupler_parts_no="32321-S3N -0030" mlx:ground_no="G503" mlx:harness_connect_name="R05EX0ZMT09SX1JMKDEp" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="P$335" mlx:org_coupler_parts_no="32321-S3N -0030" mlx:pin_name="R05E" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="125" cy="872.5" fill="black" id="node_291" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_115" mlx:link_vertex_id="node_114" mlx:name="V$252" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_255d0" mlx:component_name="Body &gt; Floor (Left Side)" mlx:name="3D_Link" mlx:svgfile="422a_floor_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_373" mlx:name="I$51376" mlx:type="Ground">
+        <g id="T|10" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|9" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|8" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|7" mlx:name="Tooltip2" mlx:tooltip_text="Ground" mlx:type="Tooltip"/>
+        <g id="T|6" mlx:name="Tooltip1" mlx:tooltip_text="G504" mlx:type="Tooltip"/>
+        <polyline fill="none" id="node_374" points="633.5 879.5, 636.5 879.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_375" points="635 872.5, 635 875" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_376" points="631 875, 639 875" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_377" points="631.75 876.5, 638.25 876.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_378" points="632.75 878, 637.25 878" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_379" mlx:name="T$4994" mlx:prop_name="EARTH_NO" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_380" text-anchor="middle" transform="rotate(0,635,887.457)" x="635" y="887.457">G504</text>
+        </g>
+        <g id="node_406" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_407" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_408" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="Wjky" mlx:circuit_terminal_no="WjkyQTAwMg==" mlx:coupler_parts_no="32321-S3N -0030" mlx:ground_no="G504" mlx:harness_connect_name="R05EX0ZMT09SX1JSKDEp" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="P$392" mlx:org_coupler_parts_no="32321-S3N -0030" mlx:pin_name="R05E" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="635" cy="872.5" fill="black" id="node_409" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_134" mlx:link_vertex_id="node_133" mlx:name="V$266" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_373d0" mlx:component_name="Body &gt; Floor (Right Side)" mlx:name="3D_Link" mlx:svgfile="432a_floor_r_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_494" mlx:name="I$51377" mlx:type="Ground">
+        <g id="T|15" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|14" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|13" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|12" mlx:name="Tooltip2" mlx:tooltip_text="Ground" mlx:type="Tooltip"/>
+        <g id="T|11" mlx:name="Tooltip1" mlx:tooltip_text="G503" mlx:type="Tooltip"/>
+        <polyline fill="none" id="node_495" points="393.5 879.5, 396.5 879.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_496" points="395 872.5, 395 875" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_497" points="391 875, 399 875" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_498" points="391.75 876.5, 398.25 876.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_499" points="392.75 878, 397.25 878" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_500" mlx:name="T$4995" mlx:prop_name="EARTH_NO" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_501" text-anchor="middle" transform="rotate(0,395,887.457)" x="395" y="887.457">G503</text>
+        </g>
+        <g id="node_527" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_528" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_529" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_530" mlx:component_name="low_o" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_531" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="WlQy" mlx:circuit_terminal_no="WlQyQQ==" mlx:coupler_parts_no="32321-S10 -0030-H1" mlx:ground_no="G503" mlx:harness_connect_name="R05EX0ZMT09SX1JMKDQp" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="P$430" mlx:org_coupler_parts_no="32321-S10 -0030-H1" mlx:pin_name="R05E" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="872.5" fill="black" id="node_532" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_614" mlx:name="T$433" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_615" text-anchor="start" transform="rotate(0,397.5,843.039)" x="397.5" y="843.039">[BI]</text>
+          </g>
+          <g id="node_617" mlx:name="T$431" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_618" text-anchor="start" transform="rotate(0,397.5,849.914)" x="397.5" y="849.914">BLK</text>
+          </g>
+          <g id="node_192" mlx:link_vertex_id="node_191" mlx:name="V$286" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_494d0" mlx:component_name="Body &gt; Floor (Left Side)" mlx:name="3D_Link" mlx:svgfile="422a_floor_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_623" mlx:name="I$51378" mlx:type="HarnessUnitBalloon" mlx:unit_name="12 Volt Battery" mlx:unit_name_disp="12 Volt Battery">
+        <circle cx="31.25" cy="32.5" fill="LightGrey" id="node_624c" mlx:wire_color_cloned="True" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <circle cx="31.25" cy="32.5" fill="none" id="node_624" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_625" points="35 32.5, 33.75 32.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_626" points="31.25 30, 31.25 35" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <g id="node_627" mlx:name="T$4997" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_628" text-anchor="start" transform="rotate(0,20,55.539)" x="20" y="55.539">Battery</text>
+        </g>
+        <g id="node_630" mlx:name="T$4996" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_631" text-anchor="start" transform="rotate(0,20,49.914)" x="20" y="49.914">12 Volt </text>
+        </g>
+        <g id="node_651" mlx:component_name="charg" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_652" mlx:component_name="energy" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_653" mlx:component_name="power" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_654" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_655" mlx:cavity_no="1" mlx:circuit_name="BATTERY_+" mlx:circuit_no="QkEw" mlx:circuit_terminal_no="QkEwQQ==" mlx:coupler_no="(+)" mlx:coupler_parts_no="DM" mlx:harness_connect_name="QkFUVEVSWQ==" mlx:harness_drawing_no="32416-T5R -DUMMY" mlx:name="P$471" mlx:org_coupler_parts_no="DM" mlx:pin_name="QkFUVEVSWV8r" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="35" cy="32.5" fill="black" id="node_656" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_657" mlx:name="T$5001" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_658" text-anchor="start" transform="rotate(0,41.25,28.75)" x="41.25" y="28.75">(+)</text>
+          </g>
+          <g id="node_663" mlx:name="T$4999" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_664" text-anchor="start" transform="rotate(0,41.25,41.164)" x="41.25" y="41.164">1</text>
+          </g>
+          <g id="node_672" mlx:name="T$502" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_673" text-anchor="end" transform="rotate(0,35,32.5)" x="35" y="32.5"/>
+          </g>
+          <g id="node_20" mlx:link_vertex_id="node_19" mlx:name="V$202" mlx:type="Vertex_P"/>
+        </g>
+      </g>
+      <g id="node_744" mlx:name="I$51379" mlx:type="Unit" mlx:unit_link_info="U|Left Lower Taillight" mlx:unit_name="Left Lower Taillight" mlx:unit_parts_no="" mlx:unit_search_info="Left Lower Taillight">
+        <g id="T|20" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|19" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|18" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|17" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|16" mlx:name="Tooltip1" mlx:tooltip_text="Left Lower Taillight" mlx:type="Tooltip"/>
+        <polygon fill="LightGrey" id="node_749c" mlx:wire_color_cloned="True" points="122.5 681.25, 127.5 681.25, 125 686.25, 122.5 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="125" cy="683.75" fill="LightGrey" id="node_751c" mlx:wire_color_cloned="True" r="5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <rect fill="LightGrey" height="30" id="node_745c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="20" x="115" y="662.5"/>
+        <rect fill="none" height="30" id="node_745" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="20" x="115" y="662.5"/>
+        <polyline fill="none" id="node_746" points="125 667.5, 127.5 668.125, 122.5 669.375, 127.5 670.625, 122.5 671.875, 127.5 673.125, 122.5 674.375, 125 675" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_747" points="125 662.5, 125 667.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_748" points="125 675, 125 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polygon fill="none" id="node_749" points="122.5 681.25, 127.5 681.25, 125 686.25, 122.5 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_750" points="122.5 686.25, 127.5 686.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="125" cy="683.75" fill="none" id="node_751" r="5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_752" points="125 686.25, 125 692.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_753" mlx:name="T$5005" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_754" text-anchor="start" transform="rotate(0,137.5,684.289)" x="137.5" y="684.289"/>
+        </g>
+        <g id="node_756" mlx:name="T$5004" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_757" text-anchor="start" transform="rotate(0,137.5,678.664)" x="137.5" y="678.664">Taillight</text>
+        </g>
+        <g id="node_759" mlx:name="T$5003" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_760" text-anchor="start" transform="rotate(0,137.5,673.039)" x="137.5" y="673.039">Lower </text>
+        </g>
+        <g id="node_762" mlx:name="T$5002" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_763" text-anchor="start" transform="rotate(0,137.5,667.414)" x="137.5" y="667.414">Left </text>
+        </g>
+        <g id="node_795" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_796" mlx:box_drawing_no="" mlx:cavity_no="2" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNCMDAw" mlx:coupler_no="" mlx:coupler_parts_no="91703-PHM -0030-H1" mlx:harness_connect_name="TF9UQUlML1NUT1BfTFQ=" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:link_pin_id="node_797" mlx:name="P$664" mlx:org_coupler_parts_no="91703-PHM -0030-H1" mlx:pin_name="U1RPUA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="125" cy="662.5" fill="black" id="node_798" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_799" mlx:name="T$5009" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_800" text-anchor="end" transform="rotate(0,121.25,660)" x="121.25" y="660"/>
+          </g>
+          <g id="node_805" mlx:name="T$5007" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_806" text-anchor="start" transform="rotate(0,128.75,660)" x="128.75" y="660">2</text>
+          </g>
+          <g id="node_814" mlx:name="T$693" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_815" text-anchor="start" transform="rotate(0,125,662.5)" x="125" y="662.5"/>
+          </g>
+          <g id="node_69" mlx:link_vertex_id="node_68" mlx:name="V$240" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_889" mlx:box_drawing_no="" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="Wjkx" mlx:circuit_terminal_no="WjkxQTAwMQ==" mlx:coupler_no="" mlx:coupler_parts_no="91703-PHM -0030-H1" mlx:harness_connect_name="TF9UQUlML1NUT1BfTFQ=" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:link_pin_id="node_890" mlx:name="P$695" mlx:org_coupler_parts_no="91703-PHM -0030-H1" mlx:pin_name="R05E" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="125" cy="692.5" fill="black" id="node_891" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_892" mlx:name="T$5013" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_893" text-anchor="end" transform="rotate(0,121.25,699.914)" x="121.25" y="699.914"/>
+          </g>
+          <g id="node_898" mlx:name="T$5011" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_899" text-anchor="start" transform="rotate(0,128.75,699.914)" x="128.75" y="699.914">1</text>
+          </g>
+          <g id="node_907" mlx:name="T$726" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_908" text-anchor="start" transform="rotate(0,125,692.5)" x="125" y="692.5"/>
+          </g>
+          <g id="node_982" mlx:name="T$701" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_983" text-anchor="start" transform="rotate(0,127.5,796.789)" x="127.5" y="796.789">[BI]</text>
+          </g>
+          <g id="node_985" mlx:name="T$700" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_986" text-anchor="start" transform="rotate(0,127.5,803.664)" x="127.5" y="803.664">BLK</text>
+          </g>
+          <g id="node_129" mlx:link_vertex_id="node_128" mlx:name="V$250" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_744d0" mlx:component_name="Body &gt; Floor (Left Side)" mlx:name="3D_Link" mlx:svgfile="421a_floor_l_c.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_988" mlx:name="I$51380" mlx:type="Unit" mlx:unit_link_info="U|Right Lower Taillight" mlx:unit_name="Right Lower Taillight" mlx:unit_parts_no="" mlx:unit_search_info="Right Lower Taillight">
+        <g id="T|25" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|24" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|23" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|22" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|21" mlx:name="Tooltip1" mlx:tooltip_text="Right Lower Taillight" mlx:type="Tooltip"/>
+        <polygon fill="LightGrey" id="node_993c" mlx:wire_color_cloned="True" points="632.5 681.25, 637.5 681.25, 635 686.25, 632.5 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="635" cy="683.75" fill="LightGrey" id="node_995c" mlx:wire_color_cloned="True" r="5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <rect fill="LightGrey" height="30" id="node_989c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="20" x="625" y="662.5"/>
+        <rect fill="none" height="30" id="node_989" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="20" x="625" y="662.5"/>
+        <polyline fill="none" id="node_990" points="635 667.5, 637.5 668.125, 632.5 669.375, 637.5 670.625, 632.5 671.875, 637.5 673.125, 632.5 674.375, 635 675" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_991" points="635 662.5, 635 667.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_992" points="635 675, 635 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polygon fill="none" id="node_993" points="632.5 681.25, 637.5 681.25, 635 686.25, 632.5 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_994" points="632.5 686.25, 637.5 686.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="635" cy="683.75" fill="none" id="node_995" r="5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_996" points="635 686.25, 635 692.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_997" mlx:name="T$5017" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_998" text-anchor="start" transform="rotate(0,647.5,684.289)" x="647.5" y="684.289"/>
+        </g>
+        <g id="node_1000" mlx:name="T$5016" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1001" text-anchor="start" transform="rotate(0,647.5,678.664)" x="647.5" y="678.664">Taillight</text>
+        </g>
+        <g id="node_1003" mlx:name="T$5015" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1004" text-anchor="start" transform="rotate(0,647.5,673.039)" x="647.5" y="673.039">Lower </text>
+        </g>
+        <g id="node_1006" mlx:name="T$5014" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1007" text-anchor="start" transform="rotate(0,647.5,667.414)" x="647.5" y="667.414">Right </text>
+        </g>
+        <g id="node_1039" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1040" mlx:box_drawing_no="" mlx:cavity_no="2" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNC" mlx:coupler_no="" mlx:coupler_parts_no="91703-PHM -0030-H1" mlx:harness_connect_name="Ul9UQUlML1NUT1BfTFQ=" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:link_pin_id="node_1041" mlx:name="P$743" mlx:org_coupler_parts_no="91703-PHM -0030-H1" mlx:pin_name="U1RPUA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="635" cy="662.5" fill="black" id="node_1042" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_1043" mlx:name="T$5021" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1044" text-anchor="end" transform="rotate(0,631.25,660)" x="631.25" y="660"/>
+          </g>
+          <g id="node_1049" mlx:name="T$5019" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1050" text-anchor="start" transform="rotate(0,638.75,660)" x="638.75" y="660">2</text>
+          </g>
+          <g id="node_1061" mlx:name="T$771" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_1062" text-anchor="end" transform="rotate(0,635,662.5)" x="635" y="662.5"/>
+          </g>
+          <g id="node_85" mlx:link_vertex_id="node_84" mlx:name="V$238" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_1133" mlx:box_drawing_no="" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="Wjky" mlx:circuit_terminal_no="WjkyQTAwMQ==" mlx:coupler_no="" mlx:coupler_parts_no="91703-PHM -0030-H1" mlx:harness_connect_name="Ul9UQUlML1NUT1BfTFQ=" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:link_pin_id="node_1134" mlx:name="P$774" mlx:org_coupler_parts_no="91703-PHM -0030-H1" mlx:pin_name="R05E" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="635" cy="692.5" fill="black" id="node_1135" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_1136" mlx:name="T$5025" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1137" text-anchor="end" transform="rotate(0,631.25,699.914)" x="631.25" y="699.914"/>
+          </g>
+          <g id="node_1142" mlx:name="T$5023" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1143" text-anchor="start" transform="rotate(0,638.75,699.914)" x="638.75" y="699.914">1</text>
+          </g>
+          <g id="node_1151" mlx:name="T$805" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_1152" text-anchor="end" transform="rotate(0,635,692.5)" x="635" y="692.5"/>
+          </g>
+          <g id="node_1226" mlx:name="T$780" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1227" text-anchor="start" transform="rotate(0,637.5,796.789)" x="637.5" y="796.789">[BI]</text>
+          </g>
+          <g id="node_1229" mlx:name="T$779" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1230" text-anchor="start" transform="rotate(0,637.5,803.664)" x="637.5" y="803.664">BLK</text>
+          </g>
+          <g id="node_155" mlx:link_vertex_id="node_154" mlx:name="V$261" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_988d0" mlx:component_name="Body &gt; Floor (Right Side)" mlx:name="3D_Link" mlx:svgfile="431a_floor_r_c.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_1232" mlx:name="I$51381" mlx:type="HarnessUnitBalloon" mlx:unit_name="Tailgate Outer Handle Switch" mlx:unit_name_disp="Tailgate Outer Handle Switch">
+        <circle cx="425" cy="756.25" fill="LightGrey" id="node_1233c" mlx:wire_color_cloned="True" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <circle cx="425" cy="756.25" fill="none" id="node_1233" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_1234" points="425 752.5, 425 753.75" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_1235" points="422.5 756.25, 427.5 756.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <g id="node_1236" mlx:name="T$5032" mlx:prop_name="DISPLAY7" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1237" text-anchor="start" transform="rotate(0,425,799.914)" x="425" y="799.914"/>
+        </g>
+        <g id="node_1239" mlx:name="T$5031" mlx:prop_name="DISPLAY6" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1240" text-anchor="start" transform="rotate(0,425,794.289)" x="425" y="794.289"/>
+        </g>
+        <g id="node_1242" mlx:name="T$5030" mlx:prop_name="DISPLAY5" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1243" text-anchor="start" transform="rotate(0,425,788.664)" x="425" y="788.664"/>
+        </g>
+        <g id="node_1245" mlx:name="T$5029" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1246" text-anchor="start" transform="rotate(0,425,783.039)" x="425" y="783.039">Switch</text>
+        </g>
+        <g id="node_1248" mlx:name="T$5028" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1249" text-anchor="start" transform="rotate(0,425,777.414)" x="425" y="777.414">Handle </text>
+        </g>
+        <g id="node_1251" mlx:name="T$5027" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1252" text-anchor="start" transform="rotate(0,425,771.789)" x="425" y="771.789">Outer </text>
+        </g>
+        <g id="node_1254" mlx:name="T$5026" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1255" text-anchor="start" transform="rotate(0,425,766.164)" x="425" y="766.164">Tailgate </text>
+        </g>
+        <g id="node_1275" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1276" mlx:cavity_no="2" mlx:circuit_name="GND" mlx:circuit_no="WlQy" mlx:circuit_terminal_no="WlQyQg==" mlx:coupler_no="" mlx:coupler_parts_no="91766-TF0 -0030-H1" mlx:harness_connect_name="VC9HX09QRU5fU1c=" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:name="P$821" mlx:org_coupler_parts_no="91766-TF0 -0030-H1" mlx:pin_name="R05E" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="425" cy="752.5" fill="black" id="node_1277" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_1278" mlx:name="T$5036" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1279" text-anchor="end" transform="rotate(0,421.25,752.5)" x="421.25" y="752.5"/>
+          </g>
+          <g id="node_1284" mlx:name="T$5034" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1285" text-anchor="start" transform="rotate(0,428.75,752.5)" x="428.75" y="752.5">2</text>
+          </g>
+          <g id="node_1290" mlx:name="T$850" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_1291" text-anchor="end" transform="rotate(0,425,754.5475)" x="425" y="754.5475"/>
+          </g>
+          <g id="node_50" mlx:link_vertex_id="node_49" mlx:name="V$216" mlx:type="Vertex_P"/>
+        </g>
+      </g>
+      <g id="node_1365" mlx:name="I$51382" mlx:type="HarnessUnitBalloon" mlx:unit_name="Left Rear Turn Signal Light" mlx:unit_name_disp="Left Rear Turn Signal Light">
+        <circle cx="155" cy="756.25" fill="LightGrey" id="node_1366c" mlx:wire_color_cloned="True" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <circle cx="155" cy="756.25" fill="none" id="node_1366" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_1367" points="155 752.5, 155 753.75" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_1368" points="152.5 756.25, 157.5 756.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <g id="node_1369" mlx:name="T$5042" mlx:prop_name="DISPLAY6" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1370" text-anchor="start" transform="rotate(0,155,794.289)" x="155" y="794.289"/>
+        </g>
+        <g id="node_1372" mlx:name="T$5041" mlx:prop_name="DISPLAY5" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1373" text-anchor="start" transform="rotate(0,155,788.664)" x="155" y="788.664">Light</text>
+        </g>
+        <g id="node_1375" mlx:name="T$5040" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1376" text-anchor="start" transform="rotate(0,155,783.039)" x="155" y="783.039">Signal </text>
+        </g>
+        <g id="node_1378" mlx:name="T$5039" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1379" text-anchor="start" transform="rotate(0,155,777.414)" x="155" y="777.414">Turn </text>
+        </g>
+        <g id="node_1381" mlx:name="T$5038" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1382" text-anchor="start" transform="rotate(0,155,771.789)" x="155" y="771.789">Rear </text>
+        </g>
+        <g id="node_1384" mlx:name="T$5037" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1385" text-anchor="start" transform="rotate(0,155,766.164)" x="155" y="766.164">Left </text>
+        </g>
+        <g id="node_1405" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1406" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1407" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="Wjkx" mlx:circuit_terminal_no="WjkxQTAwMA==" mlx:coupler_no="" mlx:coupler_parts_no="91702-R40 -0030-H1" mlx:harness_connect_name="TF9SUl9UVVJOKFNJREVfTUFSS0VSKQ==" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="P$864" mlx:org_coupler_parts_no="91702-R40 -0030-H1" mlx:pin_name="LQ==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="155" cy="752.5" fill="black" id="node_1408" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_1409" mlx:name="T$5046" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1410" text-anchor="end" transform="rotate(0,151.25,752.5)" x="151.25" y="752.5"/>
+          </g>
+          <g id="node_1415" mlx:name="T$5044" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1416" text-anchor="start" transform="rotate(0,158.75,752.5)" x="158.75" y="752.5">1</text>
+          </g>
+          <g id="node_1421" mlx:name="T$893" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_1422" text-anchor="end" transform="rotate(0,155,754.5475)" x="155" y="754.5475"/>
+          </g>
+          <g id="node_102" mlx:link_vertex_id="node_101" mlx:name="V$256" mlx:type="Vertex_P"/>
+        </g>
+      </g>
+      <g id="node_1496" mlx:name="I$51383" mlx:type="HarnessUnitBalloon" mlx:unit_name="Right Rear Turn Signal Light" mlx:unit_name_disp="Right Rear Turn Signal Light">
+        <circle cx="665" cy="756.25" fill="LightGrey" id="node_1497c" mlx:wire_color_cloned="True" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <circle cx="665" cy="756.25" fill="none" id="node_1497" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_1498" points="665 752.5, 665 753.75" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_1499" points="662.5 756.25, 667.5 756.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <g id="node_1500" mlx:name="T$5052" mlx:prop_name="DISPLAY6" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1501" text-anchor="start" transform="rotate(0,665,794.289)" x="665" y="794.289"/>
+        </g>
+        <g id="node_1503" mlx:name="T$5051" mlx:prop_name="DISPLAY5" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1504" text-anchor="start" transform="rotate(0,665,788.664)" x="665" y="788.664">Light</text>
+        </g>
+        <g id="node_1506" mlx:name="T$5050" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1507" text-anchor="start" transform="rotate(0,665,783.039)" x="665" y="783.039">Signal </text>
+        </g>
+        <g id="node_1509" mlx:name="T$5049" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1510" text-anchor="start" transform="rotate(0,665,777.414)" x="665" y="777.414">Turn </text>
+        </g>
+        <g id="node_1512" mlx:name="T$5048" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1513" text-anchor="start" transform="rotate(0,665,771.789)" x="665" y="771.789">Rear </text>
+        </g>
+        <g id="node_1515" mlx:name="T$5047" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_1516" text-anchor="start" transform="rotate(0,665,766.164)" x="665" y="766.164">Right </text>
+        </g>
+        <g id="node_1536" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1537" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1538" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="Wjky" mlx:circuit_terminal_no="WjkyQTAwMA==" mlx:coupler_no="" mlx:coupler_parts_no="91702-R40 -0030-H1" mlx:harness_connect_name="Ul9SUl9UVVJOKFNJREVfTUFSS0VSKQ==" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="P$907" mlx:org_coupler_parts_no="91702-R40 -0030-H1" mlx:pin_name="LQ==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="665" cy="752.5" fill="black" id="node_1539" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_1540" mlx:name="T$5056" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1541" text-anchor="end" transform="rotate(0,661.25,752.5)" x="661.25" y="752.5"/>
+          </g>
+          <g id="node_1546" mlx:name="T$5054" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1547" text-anchor="start" transform="rotate(0,668.75,752.5)" x="668.75" y="752.5">1</text>
+          </g>
+          <g id="node_1555" mlx:name="T$935" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_1556" text-anchor="end" transform="rotate(0,665,754.5475)" x="665" y="754.5475"/>
+          </g>
+          <g id="node_143" mlx:link_vertex_id="node_142" mlx:name="V$263" mlx:type="Vertex_P"/>
+        </g>
+      </g>
+      <g id="node_1627" mlx:box_name="12 Volt Battery Terminal Fuse Box" mlx:box_name_disp="12 Volt Battery Terminal Fuse Box" mlx:name="I$51384" mlx:type="HarnessBoxCoupler">
+        <g id="T|30" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|29" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|28" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|27" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|26" mlx:name="Tooltip1" mlx:tooltip_text="T13" mlx:type="Tooltip"/>
+        <rect fill="white" height="10" id="node_1628c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="2.5" x="92.5" y="27.5"/>
+        <rect fill="none" height="10" id="node_1628" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="2.5" x="92.5" y="27.5"/>
+        <g id="node_1677" mlx:component_name="acc_socket" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1678" mlx:component_name="ambient" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1679" mlx:component_name="at_gear" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1680" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1681" mlx:component_name="audio" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1682" mlx:component_name="back_up_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1683" mlx:component_name="cable" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1684" mlx:component_name="charg" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1685" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1686" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1687" mlx:component_name="dash" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1688" mlx:component_name="defog" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1689" mlx:component_name="dlc" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1690" mlx:component_name="energy" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1691" mlx:component_name="entry" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1692" mlx:component_name="eps" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1693" mlx:component_name="etcs" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1694" mlx:component_name="evap" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1695" mlx:component_name="fans" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1696" mlx:component_name="fog" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1697" mlx:component_name="fuel_sup" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1698" mlx:component_name="gauge" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1699" mlx:component_name="head_lights" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1700" mlx:component_name="horn" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1701" mlx:component_name="hvac" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1702" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1703" mlx:component_name="ignition" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1704" mlx:component_name="immobi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1705" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1706" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1707" mlx:component_name="lane_w" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1708" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1709" mlx:component_name="low_o" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1710" mlx:component_name="mil" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1711" mlx:component_name="moon_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1712" mlx:component_name="navi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1713" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1714" mlx:component_name="pcm_p_g" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1715" mlx:component_name="pgm_fi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1716" mlx:component_name="power" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1717" mlx:component_name="power_g" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1718" mlx:component_name="power_m" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1719" mlx:component_name="power_w" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1720" mlx:component_name="reverse_lock" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1721" mlx:component_name="seat_heat" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1722" mlx:component_name="srs" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1723" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1724" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1725" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1726" mlx:component_name="wiper_w" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1727" mlx:component_name="batt_term" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_1728" mlx:cavity_no="1" mlx:circuit_name="BATTERY_+" mlx:circuit_no="QkEw" mlx:circuit_terminal_no="QkEwQg==" mlx:coupler_no="T13" mlx:coupler_parts_no="32416-T5R -0030" mlx:harness_connect_name="QkFUVEVSWV9URVJNSU5BTA==" mlx:harness_drawing_no="32416-T5R -DUMMY" mlx:ident_symbol="BOX_OUT" mlx:name="P$952" mlx:org_coupler_parts_no="32416-T5R -0030" mlx:pin_name="QkFUVEVSWV8r" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="92.5" cy="32.5" fill="black" id="node_1729" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_1730" mlx:name="T$5068" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1731" text-anchor="end" transform="rotate(0,90.8268,30.8333)" x="90.8268" y="30.8333">T13</text>
+          </g>
+          <g id="node_1736" mlx:name="T$5066" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1737" text-anchor="end" transform="rotate(0,90.8268,39.0872)" x="90.8268" y="39.0872">1</text>
+          </g>
+          <g id="node_1808" mlx:name="T$962" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_1809" text-anchor="end" transform="rotate(270,94.5475,32.5)" x="94.5475" y="32.5"/>
+          </g>
+          <g id="node_1820" mlx:name="T$958" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1821" text-anchor="start" transform="rotate(0,58.125,23.664)" x="58.125" y="23.664">[--]</text>
+          </g>
+          <g id="node_1823" mlx:name="T$957" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1824" text-anchor="start" transform="rotate(0,63.75,30.539)" x="63.75" y="30.539"/>
+          </g>
+          <g id="node_22" mlx:link_vertex_id="node_21" mlx:name="V$200" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_1826" mlx:box_drawing_no="38240-T5A -ZZ00-Y1" mlx:cavity_no="1" mlx:circuit_name="BATT" mlx:circuit_no="QkEw" mlx:circuit_terminal_no="QkEwQQ==" mlx:coupler_no="T13" mlx:coupler_parts_no="DM" mlx:harness_connect_name="QkFUVEVSWV9URVJNSU5BTA==" mlx:ident_symbol="BOX_IN" mlx:name="P$986" mlx:org_coupler_parts_no="DM" mlx:pin_name="QkFUVA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="95" cy="32.5" fill="black" id="node_1827" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_251" mlx:link_vertex_id="node_250" mlx:name="V$319" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_1627d0" mlx:component_name="Engine Compartment &gt; Engine (Left Side)" mlx:name="3D_Link" mlx:svgfile="212b_engine_l_h.svgz" mlx:type="3DLink"/>
+        <g id="node_1627d1" mlx:component_name="Engine Compartment &gt; Engine (Left Side)" mlx:name="3D_Link" mlx:svgfile="212a_engine_l_h.svgz" mlx:type="3DLink"/>
+        <g id="node_1627d2" mlx:component_name="Fuse/Relay Boxes &gt; 12 Volt Battery Terminal Fuse Box" mlx:name="3D_Link" mlx:svgfile="110a_batt_f.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_1918" mlx:box_name="Under-Dash Fuse/Relay Box" mlx:box_name_disp="Under-Dash Fuse/Relay Box" mlx:name="I$51385" mlx:type="HarnessBoxCoupler">
+        <g id="T|35" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|34" mlx:name="Tooltip4" mlx:tooltip_text="Under-Dash Fuse/Relay Box Connector N (52P)" mlx:type="Tooltip"/>
+        <g id="T|33" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|32" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|31" mlx:name="Tooltip1" mlx:tooltip_text="N" mlx:type="Tooltip"/>
+        <rect fill="white" height="2.5" id="node_1919c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="10" x="390" y="422.5"/>
+        <rect fill="none" height="2.5" id="node_1919" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="10" x="390" y="422.5"/>
+        <g id="node_1965" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_1966" mlx:component_name="under_d" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_1967" mlx:cavity_no="15" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNS" mlx:coupler_no="N" mlx:coupler_parts_no="91835-T5A -0030-H1" mlx:harness_connect_name="Ri9CT1goRkxPT1Ip" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:ident_symbol="BOX_OUT" mlx:name="P$1035" mlx:org_coupler_parts_no="91835-T5A -0030-H1" mlx:pin_name="U1RPUF9MVA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="425" fill="black" id="node_1968" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_1969" mlx:name="T$5079" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1970" text-anchor="end" transform="rotate(0,393.3268,431.5872)" x="393.3268" y="431.5872">N</text>
+          </g>
+          <g id="node_1975" mlx:name="T$5077" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_1976" text-anchor="start" transform="rotate(0,396.6667,431.5872)" x="396.6667" y="431.5872">15</text>
+          </g>
+          <g id="node_2047" mlx:name="T$1045" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_2048" text-anchor="start" transform="rotate(0,395,425)" x="395" y="425"/>
+          </g>
+          <g id="node_2059" mlx:name="T$1041" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2060" text-anchor="start" transform="rotate(0,305,533.039)" x="305" y="533.039">[BI]</text>
+          </g>
+          <g id="node_2062" mlx:name="T$1040" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2063" text-anchor="start" transform="rotate(0,305,539.914)" x="305" y="539.914">LT_GRN</text>
+          </g>
+          <g id="node_97" mlx:link_vertex_id="node_96" mlx:name="V$236" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_2065" mlx:box_drawing_no="38200-T5A -ZZ00-" mlx:cavity_no="15" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNS" mlx:coupler_no="N" mlx:coupler_parts_no="DM" mlx:harness_connect_name="Ri9CT1goRkxPT1Ip" mlx:ident_symbol="BOX_IN" mlx:name="P$1068" mlx:org_coupler_parts_no="DM" mlx:pin_name="U1RPUF9MVA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="422.5" fill="black" id="node_2066" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_166" mlx:link_vertex_id="node_165" mlx:name="V$274" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_1918d0" mlx:component_name="Fuse/Relay Boxes &gt; Under-Dash Fuse/Relay Box &gt; Front Side" mlx:name="3D_Link" mlx:svgfile="131a_dr_under_d_f.svgz" mlx:type="3DLink"/>
+        <g id="node_1918d1" mlx:component_name="Body &gt; Floor (Left Side)" mlx:name="3D_Link" mlx:svgfile="422a_floor_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_2157" mlx:box_name="Under-Dash Fuse/Relay Box" mlx:box_name_disp="Under-Dash Fuse/Relay Box" mlx:name="I$51386" mlx:type="HarnessBoxCoupler">
+        <g id="T|40" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|39" mlx:name="Tooltip4" mlx:tooltip_text="Under-Dash Fuse/Relay Box Connector Q (40P)" mlx:type="Tooltip"/>
+        <g id="T|38" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|37" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|36" mlx:name="Tooltip1" mlx:tooltip_text="Q" mlx:type="Tooltip"/>
+        <rect fill="white" height="2.5" id="node_2158c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="10" x="390" y="330"/>
+        <rect fill="none" height="2.5" id="node_2158" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="10" x="390" y="330"/>
+        <g id="node_2204" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2205" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2206" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2207" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2208" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2209" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2210" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2211" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2212" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2213" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2214" mlx:component_name="under_d" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_2215" mlx:cavity_no="11" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNM" mlx:coupler_no="Q" mlx:coupler_parts_no="91833-T5A -0030-H1" mlx:harness_connect_name="Ri9CT1goTF9DQUJJTik=" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:ident_symbol="BOX_OUT" mlx:name="P$1115" mlx:org_coupler_parts_no="91833-T5A -0030-H1" mlx:pin_name="U1RPUF9MVA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="330" fill="black" id="node_2216" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_2217" mlx:name="T$5090" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2218" text-anchor="end" transform="rotate(0,393.3268,328.3333)" x="393.3268" y="328.3333">Q</text>
+          </g>
+          <g id="node_2223" mlx:name="T$5088" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2224" text-anchor="start" transform="rotate(0,396.6667,328.3333)" x="396.6667" y="328.3333">11</text>
+          </g>
+          <g id="node_2295" mlx:name="T$1123" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_2296" text-anchor="end" transform="rotate(0,395,332.0475)" x="395" y="332.0475"/>
+          </g>
+          <g id="node_210" mlx:link_vertex_id="node_209" mlx:name="V$293" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_2307" mlx:box_drawing_no="38200-T5A -ZZ00-" mlx:cavity_no="11" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNM" mlx:coupler_no="Q" mlx:coupler_parts_no="DM" mlx:harness_connect_name="Ri9CT1goTF9DQUJJTik=" mlx:ident_symbol="BOX_IN" mlx:name="P$1146" mlx:org_coupler_parts_no="DM" mlx:pin_name="U1RPUF9MVA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="332.5" fill="black" id="node_2308" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_160" mlx:link_vertex_id="node_159" mlx:name="V$276" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_2157d0" mlx:component_name="Fuse/Relay Boxes &gt; Under-Dash Fuse/Relay Box &gt; Front Side" mlx:name="3D_Link" mlx:svgfile="131a_dr_under_d_f.svgz" mlx:type="3DLink"/>
+        <g id="node_2157d1" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="232a_cabin_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_2399" mlx:box_name="Under-Hood Fuse/Relay Box" mlx:box_name_disp="Under-Hood Fuse/Relay Box" mlx:name="I$51387" mlx:type="HarnessBoxCoupler">
+        <g id="T|45" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|44" mlx:name="Tooltip4" mlx:tooltip_text="Under-Hood Fuse/Relay Box Connector" mlx:type="Tooltip"/>
+        <g id="T|43" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|42" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|41" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="white" height="10" id="node_2400c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="2.5" x="305" y="27.5"/>
+        <rect fill="none" height="10" id="node_2400" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="2.5" x="305" y="27.5"/>
+        <g id="node_2443" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2444" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2445" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2446" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2447" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2448" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2449" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2450" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2451" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2452" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2453" mlx:component_name="under_h" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_2454" mlx:cavity_no="63" mlx:circuit_name="+B_STOP" mlx:circuit_no="Qjkw" mlx:circuit_terminal_no="QjkwQlo=" mlx:coupler_no="" mlx:coupler_parts_no="38250-T5A -0030-H1" mlx:harness_connect_name="Ui9CT1goUEVUKQ==" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:ident_symbol="BOX_OUT" mlx:name="P$1192" mlx:org_coupler_parts_no="38250-T5A -0030-H1" mlx:pin_name="K0JfU1RPUA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="307.5" cy="32.5" fill="black" id="node_2455" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_2456" mlx:name="T$5100" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2457" text-anchor="start" transform="rotate(0,309.1667,30.8333)" x="309.1667" y="30.8333"/>
+          </g>
+          <g id="node_2462" mlx:name="T$5098" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2463" text-anchor="start" transform="rotate(0,309.1667,39.0872)" x="309.1667" y="39.0872">63</text>
+          </g>
+          <g id="node_2534" mlx:name="T$1200" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_2535" text-anchor="start" transform="rotate(270,307.5,32.5)" x="307.5" y="32.5"/>
+          </g>
+          <g id="node_179" mlx:link_vertex_id="node_178" mlx:name="V$283" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_2546" mlx:box_drawing_no="38250-T5A -ZZ00-" mlx:cavity_no="63" mlx:circuit_name="+B_STOP" mlx:circuit_no="Qjkw" mlx:circuit_terminal_no="QjkwQQ==" mlx:coupler_no="" mlx:coupler_parts_no="DM" mlx:harness_connect_name="Ui9CT1goUEVUKQ==" mlx:ident_symbol="BOX_IN" mlx:name="P$1223" mlx:org_coupler_parts_no="DM" mlx:pin_name="K0JfU1RPUA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="305" cy="32.5" fill="black" id="node_2547" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_225" mlx:link_vertex_id="node_224" mlx:name="V$301" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_2399d0" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="232a_cabin_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_2638" mlx:name="I$51388" mlx:type="MiddleCoupler">
+        <g id="T|50" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|49" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|48" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|47" mlx:name="Tooltip2" mlx:tooltip_text="In-line Connector" mlx:type="Tooltip"/>
+        <g id="T|46" mlx:name="Tooltip1" mlx:tooltip_text="C125" mlx:type="Tooltip"/>
+        <polyline fill="none" id="node_2639" points="390 602.5, 390 600" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_2640" points="397.5 600, 392.5 600" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_2641" points="400 602.5, 390 602.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_2642" points="400 602.5, 400 600" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_2643" mlx:name="T$5102" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_2644" text-anchor="end" transform="rotate(0,387.5,603.707)" x="387.5" y="603.707">C125</text>
+        </g>
+        <g id="node_2658" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2659" mlx:cavity_no="11" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNM" mlx:coupler_no="C125" mlx:coupler_parts_no="91771-T2A -0030-H1" mlx:gender="MESU" mlx:harness_connect_name="RkxPT1IvVC1HQVRF" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:name="P$1261" mlx:org_coupler_parts_no="91771-T2A -0030-H1" mlx:pin_group_no="20131125172227_0_34_388185829" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="602.5" fill="black" id="node_2660" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_2661" mlx:name="T$5104" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2662" text-anchor="start" transform="rotate(0,396.5078,608.664)" x="396.5078" y="608.664">11</text>
+          </g>
+          <g id="node_2667" mlx:name="T$2447" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2668" text-anchor="start" transform="rotate(0,397.5,633.664)" x="397.5" y="633.664">LT_GRN</text>
+          </g>
+          <g id="node_2670" mlx:name="T$2446" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2671" text-anchor="start" transform="rotate(0,397.5,626.789)" x="397.5" y="626.789">[TH]</text>
+          </g>
+          <g id="node_2739" mlx:name="T$1268" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_2740" text-anchor="start" transform="rotate(0,395,602.5)" x="395" y="602.5"/>
+          </g>
+          <g id="node_29" mlx:link_vertex_id="node_28" mlx:name="V$209" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_2754" mlx:cavity_no="11" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNM" mlx:coupler_no="C125" mlx:coupler_parts_no="91787-T2A -0030-H1" mlx:gender="OSU" mlx:harness_connect_name="RkxPT1IvVC1HQVRF" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="P$1292" mlx:org_coupler_parts_no="91787-T2A -0030-H1" mlx:pin_group_no="20131125172227_0_34_388185829" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="600" fill="black" id="node_2755" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_2828" mlx:name="T$1297" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_2829" text-anchor="start" transform="rotate(0,395,600)" x="395" y="600"/>
+          </g>
+          <g id="node_79" mlx:link_vertex_id="node_78" mlx:name="V$243" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_2638d0" mlx:component_name="Body &gt; Floor (Left Side)" mlx:name="3D_Link" mlx:svgfile="422a_floor_l_h.svgz" mlx:type="3DLink"/>
+        <g id="node_2638d1" mlx:component_name="Body &gt; Tailgate" mlx:name="3D_Link" mlx:svgfile="452b_tailgate_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_2843" mlx:name="I$51389" mlx:type="MiddleCoupler">
+        <g id="T|55" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|54" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|53" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|52" mlx:name="Tooltip2" mlx:tooltip_text="In-line Connector" mlx:type="Tooltip"/>
+        <g id="T|51" mlx:name="Tooltip1" mlx:tooltip_text="C125" mlx:type="Tooltip"/>
+        <polyline fill="none" id="node_2844" points="400 812.5, 400 815" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_2845" points="392.5 815, 397.5 815" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_2846" points="390 812.5, 400 812.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_2847" points="390 812.5, 390 815" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_2848" mlx:name="T$5106" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_2849" text-anchor="end" transform="rotate(0,387.5,816.207)" x="387.5" y="816.207">C125</text>
+        </g>
+        <g id="node_2863" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2864" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2865" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2866" mlx:component_name="low_o" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_2867" mlx:cavity_no="17" mlx:circuit_name="GND" mlx:circuit_no="WlQy" mlx:circuit_terminal_no="WlQyVA==" mlx:coupler_no="C125" mlx:coupler_parts_no="91771-T2A -0030-H1" mlx:gender="MESU" mlx:harness_connect_name="RkxPT1IvVC1HQVRF" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:name="P$1328" mlx:org_coupler_parts_no="91771-T2A -0030-H1" mlx:pin_group_no="20131125172227_0_35_14800918" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="812.5" fill="black" id="node_2868" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_2869" mlx:name="T$5108" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2870" text-anchor="start" transform="rotate(0,396.5078,811.25)" x="396.5078" y="811.25">17</text>
+          </g>
+          <g id="node_2875" mlx:name="T$2449" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2876" text-anchor="start" transform="rotate(0,397.5,773.664)" x="397.5" y="773.664">BLK</text>
+          </g>
+          <g id="node_2878" mlx:name="T$2448" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_2879" text-anchor="start" transform="rotate(0,397.5,766.789)" x="397.5" y="766.789">[TH]</text>
+          </g>
+          <g id="node_2947" mlx:name="T$1335" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_2948" text-anchor="end" transform="rotate(0,395,814.5475)" x="395" y="814.5475"/>
+          </g>
+          <g id="node_64" mlx:link_vertex_id="node_63" mlx:name="V$218" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_2962" mlx:cavity_no="17" mlx:circuit_name="GND" mlx:circuit_no="WlQy" mlx:circuit_terminal_no="WlQyVA==" mlx:coupler_no="C125" mlx:coupler_parts_no="91787-T2A -0030-H1" mlx:gender="OSU" mlx:harness_connect_name="RkxPT1IvVC1HQVRF" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="P$1358" mlx:org_coupler_parts_no="91787-T2A -0030-H1" mlx:pin_group_no="20131125172227_0_35_14800918" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="815" fill="black" id="node_2963" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_3036" mlx:name="T$1363" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_3037" text-anchor="end" transform="rotate(0,395,817.0475)" x="395" y="817.0475"/>
+          </g>
+          <g id="node_190" mlx:link_vertex_id="node_189" mlx:name="V$289" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_2843d0" mlx:component_name="Body &gt; Floor (Left Side)" mlx:name="3D_Link" mlx:svgfile="422a_floor_l_h.svgz" mlx:type="3DLink"/>
+        <g id="node_2843d1" mlx:component_name="Body &gt; Tailgate" mlx:name="3D_Link" mlx:svgfile="452b_tailgate_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_3051" mlx:name="I$51390" mlx:type="Unit" mlx:unit_link_info="U|Brake Pedal Position Switch" mlx:unit_name="Brake Pedal Position Switch" mlx:unit_parts_no="" mlx:unit_search_info="Brake Pedal Position Switch">
+        <g id="T|60" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|59" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|58" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|57" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|56" mlx:name="Tooltip1" mlx:tooltip_text="Brake Pedal Position Switch" mlx:type="Tooltip"/>
+        <polygon fill="LightGrey" id="node_3056c" mlx:wire_color_cloned="True" points="390.625 168.125, 388.75 166.875, 388.75 168.75, 390.625 168.125" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="387.5" cy="170" fill="LightGrey" id="node_3062c" mlx:wire_color_cloned="True" r="0.625" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="402.5" cy="170" fill="LightGrey" id="node_3061c" mlx:wire_color_cloned="True" r="0.625" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="395" cy="160" fill="LightGrey" id="node_3060c" mlx:wire_color_cloned="True" r="0.625" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <rect fill="LightGrey" height="30" id="node_3052c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="45" x="380" y="152.5"/>
+        <rect fill="none" height="30" id="node_3052" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="45" x="380" y="152.5"/>
+        <polyline fill="none" id="node_3053" points="395 152.5, 395 160" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_3054" points="395 160, 388.75 168.75" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <path d="M 387.5,170 A 12.5,12.5 0 0 0 402.5,170" fill="none" id="node_3055" stroke="black" stroke-dasharray="2.5 1.66666666666667" stroke-linejoin="round" stroke-width="0.32"/>
+        <polygon fill="black" id="node_3056" points="390.625 168.125, 388.75 166.875, 388.75 168.75, 390.625 168.125" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_3057" points="402.5 170, 402.5 175" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_3058" points="402.5 175, 395 175" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_3059" points="395 175, 395 182.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="395" cy="160" fill="black" id="node_3060" r="0.625" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="402.5" cy="170" fill="black" id="node_3061" r="0.625" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="387.5" cy="170" fill="black" id="node_3062" r="0.625" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_3063" mlx:name="T$5113" mlx:prop_name="DISPLAY5" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3064" text-anchor="start" transform="rotate(0,427.5,179.914)" x="427.5" y="179.914"/>
+        </g>
+        <g id="node_3066" mlx:name="T$5112" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3067" text-anchor="start" transform="rotate(0,427.5,174.289)" x="427.5" y="174.289">Switch</text>
+        </g>
+        <g id="node_3069" mlx:name="T$5111" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3070" text-anchor="start" transform="rotate(0,427.5,168.664)" x="427.5" y="168.664">Position </text>
+        </g>
+        <g id="node_3072" mlx:name="T$5110" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3073" text-anchor="start" transform="rotate(0,427.5,163.039)" x="427.5" y="163.039">Pedal </text>
+        </g>
+        <g id="node_3075" mlx:name="T$5109" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3076" text-anchor="start" transform="rotate(0,427.5,157.414)" x="427.5" y="157.414">Brake </text>
+        </g>
+        <g id="node_3099" mlx:name="T$1401" mlx:prop_name="UNIT_INFORMATION_01" mlx:type="PropertyText">
+          <text fill="black" font-size="4.9" id="node_3100" text-anchor="end" transform="rotate(0,385,170)" x="385" y="170">0</text>
+        </g>
+        <g id="node_3102" mlx:name="T$1399" mlx:prop_name="UNIT_INFORMATION_02" mlx:type="PropertyText">
+          <text fill="black" font-size="4.9" id="node_3103" text-anchor="start" transform="rotate(0,405,170)" x="405" y="170">1</text>
+        </g>
+        <g id="node_3105" mlx:name="T$1397" mlx:prop_name="UNIT_INFORMATION_03" mlx:type="PropertyText">
+          <text fill="black" font-size="4.9" id="node_3106" text-anchor="start" transform="rotate(0,397.5,180)" x="397.5" y="180">1=Pressed</text>
+        </g>
+        <g id="node_3117" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3118" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3119" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3120" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3121" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3122" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3123" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3124" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3125" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3126" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3127" mlx:box_drawing_no="" mlx:cavity_no="1" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNBMDAx" mlx:coupler_no="" mlx:coupler_parts_no="91771-TY0 -0030-H1" mlx:harness_connect_name="U1RPUF9TVyhMRUQtTk9fRVNCKQ==" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:link_pin_id="node_3128" mlx:name="P$1410" mlx:org_coupler_parts_no="91771-TY0 -0030-H1" mlx:pin_name="Tk8t" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="182.5" fill="black" id="node_3129" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_3130" mlx:name="T$5117" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3131" text-anchor="end" transform="rotate(0,391.25,189.914)" x="391.25" y="189.914"/>
+          </g>
+          <g id="node_3136" mlx:name="T$5115" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3137" text-anchor="start" transform="rotate(0,398.75,189.914)" x="398.75" y="189.914">1</text>
+          </g>
+          <g id="node_3145" mlx:name="T$1441" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_3146" text-anchor="end" transform="rotate(0,395,182.5)" x="395" y="182.5"/>
+          </g>
+          <g id="node_3220" mlx:name="T$1416" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3221" text-anchor="start" transform="rotate(0,305,233.039)" x="305" y="233.039">[EA]</text>
+          </g>
+          <g id="node_3223" mlx:name="T$1415" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3224" text-anchor="start" transform="rotate(0,305,239.914)" x="305" y="239.914">LT_GRN</text>
+          </g>
+          <g id="node_218" mlx:link_vertex_id="node_217" mlx:name="V$291" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_3226" mlx:box_drawing_no="" mlx:cavity_no="2" mlx:circuit_name="+B_STOP" mlx:circuit_no="Qjkw" mlx:circuit_terminal_no="QjkwQjAwMA==" mlx:coupler_no="" mlx:coupler_parts_no="91771-TY0 -0030-H1" mlx:harness_connect_name="U1RPUF9TVyhMRUQtTk9fRVNCKQ==" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:link_pin_id="node_3227" mlx:name="P$1443" mlx:org_coupler_parts_no="91771-TY0 -0030-H1" mlx:pin_name="Tk8r" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="152.5" fill="black" id="node_3228" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_3229" mlx:name="T$5121" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3230" text-anchor="end" transform="rotate(0,391.25,150)" x="391.25" y="150"/>
+          </g>
+          <g id="node_3235" mlx:name="T$5119" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3236" text-anchor="start" transform="rotate(0,398.75,150)" x="398.75" y="150">2</text>
+          </g>
+          <g id="node_3244" mlx:name="T$1474" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_3245" text-anchor="end" transform="rotate(0,395,152.5)" x="395" y="152.5"/>
+          </g>
+          <g id="node_3319" mlx:name="T$1449" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3320" text-anchor="start" transform="rotate(0,397.5,91.789)" x="397.5" y="91.789">[EA]</text>
+          </g>
+          <g id="node_3322" mlx:name="T$1448" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3323" text-anchor="start" transform="rotate(0,397.5,98.664)" x="397.5" y="98.664">GRN</text>
+          </g>
+          <g id="node_185" mlx:link_vertex_id="node_184" mlx:name="V$280" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_3051d0" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="231a_cabin_l_c.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_3325" mlx:name="I$51391" mlx:type="HarnessUnitBalloon" mlx:unit_name="Tailgate Latch Switch" mlx:unit_name_disp="Tailgate Latch Switch">
+        <circle cx="485" cy="756.25" fill="LightGrey" id="node_3326c" mlx:wire_color_cloned="True" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <circle cx="485" cy="756.25" fill="none" id="node_3326" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_3327" points="485 752.5, 485 753.75" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_3328" points="482.5 756.25, 487.5 756.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <g id="node_3329" mlx:name="T$5126" mlx:prop_name="DISPLAY5" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3330" text-anchor="start" transform="rotate(0,485,788.664)" x="485" y="788.664"/>
+        </g>
+        <g id="node_3332" mlx:name="T$5125" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3333" text-anchor="start" transform="rotate(0,485,783.039)" x="485" y="783.039"/>
+        </g>
+        <g id="node_3335" mlx:name="T$5124" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3336" text-anchor="start" transform="rotate(0,485,777.414)" x="485" y="777.414">Switch</text>
+        </g>
+        <g id="node_3338" mlx:name="T$5123" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3339" text-anchor="start" transform="rotate(0,485,771.789)" x="485" y="771.789">Latch </text>
+        </g>
+        <g id="node_3341" mlx:name="T$5122" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3342" text-anchor="start" transform="rotate(0,485,766.164)" x="485" y="766.164">Tailgate </text>
+        </g>
+        <g id="node_3362" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3363" mlx:component_name="low_o" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3364" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="WlQy" mlx:circuit_terminal_no="WlQyQQ==" mlx:coupler_no="" mlx:coupler_parts_no="91764-SLJ -0030-H1" mlx:harness_connect_name="VC9HX1NX" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:name="P$1486" mlx:org_coupler_parts_no="91764-SLJ -0030-H1" mlx:pin_name="R05E" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="485" cy="752.5" fill="black" id="node_3365" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_3366" mlx:name="T$5130" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3367" text-anchor="end" transform="rotate(0,481.25,752.5)" x="481.25" y="752.5"/>
+          </g>
+          <g id="node_3372" mlx:name="T$5128" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3373" text-anchor="start" transform="rotate(0,488.75,752.5)" x="488.75" y="752.5">1</text>
+          </g>
+          <g id="node_3450" mlx:name="T$1492" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_3451" text-anchor="end" transform="rotate(0,485,754.5475)" x="485" y="754.5475"/>
+          </g>
+          <g id="node_40" mlx:link_vertex_id="node_39" mlx:name="V$225" mlx:type="Vertex_P"/>
+        </g>
+      </g>
+      <g id="node_3456" mlx:name="I$51393" mlx:type="BoxUnitBalloon" mlx:unit_name="MICU" mlx:unit_name_disp="MICU">
+        <circle cx="428.75" cy="362.5" fill="LightGrey" id="node_3457c" mlx:wire_color_cloned="True" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <circle cx="428.75" cy="362.5" fill="none" id="node_3457" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_3458" points="425 362.5, 426.25 362.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <polyline fill="none" id="node_3459" points="428.75 365, 428.75 360" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+        <g id="node_3493" mlx:component_name="under_d" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_3494" mlx:box_drawing_no="38200-T5A -ZZ00-" mlx:cavity_no="3" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTMwMDE=" mlx:coupler_parts_no="DM" mlx:harness_connect_name="TUlDVShQQ0Ip" mlx:name="P$1574" mlx:org_coupler_parts_no="DM" mlx:pin_name="U1RPUF9MVA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="425" cy="362.5" fill="black" id="node_3495" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_3496" mlx:name="T$5134" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3497" text-anchor="end" transform="rotate(0,423.3268,360.8346)" x="423.3268" y="360.8346"/>
+          </g>
+          <g id="node_3562" mlx:name="T$1589" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_3563" text-anchor="end" transform="rotate(0,425,364.5475)" x="425" y="364.5475"/>
+          </g>
+          <g id="node_174" mlx:link_vertex_id="node_173" mlx:name="V$272" mlx:type="Vertex_P"/>
+        </g>
+      </g>
+      <g id="node_3592" mlx:amp="10A" mlx:box_name="Under-Hood Fuse/Relay Box" mlx:fuse_name="K0JfU1RPUCgzODI1MC1UNUEgLVpaMDAtKQ==" mlx:fuse_no="B6" mlx:name="I$51394" mlx:type="Fuse" mlx:unit_link_info="F|38250-T5A -ZZ00-|+B_STOP|+B_STOP(38250-T5A -ZZ00-)">
+        <g id="T|65" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|64" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|63" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|62" mlx:name="Tooltip2" mlx:tooltip_text="10A" mlx:type="Tooltip"/>
+        <g id="T|61" mlx:name="Tooltip1" mlx:tooltip_text="B6" mlx:type="Tooltip"/>
+        <circle cx="268.75" cy="32.5" fill="LightGrey" id="node_3595c" mlx:wire_color_cloned="True" r="1.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="281.25" cy="32.5" fill="LightGrey" id="node_3594c" mlx:wire_color_cloned="True" r="1.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <path d="M 270,32.5 A 3.0326,3.0326 0 0 1 275,32.5" fill="none" id="node_3593" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="281.25" cy="32.5" fill="none" id="node_3594" r="1.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="268.75" cy="32.5" fill="none" id="node_3595" r="1.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <path d="M 275,32.5 A 3.0326,3.0326 0 0 0 280,32.5" fill="none" id="node_3596" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_3597" mlx:name="T$5137" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3598" text-anchor="middle" transform="rotate(0,272.5,41.2265)" x="272.5" y="41.2265">B6</text>
+        </g>
+        <g id="node_3603" mlx:name="T$5135" mlx:prop_name="AMP" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_3604" text-anchor="middle" transform="rotate(0,272.5,28.8125)" x="272.5" y="28.8125">10A</text>
+        </g>
+        <g id="node_3636" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3637" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3638" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3639" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3640" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3641" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3642" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3643" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3644" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3645" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3646" mlx:component_name="under_h" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_3647" mlx:box_drawing_no="38250-T5A -ZZ00-" mlx:cavity_no="2" mlx:circuit_name="+B_STOP" mlx:circuit_no="Qjkw" mlx:circuit_terminal_no="QjkwQg==" mlx:coupler_parts_no="DM" mlx:harness_connect_name="K0JfU1RPUA==" mlx:name="P$1625" mlx:org_coupler_parts_no="DM" mlx:pin_name="LQ==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="282.5" cy="32.5" fill="black" id="node_3648" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_3727" mlx:name="T$1630" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_3728" text-anchor="end" transform="rotate(0,282.5,34.5475)" x="282.5" y="34.5475"/>
+          </g>
+          <g id="node_223" mlx:link_vertex_id="node_222" mlx:name="V$303" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_3742" mlx:box_drawing_no="38250-T5A -ZZ00-" mlx:cavity_no="1" mlx:circuit_name="+B_RB_MAIN" mlx:circuit_no="QkEz" mlx:circuit_terminal_no="QkEzSw==" mlx:coupler_parts_no="DM" mlx:harness_connect_name="K0JfU1RPUA==" mlx:name="P$1657" mlx:org_coupler_parts_no="DM" mlx:pin_name="Kw==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="267.5" cy="32.5" fill="black" id="node_3743" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_3822" mlx:name="T$1662" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_3823" text-anchor="end" transform="rotate(0,267.5,34.5475)" x="267.5" y="34.5475"/>
+          </g>
+          <g id="node_232" mlx:link_vertex_id="node_231" mlx:name="V$305" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_3592d0" mlx:component_name="Fuse/Relay Boxes &gt; Under-Hood Fuse/Relay Box &gt; Front Side" mlx:name="3D_Link" mlx:svgfile="141b_under_h_f.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_3837" mlx:box_name="Under-Hood Fuse/Relay Box" mlx:box_name_disp="Under-Hood Fuse/Relay Box" mlx:name="I$51395" mlx:type="HarnessBoxCoupler">
+        <g id="T|70" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|69" mlx:name="Tooltip4" mlx:tooltip_text="Under-Hood Fuse/Relay Box Connector R (2P)" mlx:type="Tooltip"/>
+        <g id="T|68" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|67" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|66" mlx:name="Tooltip1" mlx:tooltip_text="R" mlx:type="Tooltip"/>
+        <rect fill="white" height="10" id="node_3838c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="2.5" x="242.5" y="27.5"/>
+        <rect fill="none" height="10" id="node_3838" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="2.5" x="242.5" y="27.5"/>
+        <g id="node_3881" mlx:component_name="at_gear" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3882" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3883" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3884" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3885" mlx:component_name="etcs" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3886" mlx:component_name="evap" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3887" mlx:component_name="fans" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3888" mlx:component_name="fuel_sup" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3889" mlx:component_name="head_lights" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3890" mlx:component_name="hvac" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3891" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3892" mlx:component_name="ignition" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3893" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3894" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3895" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3896" mlx:component_name="pcm_p_g" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3897" mlx:component_name="pgm_fi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3898" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3899" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3900" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_3901" mlx:component_name="wiper_w" mlx:name="S_Link" mlx:no_link_sheet_name="sheet10,sheet1,sheet2,sheet5,sheet6,sheet7,sheet8,sheet9" mlx:type="SysLink"/>
+        <g id="node_3902" mlx:component_name="under_h" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_3903" mlx:box_drawing_no="38250-T5A -ZZ00-" mlx:cavity_no="1" mlx:circuit_name="+B_RB_MAIN" mlx:circuit_no="QkEz" mlx:circuit_terminal_no="QkEzQQ==" mlx:coupler_no="R" mlx:coupler_parts_no="DM" mlx:harness_connect_name="Ui9CT1goK0Ip" mlx:ident_symbol="BOX_IN" mlx:name="P$1704" mlx:org_coupler_parts_no="DM" mlx:pin_name="K0JfUkJfTUFJTg==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="245" cy="32.5" fill="black" id="node_3904" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_230" mlx:link_vertex_id="node_229" mlx:name="V$307" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_3995" mlx:cavity_no="1" mlx:circuit_name="+B_MAIN(ENG)" mlx:circuit_no="QkEz" mlx:circuit_terminal_no="QkEzQQ==" mlx:coupler_no="R" mlx:coupler_parts_no="91769-T5A -0030-H1" mlx:harness_connect_name="Ui9CT1goK0Ip" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:ident_symbol="BOX_OUT" mlx:name="P$1735" mlx:org_coupler_parts_no="91769-T5A -0030-H1" mlx:pin_name="K0JfTUFJTihFTkcp" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="242.5" cy="32.5" fill="black" id="node_3996" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_3997" mlx:name="T$5147" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_3998" text-anchor="end" transform="rotate(0,240.8255,30.8333)" x="240.8255" y="30.8333">R</text>
+          </g>
+          <g id="node_4003" mlx:name="T$5145" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4004" text-anchor="end" transform="rotate(0,240.8255,39.0872)" x="240.8255" y="39.0872">1</text>
+          </g>
+          <g id="node_4009" mlx:name="T$1765" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_4010" text-anchor="start" transform="rotate(270,242.5,32.5)" x="242.5" y="32.5"/>
+          </g>
+          <g id="node_237" mlx:link_vertex_id="node_236" mlx:name="V$311" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_3837d0" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="232a_cabin_l_h.svgz" mlx:type="3DLink"/>
+        <g id="node_3837d1" mlx:component_name="Fuse/Relay Boxes &gt; Under-Hood Fuse/Relay Box &gt; Back Side" mlx:name="3D_Link" mlx:svgfile="142a_under_h_b.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_4087" mlx:box_name="12 Volt Battery Terminal Fuse Box" mlx:box_name_disp="12 Volt Battery Terminal Fuse Box" mlx:name="I$51396" mlx:type="HarnessBoxCoupler">
+        <g id="T|75" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|74" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|73" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|72" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|71" mlx:name="Tooltip1" mlx:tooltip_text="T3" mlx:type="Tooltip"/>
+        <rect fill="white" height="10" id="node_4088c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="2.5" x="155" y="27.5"/>
+        <rect fill="none" height="10" id="node_4088" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="2.5" x="155" y="27.5"/>
+        <g id="node_4137" mlx:component_name="at_gear" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4138" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4139" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4140" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4141" mlx:component_name="etcs" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4142" mlx:component_name="evap" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4143" mlx:component_name="fans" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4144" mlx:component_name="fuel_sup" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4145" mlx:component_name="head_lights" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4146" mlx:component_name="hvac" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4147" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4148" mlx:component_name="ignition" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4149" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4150" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4151" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4152" mlx:component_name="pcm_p_g" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4153" mlx:component_name="pgm_fi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4154" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4155" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4156" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4157" mlx:component_name="wiper_w" mlx:name="S_Link" mlx:no_link_sheet_name="sheet10,sheet1,sheet2,sheet5,sheet6,sheet7,sheet8,sheet9" mlx:type="SysLink"/>
+        <g id="node_4158" mlx:component_name="batt_term" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_4159" mlx:cavity_no="1" mlx:circuit_name="+B_MAIN(ENG)" mlx:circuit_no="QkEz" mlx:circuit_terminal_no="QkEzQTAwMA==" mlx:coupler_no="T3" mlx:coupler_parts_no="32124-T5A -9010-Y1" mlx:harness_connect_name="QkZUKEVOR184MEEp" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:ident_symbol="BOX_OUT" mlx:name="P$1780" mlx:org_coupler_parts_no="32124-T5A -9010-Y1" mlx:pin_name="K0JfTUFJTihFTkcp" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="157.5" cy="32.5" fill="black" id="node_4160" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_4161" mlx:name="T$5159" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4162" text-anchor="start" transform="rotate(0,159.1667,30.8333)" x="159.1667" y="30.8333">T3</text>
+          </g>
+          <g id="node_4167" mlx:name="T$5157" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4168" text-anchor="start" transform="rotate(0,159.1667,39.0872)" x="159.1667" y="39.0872">1</text>
+          </g>
+          <g id="node_4197" mlx:name="T$1804" mlx:prop_name="WIRE_COLOR_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4198" text-anchor="start" transform="rotate(0,200,30.539)" x="200" y="30.539">BLK</text>
+          </g>
+          <g id="node_4200" mlx:name="T$1799" mlx:prop_name="HARN_KIGOU_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4201" text-anchor="start" transform="rotate(0,200,23.664)" x="200" y="23.664">[EA]</text>
+          </g>
+          <g id="node_4203" mlx:name="T$1798" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_4204" text-anchor="end" transform="rotate(270,157.5,32.5)" x="157.5" y="32.5"/>
+          </g>
+          <g id="node_239" mlx:link_vertex_id="node_238" mlx:name="V$309" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_4257" mlx:box_drawing_no="38240-T5A -ZZ00-Y1" mlx:cavity_no="1" mlx:circuit_name="RB_MAIN2" mlx:circuit_no="QkEz" mlx:circuit_terminal_no="QkEzQQ==" mlx:coupler_no="T3" mlx:coupler_parts_no="DM" mlx:harness_connect_name="QkZUKEVOR184MEEp" mlx:ident_symbol="BOX_IN" mlx:name="P$1813" mlx:org_coupler_parts_no="DM" mlx:pin_name="UkJfTUFJTjI=" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="155" cy="32.5" fill="black" id="node_4258" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_244" mlx:link_vertex_id="node_243" mlx:name="V$315" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_4087d0" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="232a_cabin_l_h.svgz" mlx:type="3DLink"/>
+        <g id="node_4087d1" mlx:component_name="Fuse/Relay Boxes &gt; 12 Volt Battery Terminal Fuse Box" mlx:name="3D_Link" mlx:svgfile="110a_batt_f.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_4349" mlx:amp="80A" mlx:box_name="12 Volt Battery Terminal Fuse Box" mlx:fuse_name="RU5HXzgwQQ==" mlx:fuse_no="A3" mlx:name="I$51397" mlx:type="Fuse" mlx:unit_link_info="F|38240-T5A -ZZ00-Y1|ENG_80A|ENG_80A">
+        <g id="T|80" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|79" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|78" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|77" mlx:name="Tooltip2" mlx:tooltip_text="80A" mlx:type="Tooltip"/>
+        <g id="T|76" mlx:name="Tooltip1" mlx:tooltip_text="A3" mlx:type="Tooltip"/>
+        <circle cx="131.25" cy="32.5" fill="LightGrey" id="node_4352c" mlx:wire_color_cloned="True" r="1.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="118.75" cy="32.5" fill="LightGrey" id="node_4351c" mlx:wire_color_cloned="True" r="1.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <path d="M 125,32.5 A 3.0326,3.0326 0 0 0 130,32.5" fill="none" id="node_4350" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="118.75" cy="32.5" fill="none" id="node_4351" r="1.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="131.25" cy="32.5" fill="none" id="node_4352" r="1.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <path d="M 120,32.5 A 3.0326,3.0326 0 0 1 125,32.5" fill="none" id="node_4353" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_4354" mlx:name="T$5162" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_4355" text-anchor="middle" transform="rotate(0,122.5,41.2265)" x="122.5" y="41.2265">A3</text>
+        </g>
+        <g id="node_4360" mlx:name="T$5160" mlx:prop_name="AMP" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_4361" text-anchor="middle" transform="rotate(0,122.5,28.8125)" x="122.5" y="28.8125">80A</text>
+        </g>
+        <g id="node_4393" mlx:component_name="at_gear" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4394" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4395" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4396" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4397" mlx:component_name="etcs" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4398" mlx:component_name="evap" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4399" mlx:component_name="fans" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4400" mlx:component_name="fuel_sup" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4401" mlx:component_name="head_lights" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4402" mlx:component_name="hvac" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4403" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4404" mlx:component_name="ignition" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4405" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4406" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4407" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4408" mlx:component_name="pcm_p_g" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4409" mlx:component_name="pgm_fi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4410" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4411" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4412" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4413" mlx:component_name="wiper_w" mlx:name="S_Link" mlx:no_link_sheet_name="sheet10,sheet1,sheet2,sheet5,sheet6,sheet7,sheet8,sheet9" mlx:type="SysLink"/>
+        <g id="node_4414" mlx:component_name="batt_term" mlx:name="B_Link" mlx:type="BoxLink"/>
+        <g id="node_4415" mlx:box_drawing_no="38240-T5A -ZZ00-Y1" mlx:cavity_no="1" mlx:circuit_name="BATT" mlx:circuit_no="QkEw" mlx:circuit_terminal_no="QkEwRA==" mlx:coupler_parts_no="DM" mlx:harness_connect_name="RU5HXzgwQQ==" mlx:name="P$1858" mlx:org_coupler_parts_no="DM" mlx:pin_name="QkFUVA==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="117.5" cy="32.5" fill="black" id="node_4416" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_4417" mlx:name="T$1889" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_4418" text-anchor="start" transform="rotate(0,117.5,32.5)" x="117.5" y="32.5"/>
+          </g>
+          <g id="node_253" mlx:link_vertex_id="node_252" mlx:name="V$317" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_4510" mlx:box_drawing_no="38240-T5A -ZZ00-Y1" mlx:cavity_no="2" mlx:circuit_name="RB_MAIN2" mlx:circuit_no="QkEz" mlx:circuit_terminal_no="QkEzQg==" mlx:coupler_parts_no="DM" mlx:harness_connect_name="RU5HXzgwQQ==" mlx:name="P$1890" mlx:org_coupler_parts_no="DM" mlx:pin_name="UkJfTUFJTjI=" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="132.5" cy="32.5" fill="black" id="node_4511" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_4512" mlx:name="T$1921" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_4513" text-anchor="start" transform="rotate(0,132.5,32.5)" x="132.5" y="32.5"/>
+          </g>
+          <g id="node_246" mlx:link_vertex_id="node_245" mlx:name="V$313" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_4349d0" mlx:component_name="Fuse/Relay Boxes &gt; 12 Volt Battery Terminal Fuse Box" mlx:name="3D_Link" mlx:svgfile="110a_batt_f.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_4605" mlx:name="I$51398" mlx:type="Unit" mlx:unit_link_info="U|PCM" mlx:unit_name="PCM" mlx:unit_parts_no="" mlx:unit_search_info="PCM">
+        <g id="T|85" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|84" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|83" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|82" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|81" mlx:name="Tooltip1" mlx:tooltip_text="PCM" mlx:type="Tooltip"/>
+        <rect fill="LightGrey" height="20" id="node_4606c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="30" x="200" y="362.5"/>
+        <rect fill="none" height="20" id="node_4606" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="30" x="200" y="362.5"/>
+        <g id="node_4607" mlx:name="T$5163" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_4608" text-anchor="start" transform="rotate(0,202.5,374.914)" x="202.5" y="374.914">PCM</text>
+        </g>
+        <g id="node_4631" mlx:component_name="acc_socket" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4632" mlx:component_name="at_gear" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4633" mlx:component_name="at_inter" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4634" mlx:component_name="audio" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4635" mlx:component_name="back_up_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4636" mlx:component_name="cable" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4637" mlx:component_name="charg" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4638" mlx:component_name="cruise" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4639" mlx:component_name="cvt_cont" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4640" mlx:component_name="dlc" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4641" mlx:component_name="egr" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4642" mlx:component_name="energy" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4643" mlx:component_name="eps" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4644" mlx:component_name="etcs" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4645" mlx:component_name="evap" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4646" mlx:component_name="f_can" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4647" mlx:component_name="fans" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4648" mlx:component_name="fuel_sup" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4649" mlx:component_name="hvac" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4650" mlx:component_name="idle" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4651" mlx:component_name="ignition" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4652" mlx:component_name="immobi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4653" mlx:component_name="keyle_a" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4654" mlx:component_name="keyle_p" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4655" mlx:component_name="lane_w" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4656" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4657" mlx:component_name="low_o" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4658" mlx:component_name="mil" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4659" mlx:component_name="moon_r" mlx:name="S_Link" mlx:no_link_sheet_name="sheet1" mlx:type="SysLink"/>
+        <g id="node_4660" mlx:component_name="navi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4661" mlx:component_name="pcm_all" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4662" mlx:component_name="pcm_p_g" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4663" mlx:component_name="pgm_fi" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4664" mlx:component_name="power" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4665" mlx:component_name="reverse_lock" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4666" mlx:component_name="s_net" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4667" mlx:component_name="srs" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4668" mlx:component_name="start" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4669" mlx:component_name="vsa" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4670" mlx:component_name="vtec" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4671" mlx:component_name="wiper_r" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4672" mlx:component_name="wiper_w" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4673" mlx:box_drawing_no="" mlx:cavity_no="37" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNBUw==" mlx:coupler_no="A" mlx:coupler_parts_no="91703-T2A -0030-H1" mlx:harness_connect_name="RUNVLUEoQVAyX0RJKQ==" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:link_pin_id="node_4674" mlx:name="P$1931" mlx:org_coupler_parts_no="91703-T2A -0030-H1" mlx:pin_name="QktTVw==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="215" cy="362.5" fill="black" id="node_4675" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_4676" mlx:name="T$5167" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4677" text-anchor="end" transform="rotate(0,211.25,360)" x="211.25" y="360">A</text>
+          </g>
+          <g id="node_4682" mlx:name="T$5165" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4683" text-anchor="start" transform="rotate(0,218.75,360)" x="218.75" y="360">37</text>
+          </g>
+          <g id="node_4691" mlx:name="T$1960" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_4692" text-anchor="start" transform="rotate(0,215,364.5475)" x="215" y="364.5475"/>
+          </g>
+          <g id="node_200" mlx:link_vertex_id="node_199" mlx:name="V$296" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_4605d0" mlx:component_name="Engine Compartment &gt; Engine (Left Side)" mlx:name="3D_Link" mlx:svgfile="211a_engine_l_c.svgz" mlx:type="3DLink"/>
+        <g id="node_4605d1" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="231a_cabin_l_c.svgz" mlx:type="3DLink"/>
+        <g id="node_4605d2" mlx:component_name="Engine Compartment &gt; Engine (Left Side)" mlx:name="3D_Link" mlx:svgfile="211b_engine_l_c.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_4766" mlx:name="I$51400" mlx:type="Unit" mlx:unit_link_info="U|High Mount Brake Light" mlx:unit_name="High Mount Brake Light" mlx:unit_parts_no="" mlx:unit_search_info="High Mount Brake Light">
+        <g id="T|90" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|89" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|88" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|87" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|86" mlx:name="Tooltip1" mlx:tooltip_text="High Mount Brake Light" mlx:type="Tooltip"/>
+        <polygon fill="LightGrey" id="node_4771c" mlx:wire_color_cloned="True" points="392.5 681.25, 397.5 681.25, 395 686.25, 392.5 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="395" cy="683.75" fill="LightGrey" id="node_4773c" mlx:wire_color_cloned="True" r="5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <rect fill="LightGrey" height="30" id="node_4767c" mlx:wire_color_cloned="True" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="20" x="385" y="662.5"/>
+        <rect fill="none" height="30" id="node_4767" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="20" x="385" y="662.5"/>
+        <polyline fill="none" id="node_4768" points="395 667.5, 397.5 668.125, 392.5 669.375, 397.5 670.625, 392.5 671.875, 397.5 673.125, 392.5 674.375, 395 675" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_4769" points="395 662.5, 395 667.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_4770" points="395 675, 395 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polygon fill="none" id="node_4771" points="392.5 681.25, 397.5 681.25, 395 686.25, 392.5 681.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_4772" points="392.5 686.25, 397.5 686.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <circle cx="395" cy="683.75" fill="none" id="node_4773" r="5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <polyline fill="none" id="node_4774" points="395 686.25, 395 692.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+        <g id="node_4775" mlx:name="T$5171" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_4776" text-anchor="start" transform="rotate(0,407.5,684.289)" x="407.5" y="684.289">Light</text>
+        </g>
+        <g id="node_4778" mlx:name="T$5170" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_4779" text-anchor="start" transform="rotate(0,407.5,678.664)" x="407.5" y="678.664">Brake </text>
+        </g>
+        <g id="node_4781" mlx:name="T$5169" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_4782" text-anchor="start" transform="rotate(0,407.5,673.039)" x="407.5" y="673.039">Mount </text>
+        </g>
+        <g id="node_4784" mlx:name="T$5168" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_4785" text-anchor="start" transform="rotate(0,407.5,667.414)" x="407.5" y="667.414">High </text>
+        </g>
+        <g id="node_4817" mlx:component_name="license_light" mlx:name="S_Link" mlx:type="SysLink"/>
+        <g id="node_4818" mlx:box_drawing_no="" mlx:cavity_no="2" mlx:circuit_name="STOP_LT" mlx:circuit_no="MTM=" mlx:circuit_terminal_no="MTNCMDAw" mlx:coupler_no="" mlx:coupler_parts_no="91764-SLJ -0030-H1" mlx:harness_connect_name="SC9NX1NUT1BfTFQ=" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:link_pin_id="node_4819" mlx:name="P$2367" mlx:org_coupler_parts_no="91764-SLJ -0030-H1" mlx:pin_name="Kw==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="662.5" fill="black" id="node_4820" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_4821" mlx:name="T$5175" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4822" text-anchor="end" transform="rotate(0,391.25,660)" x="391.25" y="660"/>
+          </g>
+          <g id="node_4827" mlx:name="T$5173" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4828" text-anchor="start" transform="rotate(0,398.75,660)" x="398.75" y="660">2</text>
+          </g>
+          <g id="node_4833" mlx:name="T$2396" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_4834" text-anchor="start" transform="rotate(0,395,662.5)" x="395" y="662.5"/>
+          </g>
+          <g id="node_27" mlx:link_vertex_id="node_26" mlx:name="V$2623" mlx:type="Vertex_P"/>
+        </g>
+        <g id="node_4911" mlx:box_drawing_no="" mlx:cavity_no="1" mlx:circuit_name="GND" mlx:circuit_no="WlQy" mlx:circuit_terminal_no="WlQyQTAwMg==" mlx:coupler_no="" mlx:coupler_parts_no="91764-SLJ -0030-H1" mlx:harness_connect_name="SC9NX1NUT1BfTFQ=" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:link_pin_id="node_4912" mlx:name="P$2400" mlx:org_coupler_parts_no="91764-SLJ -0030-H1" mlx:pin_name="LQ==" mlx:tekiyo_name="" mlx:type="Pin">
+          <circle cx="395" cy="692.5" fill="black" id="node_4913" r="0.4" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+          <g id="node_4914" mlx:name="T$5179" mlx:prop_name="COUPLER_NO_DISPLAY" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4915" text-anchor="end" transform="rotate(0,391.25,699.914)" x="391.25" y="699.914"/>
+          </g>
+          <g id="node_4920" mlx:name="T$5177" mlx:prop_name="HSS_CAVITY_NO" mlx:type="PropertyText">
+            <text fill="black" font-size="6.3" id="node_4921" text-anchor="start" transform="rotate(0,398.75,699.914)" x="398.75" y="699.914">1</text>
+          </g>
+          <g id="node_4926" mlx:name="T$2429" mlx:prop_name="PIN" mlx:type="PropertyText">
+            <text fill="black" font-size="2.625" id="node_4927" text-anchor="start" transform="rotate(0,395,692.5)" x="395" y="692.5"/>
+          </g>
+          <g id="node_34" mlx:link_vertex_id="node_33" mlx:name="V$2621" mlx:type="Vertex_P"/>
+        </g>
+      <g id="node_4766d0" mlx:component_name="Body &gt; Tailgate" mlx:name="3D_Link" mlx:svgfile="451b_tailgate_c.svgz" mlx:type="3DLink"/>
+      </g>
+    </g>
+    <g id="node_5004" mlx:type="CommentGroup">
+      <g id="node_5005" mlx:name="C$12" mlx:type="CommentGraphic">
+        <circle cx="25" cy="32.5" fill="none" id="node_5006" r="6.25" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+      </g>
+      <g id="node_5007" mlx:name="C$13" mlx:type="CommentGraphic">
+        <polyline fill="none" id="node_5008" points="20 32.5, 30 32.5, 25 32.5, 25 27.5, 25 37.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+      </g>
+      <g id="node_5009" mlx:box_drawing_no="38240-T5A -ZZ00-Y1" mlx:box_name="12 Volt Battery Terminal Fuse Box" mlx:box_name_disp="12 Volt Battery Terminal Fuse Box" mlx:name="C$14" mlx:type="BoxFrame">
+        <g id="T|95" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|94" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|93" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|92" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|91" mlx:name="Tooltip1" mlx:tooltip_text="12 Volt Battery Terminal Fuse Box" mlx:type="Tooltip"/>
+        <rect fill="Grey" fill-opacity="0.3" height="27.7655999999999" id="node_5010c" mlx:wire_color_cloned="True" pointer-events="stroke" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32" width="60" x="95" y="19.3125"/>
+        <rect fill="none" height="27.7655999999999" id="node_5010" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32" width="60" x="95" y="19.3125"/>
+        <g id="node_5014" mlx:name="T$4935" mlx:prop_name="DISPLAY8" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5015" text-anchor="start" transform="rotate(0,95,94.289)" x="95" y="94.289"/>
+        </g>
+        <g id="node_5017" mlx:name="T$4934" mlx:prop_name="DISPLAY7" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5018" text-anchor="start" transform="rotate(0,95,88.664)" x="95" y="88.664"/>
+        </g>
+        <g id="node_5020" mlx:name="T$4933" mlx:prop_name="DISPLAY6" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5021" text-anchor="start" transform="rotate(0,95,83.039)" x="95" y="83.039"/>
+        </g>
+        <g id="node_5023" mlx:name="T$4932" mlx:prop_name="DISPLAY5" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5024" text-anchor="start" transform="rotate(0,95,77.414)" x="95" y="77.414"/>
+        </g>
+        <g id="node_5026" mlx:name="T$4931" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5027" text-anchor="start" transform="rotate(0,95,71.789)" x="95" y="71.789">Fuse Box</text>
+        </g>
+        <g id="node_5029" mlx:name="T$4930" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5030" text-anchor="start" transform="rotate(0,95,66.164)" x="95" y="66.164">Terminal </text>
+        </g>
+        <g id="node_5032" mlx:name="T$4929" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5033" text-anchor="start" transform="rotate(0,95,60.539)" x="95" y="60.539">Battery </text>
+        </g>
+        <g id="node_5035" mlx:name="T$4928" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5036" text-anchor="start" transform="rotate(0,95,54.289)" x="95" y="54.289">12 Volt </text>
+        </g>
+      </g>
+      <g id="node_5050" mlx:box_drawing_no="38250-T5A -ZZ00-" mlx:box_name="Under-Hood Fuse/Relay Box" mlx:box_name_disp="Under-Hood Fuse/Relay Box" mlx:name="C$33" mlx:type="BoxFrame">
+        <g id="T|100" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|99" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|98" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|97" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|96" mlx:name="Tooltip1" mlx:tooltip_text="Under-Hood Fuse/Relay Box" mlx:type="Tooltip"/>
+        <rect fill="Grey" fill-opacity="0.3" height="27.7655999999999" id="node_5051c" mlx:wire_color_cloned="True" pointer-events="stroke" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32" width="60" x="245" y="19.3125"/>
+        <rect fill="none" height="27.7655999999999" id="node_5051" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32" width="60" x="245" y="19.3125"/>
+        <g id="node_5055" mlx:name="T$4957" mlx:prop_name="DISPLAY6" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5056" text-anchor="start" transform="rotate(0,245,83.039)" x="245" y="83.039"/>
+        </g>
+        <g id="node_5058" mlx:name="T$4956" mlx:prop_name="DISPLAY5" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5059" text-anchor="start" transform="rotate(0,245,77.414)" x="245" y="77.414"/>
+        </g>
+        <g id="node_5061" mlx:name="T$4955" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5062" text-anchor="start" transform="rotate(0,245,71.789)" x="245" y="71.789"/>
+        </g>
+        <g id="node_5064" mlx:name="T$4954" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5065" text-anchor="start" transform="rotate(0,245,66.164)" x="245" y="66.164">Box</text>
+        </g>
+        <g id="node_5067" mlx:name="T$4953" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5068" text-anchor="start" transform="rotate(0,245,60.539)" x="245" y="60.539">Fuse/Relay </text>
+        </g>
+        <g id="node_5070" mlx:name="T$4952" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5071" text-anchor="start" transform="rotate(0,245,54.289)" x="245" y="54.289">Under-Hood </text>
+        </g>
+      </g>
+      <g id="node_5085" mlx:box_drawing_no="" mlx:connect_name="TF9UQUlML1NUT1BfTFQ=" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="C$45" mlx:org_coupler_parts_no="91703-PHM -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|105" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|104" mlx:name="Tooltip4" mlx:tooltip_text="Left Lower Taillight 3P Connector" mlx:type="Tooltip"/>
+        <g id="T|103" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|102" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|101" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5086" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="122.5" y="692.5"/>
+        <g id="node_890" mlx:link_pin_id="node_889" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5085d0" mlx:component_name="Body &gt; Floor (Left Side)" mlx:name="3D_Link" mlx:svgfile="422a_floor_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5108" mlx:box_drawing_no="" mlx:connect_name="TF9UQUlML1NUT1BfTFQ=" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="C$65" mlx:org_coupler_parts_no="91703-PHM -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|110" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|109" mlx:name="Tooltip4" mlx:tooltip_text="Left Lower Taillight 3P Connector" mlx:type="Tooltip"/>
+        <g id="T|108" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|107" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|106" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5109" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="122.5" y="655"/>
+        <g id="node_797" mlx:link_pin_id="node_796" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5108d0" mlx:component_name="Body &gt; Floor (Left Side)" mlx:name="3D_Link" mlx:svgfile="422a_floor_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5131" mlx:box_drawing_no="" mlx:connect_name="Ul9UQUlML1NUT1BfTFQ=" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="C$104" mlx:org_coupler_parts_no="91703-PHM -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|115" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|114" mlx:name="Tooltip4" mlx:tooltip_text="Right Lower Taillight 3P Connector" mlx:type="Tooltip"/>
+        <g id="T|113" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|112" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|111" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5132" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="632.5" y="692.5"/>
+        <g id="node_1134" mlx:link_pin_id="node_1133" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5131d0" mlx:component_name="Body &gt; Floor (Right Side)" mlx:name="3D_Link" mlx:svgfile="432a_floor_r_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5154" mlx:box_drawing_no="" mlx:connect_name="Ul9UQUlML1NUT1BfTFQ=" mlx:harness_drawing_no="32107-T5R -ZZ00-" mlx:name="C$115" mlx:org_coupler_parts_no="91703-PHM -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|120" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|119" mlx:name="Tooltip4" mlx:tooltip_text="Right Lower Taillight 3P Connector" mlx:type="Tooltip"/>
+        <g id="T|118" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|117" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|116" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5155" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="632.5" y="655"/>
+        <g id="node_1041" mlx:link_pin_id="node_1040" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5154d0" mlx:component_name="Body &gt; Floor (Right Side)" mlx:name="3D_Link" mlx:svgfile="432a_floor_r_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5177" mlx:box_drawing_no="" mlx:connect_name="U1RPUF9TVyhMRUQtTk9fRVNCKQ==" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:name="C$126" mlx:org_coupler_parts_no="91771-TY0 -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|125" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|124" mlx:name="Tooltip4" mlx:tooltip_text="Brake Pedal Position Switch 4P Connector" mlx:type="Tooltip"/>
+        <g id="T|123" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|122" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|121" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5178" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="392.5" y="182.5"/>
+        <g id="node_3128" mlx:link_pin_id="node_3127" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5177d0" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="232a_cabin_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5200" mlx:box_drawing_no="" mlx:connect_name="U1RPUF9TVyhMRUQtTk9fRVNCKQ==" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:name="C$137" mlx:org_coupler_parts_no="91771-TY0 -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|130" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|129" mlx:name="Tooltip4" mlx:tooltip_text="Brake Pedal Position Switch 4P Connector" mlx:type="Tooltip"/>
+        <g id="T|128" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|127" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|126" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5201" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="392.5" y="145"/>
+        <g id="node_3227" mlx:link_pin_id="node_3226" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5200d0" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="232a_cabin_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5223" mlx:box_drawing_no="" mlx:connect_name="RUNVLUEoQVAyX0RJKQ==" mlx:harness_drawing_no="32120-T5R -ZY00-" mlx:name="C$148" mlx:org_coupler_parts_no="91703-T2A -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|135" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|134" mlx:name="Tooltip4" mlx:tooltip_text="PCM Connector A (51P)" mlx:type="Tooltip"/>
+        <g id="T|133" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|132" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|131" mlx:name="Tooltip1" mlx:tooltip_text="A" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5224" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="212.5" y="355"/>
+        <g id="node_4674" mlx:link_pin_id="node_4673" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5223d0" mlx:component_name="Engine Compartment &gt; Left Side" mlx:name="3D_Link" mlx:svgfile="232a_cabin_l_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5246" mlx:name="C$159" mlx:type="CommentGraphic">
+        <polyline fill="none" id="node_5247" points="465.625 362.5, 431.25 362.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+      </g>
+      <g id="node_5248" mlx:name="C$160" mlx:type="CommentGraphic">
+        <polygon fill="black" id="node_5249" points="450 365, 455 362.5, 450 360, 450 365" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+      </g>
+      <g id="node_5250" mlx:name="C$161" mlx:type="CommentGraphic">
+        <polyline fill="none" id="node_5251" points="455 365, 455 360" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+      </g>
+      <g id="node_5252" mlx:name="C$162" mlx:type="CommentGraphic">
+        <path d="M 465.625,362.5 A 1.5625,1.5625 0 0 0 465.625,365" fill="none" id="node_5253" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+      </g>
+      <g id="node_5254" mlx:name="C$163" mlx:type="CommentGraphic">
+        <path d="M 465.625,360 A 1.5625,1.5625 0 0 1 465.625,362.5" fill="none" id="node_5255" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05"/>
+      </g>
+      <g id="node_5256" mlx:name="C$164" mlx:type="UnitFrame" mlx:unit_name="MICU" mlx:unit_name_disp="MICU">
+        <g id="T|140" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|139" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|138" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|137" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|136" mlx:name="Tooltip1" mlx:tooltip_text="MICU" mlx:type="Tooltip"/>
+        <rect fill="none" height="33.125" id="node_5257" stroke="black" stroke-dasharray="2.5 1.66666666666667" stroke-linejoin="round" stroke-width="0.32" width="56.25" x="428.75" y="346.875"/>
+        <g id="node_5261" mlx:name="T$4970" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5262" text-anchor="start" transform="rotate(0,428.75,387.414)" x="428.75" y="387.414">MICU</text>
+        </g>
+      </g>
+      <g id="node_5273" mlx:box_drawing_no="38200-T5A -ZZ00-" mlx:box_name="Under-Dash Fuse/Relay Box" mlx:box_name_disp="Under-Dash Fuse/Relay Box" mlx:name="C$170" mlx:type="BoxFrame">
+        <g id="T|145" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|144" mlx:name="Tooltip4" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|143" mlx:name="Tooltip3" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|142" mlx:name="Tooltip2" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|141" mlx:name="Tooltip1" mlx:tooltip_text="Under-Dash Fuse/Relay Box" mlx:type="Tooltip"/>
+        <rect fill="Grey" fill-opacity="0.3" height="90" id="node_5274c" mlx:wire_color_cloned="True" pointer-events="stroke" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32" width="130" x="385" y="332.5"/>
+        <rect fill="none" height="90" id="node_5274" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32" width="130" x="385" y="332.5"/>
+        <g id="node_5278" mlx:name="T$4978" mlx:prop_name="DISPLAY7" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5279" text-anchor="start" transform="rotate(0,517.5,371.164)" x="517.5" y="371.164"/>
+        </g>
+        <g id="node_5281" mlx:name="T$4977" mlx:prop_name="DISPLAY6" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5282" text-anchor="start" transform="rotate(0,517.5,365.539)" x="517.5" y="365.539"/>
+        </g>
+        <g id="node_5284" mlx:name="T$4976" mlx:prop_name="DISPLAY5" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5285" text-anchor="start" transform="rotate(0,517.5,359.914)" x="517.5" y="359.914"/>
+        </g>
+        <g id="node_5287" mlx:name="T$4975" mlx:prop_name="DISPLAY4" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5288" text-anchor="start" transform="rotate(0,517.5,354.289)" x="517.5" y="354.289"/>
+        </g>
+        <g id="node_5290" mlx:name="T$4974" mlx:prop_name="DISPLAY3" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5291" text-anchor="start" transform="rotate(0,517.5,348.664)" x="517.5" y="348.664">Box</text>
+        </g>
+        <g id="node_5293" mlx:name="T$4973" mlx:prop_name="DISPLAY2" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5294" text-anchor="start" transform="rotate(0,517.5,343.039)" x="517.5" y="343.039">Fuse/Relay </text>
+        </g>
+        <g id="node_5296" mlx:name="T$4972" mlx:prop_name="DISPLAY1" mlx:type="PropertyText">
+          <text fill="black" font-size="6.3" id="node_5297" text-anchor="start" transform="rotate(0,517.5,337.414)" x="517.5" y="337.414">Under-Dash </text>
+        </g>
+      </g>
+      <g id="node_5311" mlx:name="C$2452" mlx:type="CommentGraphic">
+        <circle cx="635" cy="662.5" fill="none" id="node_5312" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+      <g id="node_5319" mlx:name="C$2455" mlx:type="CommentGraphic">
+        <circle cx="125" cy="662.5" fill="none" id="node_5320" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+      <g id="node_5327" mlx:name="C$2458" mlx:type="CommentGraphic">
+        <circle cx="125" cy="692.5" fill="none" id="node_5328" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+      <g id="node_5335" mlx:name="C$2461" mlx:type="CommentGraphic">
+        <circle cx="635" cy="692.5" fill="none" id="node_5336" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+      <g id="node_5343" mlx:name="C$2464" mlx:type="CommentGraphic">
+        <circle cx="395" cy="152.5" fill="none" id="node_5344" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+      <g id="node_5351" mlx:name="C$2467" mlx:type="CommentGraphic">
+        <circle cx="395" cy="182.5" fill="none" id="node_5352" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+      <g id="node_5359" mlx:name="C$2470" mlx:type="CommentGraphic">
+        <circle cx="215" cy="362.5" fill="none" id="node_5360" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+      <g id="node_5367" mlx:box_drawing_no="" mlx:connect_name="SC9NX1NUT1BfTFQ=" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:name="C$2625" mlx:org_coupler_parts_no="91764-SLJ -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|150" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|149" mlx:name="Tooltip4" mlx:tooltip_text="High Mount Brake Light 2P Connector" mlx:type="Tooltip"/>
+        <g id="T|148" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|147" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|146" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5368" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="392.5" y="692.5"/>
+        <g id="node_4912" mlx:link_pin_id="node_4911" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5367d0" mlx:component_name="Body &gt; Tailgate" mlx:name="3D_Link" mlx:svgfile="452b_tailgate_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5390" mlx:name="C$2634" mlx:type="CommentGraphic">
+        <circle cx="395" cy="692.5" fill="none" id="node_5391" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+      <g id="node_5398" mlx:box_drawing_no="" mlx:connect_name="SC9NX1NUT1BfTFQ=" mlx:harness_drawing_no="32109-T5A -ZZ00-" mlx:name="C$2637" mlx:org_coupler_parts_no="91764-SLJ -0030-H1" mlx:type="DirectCoupler">
+        <g id="T|155" mlx:name="Tooltip5" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <g id="T|154" mlx:name="Tooltip4" mlx:tooltip_text="High Mount Brake Light 2P Connector" mlx:type="Tooltip"/>
+        <g id="T|153" mlx:name="Tooltip3" mlx:tooltip_text="Female" mlx:type="Tooltip"/>
+        <g id="T|152" mlx:name="Tooltip2" mlx:tooltip_text="Component Connector" mlx:type="Tooltip"/>
+        <g id="T|151" mlx:name="Tooltip1" mlx:tooltip_text="" mlx:type="Tooltip"/>
+        <rect fill="none" height="7.5" id="node_5399" pointer-events="all" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" width="5" x="392.5" y="655"/>
+        <g id="node_4819" mlx:link_pin_id="node_4818" mlx:name="P_Link" mlx:type="PinLink"/>
+      <g id="node_5398d0" mlx:component_name="Body &gt; Tailgate" mlx:name="3D_Link" mlx:svgfile="452b_tailgate_h.svgz" mlx:type="3DLink"/>
+      </g>
+      <g id="node_5421" mlx:name="C$2646" mlx:type="CommentGraphic">
+        <circle cx="395" cy="662.5" fill="none" id="node_5422" r="2.5" stroke="black" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.32"/>
+      </g>
+    </g>
+  </g>
+
+<script type="text/javascript" xlink:href="../../../scripts/svgfig.js"/><script type="text/javascript" xlink:href="../../../scripts/goTo.js"/></svg>

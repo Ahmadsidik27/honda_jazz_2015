@@ -1,0 +1,3391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;Hupn7_1Sa6qwALbtLez_vOoCovUvpjGDdVdjiHnfnGJUdGjhK8KMmnVb-0z73a52_J_P49hchjgF5RQTddFMPbX6Ii3jLL7zKH4SRihrnNU1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB02P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154540&t=20443" style="white-space: normal !important">
+                                            Fuel System
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154540&t=20451" style="white-space: normal !important">
+                                            Troubleshooting
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=154540&t=53439" style="white-space: normal !important">
+                                            Fuel and Emissions Systems Symptom Troubleshooting - Engine stalls
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="After warming up, idle speed is above specifications without load (MIL works OK, no DTCs set)" data-url="130058@a=154470&t=14117">
+                                    After warming up, idle speed is above specifications without load (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="After warming up, idle speed is below specifications without load (MIL works OK, no DTCs set)" data-url="130058@a=155199&t=15023">
+                                    After warming up, idle speed is below specifications without load (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Cold fast idle too high (MIL works OK, no DTCs set)" data-url="130058@a=155039&t=3506">
+                                    Cold fast idle too high (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Cold fast idle too low (MIL works OK, no DTCs set)" data-url="130058@a=153301&t=2091">
+                                    Cold fast idle too low (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Difficult to refuel (MIL works OK, no DTCs set)" data-url="130058@a=154093&t=998">
+                                    Difficult to refuel (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Engine is hard to start (MIL works OK, no DTCs set)" data-url="130058@a=155409&t=3716">
+                                    Engine is hard to start (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Engine stalls (MIL works OK, no DTCs set)" data-url="130058@a=153112&t=534">
+                                    Engine stalls (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Engine starts but stalls immediately (MIL works OK, no DTCs set, immobilizer indicator stays on or flashes)" data-url="130058@a=154412&t=3520">
+                                    Engine starts but stalls immediately (MIL works OK, no DTCs set, immobilizer indicator stays on or flashes)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Engine will not start (MIL works OK, no DTCs set)" data-url="130058@a=154000&t=3292">
+                                    Engine will not start (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Engine will not start (MIL works OK, no DTCs set, immobilizer indicator stays on or flashes)" data-url="130058@a=155326&t=1449">
+                                    Engine will not start (MIL works OK, no DTCs set, immobilizer indicator stays on or flashes)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Engine will not start and HDS does not communicate with the PCM(MIL comes on and stays on, no DTCs set)" data-url="130058@a=154719&t=53445">
+                                    Engine will not start and HDS does not communicate with the PCM(MIL comes on and stays on, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Fuel and Emissions Systems Symptom Troubleshooting - Engine stalls" data-url="130058@a=154540&t=53439">
+                                    Fuel and Emissions Systems Symptom Troubleshooting - Engine stalls
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Fuel and Emissions Systems Symptom Troubleshooting - Engine stalls Diagnostic interview" data-url="130058@a=153856&t=53464">
+                                    Fuel and Emissions Systems Symptom Troubleshooting - Engine stalls Diagnostic interview
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Fuel and Emissions Systems Symptom Troubleshooting - Engine will not start, engine starts but stalls immediately, or engine is hard to start" data-url="130058@a=155570&t=53443">
+                                    Fuel and Emissions Systems Symptom Troubleshooting - Engine will not start, engine starts but stalls immediately, or engine is hard to start
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Fuel and Emissions Systems Symptom Troubleshooting - Hard to start engine Diagnostic interview" data-url="130058@a=155545&t=53460">
+                                    Fuel and Emissions Systems Symptom Troubleshooting - Hard to start engine Diagnostic interview
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Fuel and Emissions Systems Symptom Troubleshooting Index" data-url="130058@a=154349&t=53455">
+                                    Fuel and Emissions Systems Symptom Troubleshooting Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Fuel overflows during refueling (No DTCs set)" data-url="130058@a=155407&t=553">
+                                    Fuel overflows during refueling (No DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Idle speed fluctuates (MIL works OK, no DTCs set)" data-url="130058@a=154148&t=3934">
+                                    Idle speed fluctuates (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Low power (MIL works OK, no DTCs set)" data-url="130058@a=154666&t=26701">
+                                    Low power (MIL works OK, no DTCs set)
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="MIL comes on and stays on, or never comes on at all, no DTCs set" data-url="130058@a=153503&t=26695">
+                                    MIL comes on and stays on, or never comes on at all, no DTCs set
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c154540_257c53439"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>Fuel and Emissions Systems Symptom Troubleshooting - Engine stalls</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>Fuel and Emissions Systems Symptom Troubleshooting - Engine stalls</h6><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow1.gif" name="T005104_enu_flow1" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow1"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow1.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow2.gif" name="T005104_enu_flow2" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow2"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow2.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow3.gif" name="T005104_enu_flow3" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow3"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow3.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow4.gif" name="T005104_enu_flow4" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow4"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow4.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow5.gif" name="T005104_enu_flow5" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow5"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow5.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow6.gif" name="T005104_enu_flow6" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow6"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow6.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow7.gif" name="T005104_enu_flow7" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow7"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow7.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow8.gif" name="T005104_enu_flow8" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow8"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow8.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow9.gif" name="T005104_enu_flow9" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow9"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow9.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow10.gif" name="T005104_enu_flow10" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow10"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow10.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow11.gif" name="T005104_enu_flow11" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow11"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow11.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow12.gif" name="T005104_enu_flow12" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow12"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow12.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow13.gif" name="T005104_enu_flow13" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow13"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow13.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow14.gif" name="T005104_enu_flow14" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow14"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow14.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow15.gif" name="T005104_enu_flow15" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow15"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow15.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow16.gif" name="T005104_enu_flow16" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow16"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow16.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow17.gif" name="T005104_enu_flow17" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow17"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow17.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow18.gif" name="T005104_enu_flow18" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow18"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow18.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow19.gif" name="T005104_enu_flow19" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow19"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow19.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow20.gif" name="T005104_enu_flow20" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow20"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow20.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow21.gif" name="T005104_enu_flow21" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow21"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow21.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow22.gif" name="T005104_enu_flow22" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow22"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow22.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow23.gif" name="T005104_enu_flow23" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow23"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow23.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow24.gif" name="T005104_enu_flow24" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow24"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow24.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow25.gif" name="T005104_enu_flow25" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005104_enu_flow25"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/T005104_enu_flow25.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>Engine stalls</b></p>
+        <p class="bodyText"><b>Special Tools Required</b></p>
+        <p class="bodyText"><b>Vacuum Pump/Gauge, 0－30 inHg Snap-on YA4000A or equivalent, commercially available</b></p>
+        <p class="bodyText">NOTE:</p>
+        <ul>
+          <li>
+            <p>Before beginning this troubleshooting, <a href="130058@a=0&t=53464">do a customer diagnostic interview</a>.</p>
+          </li>
+          <li>
+            <p>When the symptom cannot be duplicated, you can do the troubleshooting using the on-board snapshot information in this procedure. Refer to the diagnostic interview (date, place) and the present total mileage, and compare the total mileage which is estimated from the interview when a failure occured and the parameter (total mileage) in the on-board snapshot information. Make sure the date when the failure occured corresponds with the date on which the on-board snapshot information was recorded. If it doesn't, the on-board snapshot information cannot be used in this troubleshooting.</p>
+          </li>
+          <li>
+            <p>Before beginning this troubleshooting:</p>
+          </li>
+          <li>
+            <p>Make sure the 12 volt battery is fully charged.</p>
+          </li>
+          <li>
+            <p>Make sure the fuel tank is at least 1/4 full.</p>
+          </li>
+          <li>
+            <p>Make sure the engine oil level is correct.</p>
+          </li>
+          <li>
+            <p>After the troubleshooting, <a href="130058@a=0&t=51804">reset the PCM with the HDS</a> to erase the on-board snapshot information recorded on the PCM. </p>
+          </li>
+        </ul>
+        <ol start="1" type="1">
+          <li>
+            <p>DTC check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode. </p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Check for Pending or Confirmed DTCs with the HDS.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">DTC Description</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Confirmed DTC</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Pending DTC</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+                      <p class="bodyText">Freeze Frame</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Are any Pending or Confirmed DTCs indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to the indicated DTC's troubleshooting.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 2.</p>
+              <p class="bodyText">NOTE: If the HDS does not communicate with the vehicle, <a href="130058@a=0&t=18825">go to the PCM power and ground circuit troubleshooting</a>.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="2" type="1">
+          <li>
+            <p>Problem verification:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Set the HDS to record a HIGH-SPEED SNAPSHOT of following parameters for 30 seconds.</p>
+                <ul>
+                  <li>
+                    <p>ENGINE SPEED</p>
+                  </li>
+                  <li>
+                    <p>MAF SENSOR</p>
+                  </li>
+                  <li>
+                    <p>ECT SENSOR 1</p>
+                  </li>
+                  <li>
+                    <p>BATTERY</p>
+                  </li>
+                  <li>
+                    <p>CKP NO PULSE</p>
+                  </li>
+                  <li>
+                    <p>CKP NOISE</p>
+                  </li>
+                  <li>
+                    <p>FUEL PRESSURE CONVERTED FROM PF SENSOR</p>
+                  </li>
+                  <li>
+                    <p>FUEL PRESSURE DIRECT INJECTION SYSTEM</p>
+                  </li>
+                  <li>
+                    <p>AF FB (ST FUEL TRIM)</p>
+                  </li>
+                  <li>
+                    <p>EVAP PC DUTY</p>
+                  </li>
+                  <li>
+                    <p>MISFIRE</p>
+                  </li>
+                  <li>
+                    <p>EGR valve position sensor (EGR VLS)</p>
+                  </li>
+                  <li>
+                    <p>A/C CLUTCH</p>
+                  </li>
+                  <li>
+                    <p>PNP SWITCH (CVT model)</p>
+                  </li>
+                  <li>
+                    <p>SLIP RATIO OF TORQ OR STARTCLUTCH (CVT model)</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Begin the snapshot, then start the engine and let it idle without load (CVT in P or N, M/T in neutral).</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Did the engine stall?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 4 (diagnosis by parameter (MAF SENSOR)).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 3.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>On-board snapshot check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot with the HDS.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there an Engine Stall 2 record in the on-board snapshot?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 4 (diagnosis by parameter (MAF SENSOR)).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 16 (fuel system troubleshooting).</p>
+              <p class="bodyText">NOTE: If an engine stall on-board snapshot was not found, the snapshot may have been lost due to low battery voltage or because of battery disconnection or replacement.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="4" type="1">
+          <li>
+            <p>On-board snapshot check (MAF SENSOR):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the MAF SENSOR and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare the MAF SENSOR pattern from the charts, and determine the problem.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Poor connection of MAF SENSOR</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010877_4.0_disp.gif" name="5104_4.0_enu_14010877_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010877_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the engine stalls 1－2 seconds after MAF SENSOR shows "0" g/s the engine stall may be caused by a faulty MAF sensor, poor connection, or electrical noise in the MAF sensor signal.</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">MAF SENSOR normal</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010878_4.0_disp.gif" name="5104_4.0_enu_14010878_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010878_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">When the MAF SENSOR pattern matches ENGINE SPEED, the MAF sensor is normal.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Check MAF sensor/IAT sensor 1 for loose terminals or poor connections. If the terminals and connections are OK, <a href="130058@a=0&t=51821">substitute a known-good MAF sensor/IAT sensor 1</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">MAF sensor/IAT sensor 1 is OK. Go to step 5 (diagnosis by parameter (ECT SENSOR 1)).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="5" type="1">
+          <li>
+            <p>On-board snapshot check (ECT SENSOR 1):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the ECT SENSOR 1 and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare ECT SENSOR 1 pattern from the charts, and determine the problem.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">ECT SENSOR 1 high</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010880_4.0_disp.gif" name="5104_4.0_enu_14010880_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010880_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">When ECT SENSOR 1 indicates about 176 °F (80 °C) or more when the engine is actually cold, ECT sensor 1 signal may be stuck high. If this occurs, the PCM may not properly compensate for cold engine operation, causing the engine to stall. </p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">ECT SENSOR 1 normal</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010882_4.0_disp.gif" name="5104_4.0_enu_14010882_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010882_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If actual engine temp is similar to ECT SENSOR 1, ECT sensor 1 is normal.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Check for a short in ECT sensor 1 circuit and a failure in ECT sensor 1.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">ECT sensor 1 is OK. Go to step 6 (diagnosis by parameter (BATTERY)).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="6" type="1">
+          <li>
+            <p>On-board snapshot check (BATTERY):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the BATTERY and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare the BATTERY pattern from the charts, and determine the problem.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">BATTERY voltage low</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010883_4.0_disp.gif" name="5104_4.0_enu_14010883_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010883_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <ul>
+                        <li>
+                          <p>When the BATTERY voltage is excessively low, the PCM or control unit stops functioning, causing engine stall.</p>
+                        </li>
+                        <li>
+                          <p>For PCM or each control unit to start (functioning), more than 7.0 V is needed.</p>
+                        </li>
+                      </ul>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">BATTERY voltage normal</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010884_4.0_disp.gif" name="5104_4.0_enu_14010884_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010884_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the BATTERY voltage is above 12 V when the engine stalls, the 12 volt battery is normal.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=52655">Test the 12 volt battery</a>, and check the 12 volt battery cables and terminals.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The 12 volt battery is OK. Go to step 7 (diagnosis by parameter (CKP NO PULSE)).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="7" type="1">
+          <li>
+            <p>On-board snapshot check (CKP NO PULSE):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the CKP NO PULSE and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare the CKP NO PULSE pattern from the charts, and determine the problem.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">CKP NO PULSE counts go up when cranking</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010885_4.0_disp.gif" name="5104_4.0_enu_14010885_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010885_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">When CKP NO PULSE counts go up, the PCM is not receiving the CKP sensor signal.</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">The CKP NO PULSE indicates the pulse is normal</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010886_4.0_disp.gif" name="5104_4.0_enu_14010886_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010886_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">The CKP sensor signal is OK when the CKP NO PULSE count does not increase.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43284">Do the troubleshooting procedure for DTC P0335</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 8 (diagnosis by parameter (CKP NOISE)).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="8" type="1">
+          <li>
+            <p>On-board snapshot check (CKP NOISE):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the CKP NOISE and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare the CKP NOISE pattern from these charts, and determine the problem. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">CKP NOISE counts go up</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010887_4.0_disp.gif" name="5104_4.0_enu_14010887_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010887_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">When CKP NOISE counts go up, the PCM is receiving electrical noise along with the CKP sensor signal.</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Normal when CKP NOISE count does not go up</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010888_4.0_disp.gif" name="5104_4.0_enu_14010888_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010888_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">The CKP sensor signal is OK when the CKP NOISE count does not increase.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=43154">Go to the troubleshooting procedure for DTC P0339</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The CKP sensor is OK. Go to step 9 (diagnosis by parameter (FUEL PRESSURE CONVERTED FROM PF SENSOR and FUEL PRESSURE DIRECT INJECTION SYSTEM)).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="9" type="1">
+          <li>
+            <p>On-board snapshot or snapshot check (FUEL PRESSURE CONVERTED FROM PF SENSOR and FUEL PRESSURE DIRECT INJECTION SYSTEM):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the FUEL PRESSURE CONVERTED FROM PF SENSOR, FUEL PRESSURE DIRECT INJECTION SYSTEM, and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare the FUEL PRESSURE CONVERTED FROM PF SENSOR and FUEL PRESSURE DIRECT INJECTION SYSTEM patterns from these charts, and determine the problem. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">FUEL PRESSURE CONVERTED FROM PF SENSOR drops to almost 0 kPa before engine stalls</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010889_4.0_disp.gif" name="5104_4.0_enu_14010889_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010889_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the FUEL PRESSURE CONVERTED FROM PF SENSOR drops to almost 0 kPa before engine stall, the engine stall may be caused by low fuel pressure.</p>
+                      <ul>
+                        <li>
+                          <p>Fuel leak, out of fuel</p>
+                        </li>
+                        <li>
+                          <p>Fuel rail pressure sensor failure</p>
+                        </li>
+                        <li>
+                          <p>Spill valve stuck off</p>
+                        </li>
+                        <li>
+                          <p>Fuel pressure regulator (low pressure side)</p>
+                        </li>
+                        <li>
+                          <p>Fuel pump (low pressure side)</p>
+                        </li>
+                        <li>
+                          <p>High pressure fuel pump</p>
+                        </li>
+                      </ul>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Normal when the FUEL PRESSURE CONVERTED FROM PF SENSOR is nearly the same as the FUEL PRESSURE DIRECT INJECTION SYSTEM.</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010890_4.0_disp.gif" name="5104_4.0_enu_14010890_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010890_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the FUEL PRESSURE CONVERTED FROM PF SENSOR is nearly the same as the FUEL PRESSURE DIRECT INJECTION SYSTEM when engine stalls, the fuel pressure is normal.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=42185">Do the troubleshooting procedure for DTC P0087</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The fuel pressure is OK. Go to step 10 (diagnosis by parameter (AF FB (ST FUEL TRIM))).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="10" type="1">
+          <li>
+            <p>On-board snapshot check (AF FB (ST FUEL TRIM)):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the AF FB (ST FUEL TRIM), EVAP PC DUTY, and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine Stall, then compare the AF FB (ST FUEL TRIM) pattern from the charts, and determine the problem. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Engine stalls while AF FB (ST FUEL TRIM) value increases</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010891_4.0_disp.gif" name="5104_4.0_enu_14010891_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010891_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the AF FB (ST FUEL TRIM) value increases when the engine stalls, there may be a lean condition. </p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Normal when the engine stalls when AF FB (ST FUEL TRIM) is around 1.0 (center value)</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010893_4.0_disp.gif" name="5104_4.0_enu_14010893_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010893_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">The fuel trim is normal when the engine stalled with AF FB (ST FUEL TRIM) around 1.0 (center value). </p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 3</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Engine stalls when AF FB (ST FUEL TRIM) is around 0.8</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010895_4.0_disp.gif" name="5104_4.0_enu_14010895_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010895_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">When the value of AF FB (ST FUEL TRIM) is around 0.8, the PCM commands the purge control solenoid (PCS) to close (closed when EVAP PC DUTY is 0 %). If the AF FB (ST FUEL TRIM) does not move toward 1.0, the PCS may be leaking. </p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 4</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Normal when the engine stalls with AF FB (ST FUEL TRIM) is around 1.0 (center value)</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010896_4.0_disp.gif" name="5104_4.0_enu_14010896_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010896_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">When the value of AF FB (ST FUEL TRIM) is around 0.8, the PCM commands the purge control solenoid (PCS) to close (closed when EVAP PC DUTY is 0 %). If the AF FB (ST FUEL TRIM) moves toward 1.0, the PCS is no leaking.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Diagnostic procedure:■</p>
+              <ol start="" type="1">
+                <li>
+                  <p>Check the fuel pump operation sound.</p>
+                </li>
+                <li>
+                  <p><a href="130058@a=0&t=53249">Go to the fuel pressure test</a>.</p>
+                </li>
+                <li>
+                  <p><a href="130058@a=0&t=53309">Go to the fuel pump circuit troubleshooting</a>.</p>
+                </li>
+                <li>
+                  <p><a href="130058@a=0&t=53358">Test PGM-FI main relay 1</a>.</p>
+                </li>
+                <li>
+                  <p><a href="130058@a=0&t=53358">Test PGM-FI main relay 2</a>.</p>
+                </li>
+                <li>
+                  <p>Check the following fuses:</p>
+                </li>
+                <li>
+                  <p>No. B7 (15 A) fuse (in the under-hood fuse/relay box)</p>
+                </li>
+                <li>
+                  <p>No. C32 (15 A) fuse (in the under-dash fuse/relay box)</p>
+                </li>
+              </ol>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 3</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Check the PCS for leaks.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2 and 4 (Reproducible failure)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 11 (diagnosis by parameter (EGR valve position sensor (EGR VLS))).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2 and 4 (Intermittent failure)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 12 (diagnosis by parameter (MISFIRE)).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="11" type="1">
+          <li>
+            <p>Snapshot check (EGR valve position sensor (EGR VLS)):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the EGR valve position sensor (EGR VLS) and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of engine stall, then compare the EGR valve position sensor (EGR VLS) pattern from the charts, and determine the problem. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">EGR valve position sensor (EGR VLS) is 1.3 V or more</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010897_4.0_disp.gif" name="5104_4.0_enu_14010897_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010897_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the EGR valve position sensor (EGR VLS) voltage is about 1.3 V or more when the engine stalls, the EGR valve may be stuck open.</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">EGR valve position sensor (EGR VLS) indicates the EGR is normal</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010898_4.0_disp.gif" name="5104_4.0_enu_14010898_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010898_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">The EGR valve position sensor (EGR VLS) voltage should be less than 1.3 V.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=51796">Loosen the EGR valve mounting bolts</a>, then install a metal plate between the EGR valve and the engine to shut out the EGR port, and recheck. If it is OK, <a href="130058@a=0&t=51796">replace the EGR valve</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The EGR valve is OK. Go to step 12 (diagnosis by parameter (MISFIRE)).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="12" type="1">
+          <li>
+            <p>On-board snapshot check (MISFIRE):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the MISFIRE and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare those snapshots to the MISFIRE pattern from the charts, and determine the problem.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Engine stalls after MISFIRE counts go up</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010899_4.0_disp.gif" name="5104_4.0_enu_14010899_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010899_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">When engine stalls after MISFIRE count increases, the engine stall may be caused by misfire.</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Normal when engine stalls with MISFIRE count remaining constant</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010900_4.0_disp.gif" name="5104_4.0_enu_14010900_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010900_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the MISFIRE count remains steady when the engine stalls, the stall was not caused by misfire.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Diagnostic procedure:■</p>
+              <ol start="" type="1">
+                <li>
+                  <p>If misfire counts go up without storing misfire DTC P0300－P0304, <a href="130058@a=0&t=42022">go to DTC P0300－P0304 troubleshooting</a>.</p>
+                </li>
+                <li>
+                  <p>If the misfire count reaches the malfunction threshold, DTC P0300－P0304 is stored. <a href="130058@a=0&t=42022">Go to DTC P0300－P0304 troubleshooting</a>.</p>
+                </li>
+              </ol>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 13 (diagnosis by parameter (A/C CLUTCH)).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="13" type="1">
+          <li>
+            <p>On-board snapshot check (A/C CLUTCH):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the A/C CLUTCH and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare the A/C CLUTCH pattern from the charts, and determine the problem.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Engine stalls when A/C CLUTCH is ON.</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010901_4.0_disp.gif" name="5104_4.0_enu_14010901_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010901_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the engine stall occurs just after the A/C compressor clutch turns on, the stall may be caused by excessive A/C compressor load.</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Engine stalls during A/C CLUTCH is OFF.</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010903_4.0_disp.gif" name="5104_4.0_enu_14010903_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010903_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">If the engine stall occurs just when the A/C compressor clutch is off, the A/C system is not the cause of the engine stall.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Diagnostic procedure:■</p>
+              <ol start="" type="1">
+                <li>
+                  <p>Check for over-charge A/C refrigerant.</p>
+                </li>
+                <li>
+                  <p>Check for charging with the wrong refrigerant.</p>
+                </li>
+                <li>
+                  <p>Check for drag of the A/C compressor and A/C compressor clutch.</p>
+                </li>
+              </ol>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2 (CVT model)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 14 (diagnosis by parameter (PNP SWITCH)).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2 (M/T model)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 16 (fuel system troubleshooting).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="14" type="1">
+          <li>
+            <p>On-board snapshot check (PNP SWITCH):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the PNP SWITCH and ENGINE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare the PNP SWITCH pattern from the charts, and determine the problem.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (Diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">CVT is in-gear condition</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010904_4.0_disp.gif" name="5104_4.0_enu_14010904_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010904_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">In-gear condition when PNP SWITCH is “GEAR”. Engine stall may be caused by A/T.</p>
+                      <p class="bodyText">(Engine also is a factor)</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">CVT is N or P condition</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010906_4.0_disp.gif" name="5104_4.0_enu_14010906_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010906_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">N or P condition when PNP SWITCH is “P-N”. The engine stall is not caused by A/T.</p>
+                      <p class="bodyText">A/T is not faulty.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 15 (diagnosis by parameter (SLIP RATIO OF TORQ OR STARTCLUTCH)).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 16 (fuel system troubleshooting).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="15" type="1">
+          <li>
+            <p>On-board snapshot check (SLIP RATIO OF TORQ OR STARTCLUTCH):</p>
+            <p>NOTE: Use the on-board snapshot in the case of an intermittent failure, or use the snapshot in the case of a reproducible failure.</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for a record of Engine Stall 2 in the on-board snapshot or the recorded snapshot with the HDS.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Select the SLIP RATIO OF TORQ OR STARTCLUTCH, ENGINE SPEED, and VEHICLE SPEED in the configuration list.</p>
+                <p>Check the recorded snapshot or on-board snapshot parameters at the time of the engine stall, then compare the SLIP RATIO OF TORQ OR STARTCLUTCH pattern from the charts, and determine the problem.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Symptom (diagnosis by parameter)</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Additional remarks</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Engine stall caused by lock up</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010907_4.0_disp.gif" name="5104_4.0_enu_14010907_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010907_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">When engine stalls, SLIP RATIO OF TORQ OR STARTCLUTCH is near 100 % from deceleration to stopping, the engine stall is caused by lock up.</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Lock up normal</p>
+                      <table class="image" cellpadding="5" cellspacing="0" align="center">
+                        <tr>
+                          <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010908_4.0_disp.gif" name="5104_4.0_enu_14010908_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010908_4.0_disp"></div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="img_captionRow">
+                            <p class="img_caption">
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">Lock up is normal when engine stalls with SLIP RATIO OF TORQ OR STARTCLUTCH near “0” in the middle of deceleration.</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Which pattern is indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 1</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=50617">Go to the CVT systems symptom troubleshooting index for torque converter clutch does not disengage</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pattern 2</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 16 (fuel system troubleshooting).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="16" type="1">
+          <li>
+            <p>Fuel pressure check (low pressure side):</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=53249">Do the fuel pressure test</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the fuel pressure OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 17.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Check for following parts:■</p>
+              <ul>
+                <li>
+                  <p><a href="130058@a=0&t=53309">Fuel pump circuit</a></p>
+                </li>
+                <li>
+                  <p><a href="130058@a=0&t=53238">Fuel pressure regulator</a></p>
+                </li>
+                <li>
+                  <p><a href="130058@a=0&t=53238">Fuel filter</a></p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="17" type="1">
+          <li>
+            <p>Spark plug visual check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=52919">Remove the spark plugs</a>.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Check the condition of the spark plug electrodes.</p>
+                <p>NOTE: Make sure the spark plugs are the correct part number for the vehicle. If the plugs are aftermarket or they are not the correct part number, replace all of the plugs and retest.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the electrode damaged or wet?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES (wet)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Check the following conditions. If those conditions do not apply, go to step 18.</p>
+              <ul>
+                <li>
+                  <p>In very cold conditions, multiple very short trips can cause the spark plug to foul. If this is the case, drive the vehicle a longer distance and recheck.■</p>
+                </li>
+                <li>
+                  <p>Incorrect or poor quality fuel can cause a wet spark plug. Replace the fuel and recheck.■</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES (damaged)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=52919">Replace the damaged spark plugs</a>, determine the cause of the spark plug damage.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 18.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="18" type="1">
+          <li>
+            <p>Determine possible failure area (ignition system, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Fit a spark plug to the ignition coil and ground it to the engine.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Select ALL INJECTORS in the INSPECTION MENU with the HDS, and stop fuel injection from the injector.</p>
+              </li>
+            </ol>
+            <ol start="5" type="1">
+              <li>
+                <p>Crank the engine and watch for spark at the spark plugs.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Do the spark plugs spark?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The ignition system is OK. Select PCM reset in the PGM-FI INSPECTION MENU to cancel ALL INJECTORS with the HDS, then go to step 20 (engine compression troubleshooting).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 19.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="19" type="1">
+          <li>
+            <p>Ignition coil power circuit check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Disconnect the following connector(s).</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Ignition coil(s) 3P connector from the problem cylinder</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Measure the voltage between test points 1 and 2.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle ON mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Ignition coil 3P connector: disconnected </p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Ignition coil 3P connector No. 1</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <table class="image" cellpadding="5" cellspacing="0" align="center">
+          <tr>
+            <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010909_4.0_disp.gif" name="5104_4.0_enu_14010909_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5104_4.0_enu_14010909_4.0_disp"></div>
+            </td>
+          </tr>
+          <tr>
+            <td class="img_captionRow">
+              <p class="img_caption">
+              </p>
+            </td>
+          </tr>
+        </table>
+        <p class="bodyText"><i>Is there battery voltage?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The ignition coil power circuit is OK. <a href="130058@a=0&t=52919">Replace the ignition coil(s)</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open in the ignition coil power circuit between the ignition coil relay and ignition coil.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="20" type="1">
+          <li>
+            <p>Engine compression check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=52342">Do an engine compression inspection</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the engine compression OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 21 (EVAP canister purge valve check).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Check for wear or damage to these parts:■</p>
+              <ul>
+                <li>
+                  <p>Incorrect valve clearance</p>
+                </li>
+                <li>
+                  <p>Confirmation of cam timing</p>
+                </li>
+                <li>
+                  <p>Oil pressure relief valve</p>
+                </li>
+                <li>
+                  <p>Damage or worn cam lobes</p>
+                </li>
+                <li>
+                  <p>Damage or worn valve and seats</p>
+                </li>
+                <li>
+                  <p>Damage cylinder head gasket</p>
+                </li>
+                <li>
+                  <p>Damage or worn piston rings</p>
+                </li>
+                <li>
+                  <p>Damage or worn piston and cylinder bore</p>
+                </li>
+              </ul>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="21" type="1">
+          <li>
+            <p>EVAP canister purge valve check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode. </p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">EVAP canister purge valve 2P connector</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Disconnect the vacuum hose (A) from the EVAP canister purge valve (B) in the engine compartment, and connect a vacuum pump/gauge, 0－30 inHg, to the purge valve.</p><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+                    <tr>
+                      <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010910_4.0_disp.gif" name="5104_4.0_enu_14010910_4.0_disp" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="X5104_4.0_enu_14010910_4.0_disp"></div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="img_captionRow">
+                        <p class="img_caption">
+                        </p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005104_enu/5104_4.0_enu_14010910_4.0_disp.pdf')">
+									Click to Enlarge
+								</a></td>
+                    </tr>
+                  </table></span></li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Start the engine.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does the vacuum pump indicate vacuum?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">When the climate is warm, fuel vapor from the canister line to the fuel tank enters intake manifold, enriching mixture (excessively rich), causing the engine to stall in some cases. If needed, <a href="130058@a=0&t=51724">replace the EVAP canister purge valve</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO (Reproducible failure)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 22 (fuse check).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO (Intermittent failure)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 23 (relay check).</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="22" type="1">
+          <li>
+            <p>Fuse check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check the following fuses.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+                      <p class="bodyText">Fuse</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">No. B4 (15 A) to the ETCS control relay</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">No. B8 (15 A) to the ignition coil relay</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">No. B10 (20 A) to the injector relay</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">No. B7 (15 A) to PGM-FI main relay 1</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Location</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Under-hood fuse/relay box</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Fuse</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">No. C32 (15 A) to PGM-FI main relay 2</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Location</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Under-dash fuse/relay box</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Are the fuses OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The fuses are OK. Go to step 23 (relay check).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Replace the blown fuse(s).■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="23" type="1">
+          <li>
+            <p>Relay check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=53358">Test the following relays</a>:</p>
+                <p>NOTE: In situations where the failure is difficult to reproduce, the following relays may have an intermittent failure.</p>
+                <ul>
+                  <li>
+                    <p>PGM-FI main relay 1</p>
+                  </li>
+                  <li>
+                    <p>PGM-FI main relay 2</p>
+                  </li>
+                  <li>
+                    <p>ETCS control relay</p>
+                  </li>
+                  <li>
+                    <p>Ignition coil relay</p>
+                  </li>
+                  <li>
+                    <p>Injector relay</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Are the relays OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 24 (power and ground terminal check).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Replace any damaged relays.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="24" type="1">
+          <li>
+            <p>Power and ground terminal check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check the corrosion and looseness at the following terminals:</p>
+                <ul>
+                  <li>
+                    <p>12 volt battery terminals</p>
+                  </li>
+                  <li>
+                    <p>Ground cable terminals between the engine and the body ground, and the transmission and the body ground</p>
+                  </li>
+                  <li>
+                    <p>Engine wire harness ground (G101, G102)</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Are the terminals OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 25 (connector terminal check).</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair any terminal(s) as needed.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="25" type="1">
+          <li>
+            <p>Connector terminal check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check the foreign objects clogged and corrosion at the following connector terminals:</p>
+                <ul>
+                  <li>
+                    <p>PCM connectors</p>
+                  </li>
+                  <li>
+                    <p>FI MAIN RLY OUT, FI MAIN RLY CL-</p>
+                  </li>
+                  <li>
+                    <p>VBDBW, DBW RLY CL-</p>
+                  </li>
+                  <li>
+                    <p>IG1 FUEL PUMP, FUEL PUMP RLY CL-</p>
+                  </li>
+                  <li>
+                    <p>INJ RLY OUT, INJ RLY CL-</p>
+                  </li>
+                  <li>
+                    <p>PG2, PG3, LG</p>
+                  </li>
+                  <li>
+                    <p>INJH1, INJL1, INJH2, IMJL2, INJH3, INJL3, INJH4, INJL4</p>
+                  </li>
+                  <li>
+                    <p>IGN01, IGN02, IGN03, IGN04</p>
+                  </li>
+                  <li>
+                    <p>HPUMP H, HPUMP L</p>
+                  </li>
+                  <li>
+                    <p>TDCAM</p>
+                  </li>
+                  <li>
+                    <p>CRKN</p>
+                  </li>
+                  <li>
+                    <p>PB</p>
+                  </li>
+                  <li>
+                    <p>VGP, VGM</p>
+                  </li>
+                  <li>
+                    <p>TW</p>
+                  </li>
+                  <li>
+                    <p>PCS</p>
+                  </li>
+                  <li>
+                    <p>E-EGR, EGRL</p>
+                  </li>
+                  <li>
+                    <p>MTR1, MTR2, THL1, THL2</p>
+                  </li>
+                  <li>
+                    <p>CMP sensor</p>
+                  </li>
+                  <li>
+                    <p>CKP sensor</p>
+                  </li>
+                  <li>
+                    <p>Ignition coils</p>
+                  </li>
+                  <li>
+                    <p>Injectors</p>
+                  </li>
+                  <li>
+                    <p>ECT sensor</p>
+                  </li>
+                  <li>
+                    <p>MAF sensor</p>
+                  </li>
+                  <li>
+                    <p>MAP sensor</p>
+                  </li>
+                  <li>
+                    <p>EGR valve</p>
+                  </li>
+                  <li>
+                    <p>Throttle body</p>
+                  </li>
+                  <li>
+                    <p>EVAP canister purge valve</p>
+                  </li>
+                  <li>
+                    <p>Fuel tank unit</p>
+                  </li>
+                  <li>
+                    <p>High pressure fuel pump</p>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Are the terminals OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=53464">Go to the diagnostic interview for engine stalls</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair any terminal(s) as needed.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 53439,
+            ArticleId: 154540,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

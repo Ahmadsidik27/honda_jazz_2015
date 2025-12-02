@@ -1,0 +1,4274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;2fXfCtV5KfxFtRiZ-P1UsjQy4MNpMYKTk_w4AcHly35YMrwvWmy8RUYBVA5SkiTwiBqtaTHHURXphFpe8-oVlRglY104JW9UiRGbENZLjgo1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB01P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153629&t=120" style="white-space: normal !important">
+                                            General Information &amp; Identification
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153629&t=49752" style="white-space: normal !important">
+                                            Standards and Service Limits
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="A Few Words About Safety" data-url="130058@a=154496&t=49755">
+                                    A Few Words About Safety
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Body Specifications" data-url="130058@a=153844&t=49753">
+                                    Body Specifications
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Chassis and Paint Codes" data-url="130058@a=153479&t=49759">
+                                    Chassis and Paint Codes
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Danger/Warning/Caution Label Locations" data-url="130058@a=154395&t=3901">
+                                    Danger/Warning/Caution Label Locations
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Design Specifications" data-url="130058@a=154741&t=4010">
+                                    Design Specifications
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Emergency Towing" data-url="130058@a=154715&t=49749">
+                                    Emergency Towing
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Identification Number Locations" data-url="130058@a=155076&t=49750">
+                                    Identification Number Locations
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Lift and Support Points" data-url="130058@a=154121&t=1101">
+                                    Lift and Support Points
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Lubricants and Fluids" data-url="130058@a=154492&t=2914">
+                                    Lubricants and Fluids
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Maintenance Main Items" data-url="130058@a=154002&t=1969">
+                                    Maintenance Main Items
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Maintenance Minder" data-url="130058@a=-1&t=49761">
+                                    Maintenance Minder
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Maintenance Sub Items" data-url="130058@a=153336&t=3326">
+                                    Maintenance Sub Items
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Noise, Vibration, &amp; Harshness" data-url="130058@a=-1&t=33009">
+                                    Noise, Vibration, &amp; Harshness
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Parts Marking" data-url="130058@a=153242&t=1782">
+                                    Parts Marking
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Safety Messages" data-url="130058@a=154213&t=1842">
+                                    Safety Messages
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Standards and Service Limits" data-url="130058@a=153629&t=49752">
+                                    Standards and Service Limits
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Torque Specifications" data-url="130058@a=153415&t=1678">
+                                    Torque Specifications
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="Under-Hood Emission Control Label" data-url="130058@a=155014&t=49760">
+                                    Under-Hood Emission Control Label
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c153629_257c49752"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>Standards and Service Limits</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; KA/KC models</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>Standards and Service Limits</h6>
+        <p class="bodyText">Engine Electrical</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Ignition coil</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Firing order</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">1－3－4－2</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Spark plug</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Gap</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">1.0－1.1 mm (0.039－0.043 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Ignition timing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">At idle</p>
+              <p class="bodyText">Check the red mark</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">M/T (in neutral), </p>
+              <p class="bodyText">CVT (in N or P)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">0±2 °BTDC</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Drive belt</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Tension</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">Auto-tensioner</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Alternator</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Brush length</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">14 mm (0.55 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">4.5 mm (0.177 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Starter</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Commutator mica depth</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.40－0.50 mm (0.0157－0.0197 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.15 mm (0.0059 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Commutator runout</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.02 mm (0.0008 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.05 mm (0.0020 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Commutator O.D.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">28.0－28.1 mm (1.102－1.106 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">27.5 mm (1.083 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Brush length</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">11.1－11.5 mm (0.437－0.453 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">4.3 mm (0.169 in)</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Engine Assembly</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Compression</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Pressure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Minimum</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">980 kPa (9.99 kgf/cm<sup>2</sup>, 142.1 psi)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Maximum variation</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">200 kPa (2.04 kgf/cm<sup>2</sup>, 29.0 psi)</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Cylinder Head</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Head</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Warpage</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.08 mm (0.0031 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Height</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">133.9－134.1 mm (5.272－5.280 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="9">
+              <p class="bodyText">Camshaft</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">End play</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.065－0.215 mm (0.00256－0.00846 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.415 mm (0.01634 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Camshaft-to-holder oil clearance (intake)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">No.1 journal</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.030－0.069 mm (0.00118－0.00272 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.120 mm (0.00472 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">No.2, 3, 4, 5 journals</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.060－0.099 mm (0.00236－0.00390 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.150 mm (0.00591 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Camshaft-to-holder oil clearance (exhaust)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">No.1, 2, 3, 4, 5 journals</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.060－0.099 mm (0.00236－0.00390 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.150 mm (0.00591 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Total runout</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.03 mm (0.0012 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Cam lobe height</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Intake PRI</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">33.557 mm (1.32114 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Intake MID</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">34.603 mm (1.36232 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Intake SEC</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">33.557 mm (1.32114 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Exhaust</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">33.885 mm (1.33405 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="6">
+              <p class="bodyText">Valve</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Clearance (cold)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.21－0.25 mm (0.009 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Exhaust</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.25－0.29 mm (0.010－0.011 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Stem O.D.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Intake</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">5.457－5.490 mm (0.21484－0.21614 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">5.445 mm (0.21437 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Exhaust</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">5.445－5.460 mm (0.21437－0.21496 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">5.445 mm (0.21437 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Stem-to-guide clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Intake</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.020－0.055 mm (0.00079－0.00217 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.08 mm (0.0031 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Exhaust</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.050－0.085 mm (0.00197－0.00335 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.11 mm (0.0043 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Valve seat</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Width</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.85－1.15 mm (0.0335－0.0453 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">1.60 mm (0.0630 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Exhaust</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">1.25－1.55 mm (0.0492－0.0610 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">2.00 mm (0.0787 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Stem installed height</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Intake</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">50.55－50.95 mm (1.9902－2.0059 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">51.25 mm (2.0177 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Exhaust</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">48.40－48.80 mm (1.9055－1.9213 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">49.10 mm (1.9331 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Valve guide</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Installed height</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake/exhaust</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">18.65－19.15 mm (0.7343－0.7539 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Rocker arm</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="4">
+              <p class="bodyText">Arm-to-shaft clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Intake PRI</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.018－0.064 mm (0.00071－0.00252 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.08 mm (0.0031 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Intake MID</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.018－0.059 mm (0.00071－0.00232 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.08 mm (0.0031 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Intake SEC</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.018－0.064 mm (0.00071－0.00252 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.08 mm (0.0031 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Exhaust</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.018－0.059 mm (0.00071－0.00232 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.08 mm (0.0031 in)</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Engine Block</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="5">
+              <p class="bodyText">Block</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Warpage of deck</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.07 mm (0.0028 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Bore diameter</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">X</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">73.000－73.020 mm (2.87401－2.87480 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">73.065 mm (2.87657 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Y</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">73.000－73.015 mm (2.87401－2.87460 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">73.065 mm (2.87657 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Bore taper</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.05 mm (0.0020 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Reboring limit</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.25 mm (0.0098 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Piston</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Skirt O.D. at 16 mm (0.63 in) from bottom of skirt</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">72.980－72.990 mm (2.87322－2.87362 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">72.970 mm (2.87283 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Clearance in cylinder</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.010－0.035 mm (0.00039－0.00138 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.05 mm (0.0020 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="8">
+              <p class="bodyText">Piston ring</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="3">
+              <p class="bodyText">Ring-to-groove clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Top</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.065－0.090 mm (0.003 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.13 mm (0.005 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Second (RIKEN)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.030－0.055 mm (0.002 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.120 mm (0.004 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Second (TPR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.035－0.060 mm (0.002 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.120 mm (0.004 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="5">
+              <p class="bodyText">Ring end gap</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Top (RIKEN)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.15－0.25 mm (0.006－0.009 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.60 mm (0.023 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Top (TPR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.15－0.30 mm (0.006－0.011 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.60 mm (0.023 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Second</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.30－0.42 mm (0.012－0.016 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.65 mm (0.025 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Oil (RIKEN)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.20－0.50 mm (0.008－0.019 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.08 mm (0.0031 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Oil (TPR)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.10－0.40 mm (0.004－0.015 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.08 mm (0.0031 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Piston pin</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">O.D.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">17.960－17.964 mm (0.70709－0.70724 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">17.960 mm (0.70709 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pin-to-rod clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">-0.004－0.003 mm (-0.00016－0.00012 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.006 mm (0.00024 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="3">
+              <p class="bodyText">Connecting rod</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Pin-to-rod clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.005－0.015 mm (0.00020－0.00059 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.020 mm (0.00079 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Big end bore diameter</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">43.0 mm (1.693 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">End play</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.15－0.35 mm (0.006－0.013 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.45 mm (0.017 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Crankshaft</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Rod/main journal taper</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.005 mm (0.00020 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.010 mm (0.00039 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Rod/main journal out-of-round</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.005 mm (0.00020 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.010 mm (0.00039 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">End play</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.10－0.35 mm (0.0039－0.0138 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.45 mm (0.0177 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Total runout</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.03 mm (0.0012 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.04 mm (0.0016 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Crankshaft bearing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Main bearing-to-journal oil clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.018－0.036 mm (0.00071－0.00142 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.050 mm (0.00197 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Connecting rod bearing-to-journal oil clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.020－0.038 mm (0.00079－0.00150 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.038 mm (0.00150 in)</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Engine Lubrication</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Engine oil</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="3">
+              <p class="bodyText">Capacity</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine overhaul</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">4.0 L (4.2 US qt)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Oil change including filter</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="2">
+              <p class="bodyText">3.3 L (3.5 US qt)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Oil change without filter</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="2">
+              <p class="bodyText">3.1 L (3.3 US qt)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Recommended oil</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="3">
+              <p class="bodyText">API certified motor oil for gasoline engines Honda Motor Oil: 0W-20</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Oil pump</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Oil pressure with oil temperature at 176 °F (80 °C)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">At idle</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">80 kPa (0.82 kgf/cm<sup>2</sup>, 11.7 psi) min.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">At 3,000 rpm</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="2">
+              <p class="bodyText">330 kPa (3.37 kgf/cm<sup>2</sup>, 47.9 psi) min.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Cooling System</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Radiator</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Coolant capacities</p>
+              <p class="bodyText">(including engine, heater, hoses, and reservoir): M/T</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Engine overhaul</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">4.7 L (1.24 US gal)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Coolant change</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">3.8 L (1.00 US gal)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Coolant capacities</p>
+              <p class="bodyText">(including engine, heater, hoses, and reservoir): CVT</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Engine overhaul</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">4.8 L (1.27 US gal)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Coolant change</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">3.8 L (1.00 US gal)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Coolant type</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="" colspan="3">
+              <p class="bodyText">Use Honda Long Life Antifreeze/Coolant Type 2, and add Honda Extreme Cold Weather Antifreeze/Coolant Type 2.</p>
+              <p class="bodyText">NOTE: If the vehicle is regularly driven in very low temperatures (below -22 °F (-30 °C)), a 60 % concentration of coolant should be used.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Coolant reservoir</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Coolant capacity</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">0.5 L (0.13 US gal)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Radiator cap</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Opening pressure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">93－123 kPa (0.95－1.25 kgf/cm<sup>2</sup>, 13.5－17.8 psi)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="3">
+              <p class="bodyText">Thermostat</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Opening temperature</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Begins to open</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">169－176 °F (76－80 °C)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fully open</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="2">
+              <p class="bodyText">194 °F (90 °C)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Valve lift at fully open</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="" colspan="2">
+              <p class="bodyText">8.0 mm (0.315 in) min.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Fuel and Emissions</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fuel pressure regulator</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Pressure with fuel pressure gauge connected</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">395－405 kPa (4.03－4.13 kgf/cm<sup>2</sup>, 57.3－58.7 psi)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Engine idle</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Idle speed without load</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">M/T (in neutral), </p>
+              <p class="bodyText">CVT (in N or P)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">700 ± 50 rpm</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Idle speed with high electrical load</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">M/T (in neutral), </p>
+              <p class="bodyText">CVT (in N or P)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="" colspan="2">
+              <p class="bodyText">800 ± 50 rpm</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Clutch</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Clutch pedal</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Height from floor</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">182.1－192.1 mm (7.169－7.563 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Stroke</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">125－135 mm (4.92－5.31 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Play</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">6.7－16.7 mm (0.264－0.657 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Disengagement height</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">86－106 mm (3.39－4.17 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Flywheel</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Runout on clutch mating surface</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.05 mm (0.0020 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Clutch disc</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Rivet head depth</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">1.0－1.5 mm (0.039－0.059 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.5 mm (0.020 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Thickness</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">7.25－7.95 mm (0.2854－0.3130 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">5.95 mm (0.2343 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pressure plate</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Evenness of the height of the diaphragm spring fingers</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.6 mm (0.023 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Manual Transmission and M/T Differential</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="3">
+              <p class="bodyText">Manual transmission fluid</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Capacity</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fluid change</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">1.4 L (1.5 US qt)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Overhaul</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">1.6 L (1.7 US qt)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Recommended fluid</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="3">
+              <p class="bodyText">Use Honda MTF.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="7">
+              <p class="bodyText">Mainshaft</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">End play</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.11－0.18 mm (0.0043－0.0071 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Diameter of pilot bearing contact area</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">14.87－14.89 mm (0.5854－0.5862 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">14.87 mm (0.5854 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Diameter of ball bearing contact area</p>
+              <p class="bodyText">(clutch housing side)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">25.977－25.990 mm (1.02271－1.02323 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">25.977 mm (1.02271 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Diameter of needle bearing contact area</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">34.984－35.000 mm (1.37732－1.37795 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">34.984 mm (1.37732 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Diameter of ball bearing contact area</p>
+              <p class="bodyText">(transmission housing side)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">24.987－25.000 mm (0.98374－0.98425 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">24.987 mm (0.98374 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Diameter of 4th/5th gear distance collar contact area</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">28.992－29.005 mm (1.14142－1.14193 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">28.992 mm (1.14142 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Runout</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.02 mm (0.0008 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="8">
+              <p class="bodyText">Mainshaft 3rd, 4th, 5th, 6th gears</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="4">
+              <p class="bodyText">Clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">2nd－3rd</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.06－0.21 mm (0.003－0.008 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.21 mm (0.008 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">4th － 4th/5th gear distance collar</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.06－0.19 mm (0.0024－0.0075 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.19 mm (0.0075 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">5th － 4th/5th gear distance collar</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.06－0.14 mm (0.0024－0.0055 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.14 mm (0.0055 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">6th － ball bearing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.06－0.16 mm (0.003－0.006 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.16 mm (0.006 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Thickness</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">3rd</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">27.02－27.07 mm (1.0638－1.0657 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">27.02 mm (1.0638 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">4th</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">25.52－25.57 mm (1.0047－1.0067 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">25.52 mm (1.0047 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">5th</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">22.42－22.47 mm (0.8827－0.8846 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">22.42 mm (0.8827 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">6th</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">23.92－23.97 mm (0.9417－0.9437 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">23.92 mm (0.9417 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Mainshaft 4th/5th gear distance collar</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Length of needle bearing contact area</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">4th, 5th</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">22.53－22.56 mm (0.8870－0.8882 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Mainshaft 6th gear distance collar</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Length</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">24.03－24.08 mm (0.9461－0.9480 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="5">
+              <p class="bodyText">Countershaft</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Diameter of needle bearing contact area</p>
+              <p class="bodyText">(clutch housing side)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">34.000－34.015 mm (1.33858－1.33917 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">34.000 mm (1.33858 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Diameter of ball bearing contact area</p>
+              <p class="bodyText">(transmission housing side)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">26.020－26.033 mm (1.02441－1.02492 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">26.020 mm (1.02441 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Diameter of 1st gear distance collar contact area</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">38.987－39.000 mm (1.53492－1.53543 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">38.987 mm (1.53492 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Runout</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.02 mm (0.0008 in) max.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">32 mm shim-to-bearing inner race clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.01－0.10 mm (0.001－0.003 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Countershaft 1st, 2nd gears</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">1st － 1st gear</p>
+              <p class="bodyText">distance collar</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.06－0.21 mm (0.003－0.008 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.21 mm (0.008 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">2nd－3rd</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.06－0.14 mm (0.003－0.005 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.14 mm (0.005 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Thickness</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">1st</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">27.42－27.47 mm (1.0795－1.0815 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">27.42 mm (1.0795 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">2nd</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">26.42－26.47 mm (1.0402－1.0421 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">26.42 mm (1.0402 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Countershaft 1st, 2nd gear distance collar</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Length</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">1st</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">26.53－26.58 mm (1.0445－1.0465 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">2nd</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">26.53－26.56 mm (1.0445－1.0457 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Synchro ring</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Ring-to-gear clearance (ring pushed against gear)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">1st/2nd, 3rd/4th,</p>
+              <p class="bodyText">5th/6th</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.655－1.334 mm (0.026－0.052 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.655 mm (0.026 in)</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="3">
+              <p class="bodyText">Shift fork</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Finger thickness</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">1st/2nd</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">6.7－6.9 mm (0.264－0.272 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">3rd/4th, 5th/6th</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">7.4－7.6 mm (0.291－0.299 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fork-to-synchro sleeve clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.35－0.65 mm (0.014－0.025 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.65 mm (0.025 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Detent ball spring</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Free length</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">1st/2nd, 3rd/4th,</p>
+              <p class="bodyText">5th/6th</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">27.4 mm (1.079 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">When worn or damaged</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Steel ball</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Ball size</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">7.94 mm (0.3126 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">When worn or damaged</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Reverse shift fork</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Finger width</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">14.7－14.9 mm (0.579－0.587 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Fork-to-reverse idler gear clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.2－0.6 mm (0.008－0.023 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.6 mm (0.023 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Shift arm</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Finger width</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">18.9－19.0 mm (0.744－0.748 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Shift arm-to-shift fork clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.2－0.5 mm (0.008－0.019 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.5 mm (0.019 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Change lever</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Shaft-to-select lever clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.05－0.25 mm (0.002－0.009 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">0.25 mm (0.009 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">M/T differential pinion gear</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Backlash</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.05－0.15 mm (0.0020－0.0059 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">M/T differential 80 mm shim</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">80 mm shim-to-bearing outer race clearance in transmission housing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.01－0.10 mm (0.001－0.003 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">CVT and CVT Differential</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Continuously variable transmission fluid</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="3">
+              <p class="bodyText">Capacity</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Fluid change</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">3.4 L (3.6 US qt)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Overhaul (oil pan, lower valve body, and/or transmission fluid pump removal, installation, and/or replacement)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">4.2 L (4.4 US qt)*</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">*Standard amount</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Overhaul</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">5.7 L (6.0 US qt)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Recommended fluid</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="3">
+              <p class="bodyText">Use Honda HCF-2.</p>
+              <p class="bodyText">NOTE: Using the wrong type of fluid will damage the transmission.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Hydraulic pressure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Forward clutch pressure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">At idle in D</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">390－880 kPa (3.98－8.97 kgf/cm<sup>2</sup>, 56.6－127.6 psi)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Reverse brake pressure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">At idle in R</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">390－880 kPa (3.98－8.97 kgf/cm<sup>2</sup>, 56.6－127.6 psi)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Drive pulley pressure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">At idle in N</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">590－1,140 kPa (6.02－11.62 kgf/cm<sup>2</sup>, 85.6－165.3 psi)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Driven pulley pressure</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">At idle in N</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">850－1,400 kPa (8.67－14.28 kgf/cm<sup>2</sup>, 123.3－203.1 psi)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Stall speed</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Check with vehicle on level ground</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">2,250 rpm</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">2,000－2,400 rpm</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Forward clutch</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Clearance between clutch end-plate and top disc</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">1.0－1.2 mm (0.039－0.047 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Reverse brake</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Clearance between clutch end-plate and top disc</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">1.0－1.2 mm (0.039－0.047 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Input shaft</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Thrust clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.52－0.80 mm (0.0205－0.0315 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Sun gear</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Thrust clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.04－0.09 mm (0.0016－0.0035 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+        </table><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Final drive shaft</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Tapered roller bearing starting torque: differential assembly and final drive shaft total preload</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">For new bearing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">10.98－13.59 N·m (112.0－138.6 kgf·cm, 97.2－120.3 lbf·in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">For reused bearing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">9.53－12.14 N·m (97.2－123.8 kgf·cm, 84.3－107.4 lbf·in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">CVT differential carrier</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Tapered roller bearing starting torque: preload</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">For new bearing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">1.25－1.65N·m (12.7－16.8kgf·cm, 11.0－14.6 lbf·in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">For reused bearing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0.95－1.35N·m (9.7－13.8kgf·cm, 8.4－11.9 lbf·in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Adjust</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">CVT differential pinion gear</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Backlash</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.05－0.15 mm (0.0020－0.0059 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Steering</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Steering wheel</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Rotational play measured at outside edge</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0－10 mm (0－0.39 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Initial turning load measured at outside edge with engine running</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">29 N (3.0 kgf, 6.6 lbf)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Suspension</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="7">
+              <p class="bodyText">Wheel alignment</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Camber</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0 ° 00 ’ ±1 °</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Rear</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">-1 ° 30 ’ ±1 °</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Caster</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Front</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">4 ° 58 ’ ±1 °</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Total toe-in</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Front</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0 ± 3 mm (0.00 ± 0.12 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Rear</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">2.5<sup>+3.5</sup><sub>-2.5</sub> mm (0.098<sup>+0.138</sup><sub>-0.098</sub> in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Front wheel turning angle</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Inward</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">37 ° 01 ’ ±2 °</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Outward (reference)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">32 ° 11 ’</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="4">
+              <p class="bodyText">Wheel</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Aluminum wheel runout</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Axial</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0－0.3 mm (0－0.012 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">2.0 mm (0.079 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Radial</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0－0.3 mm (0－0.012 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">1.5 mm (0.059 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Steel wheel runout</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Axial</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0－0.5 mm (0－0.020 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">2.0 mm (0.079 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Radial</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">0－0.7 mm (0－0.028 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">1.5 mm (0.059 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Wheel bearing</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">End play</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front/Rear</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0－0.05 mm (0－0.0020 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Brake</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Parking brake</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Number of clicks when lever is pulled with 196 N (20.0 kgf, 44.1 lbf) of force</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">8 to 10 clicks</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="3">
+              <p class="bodyText">Brake pedal</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" rowspan="2">
+              <p class="bodyText">Height from floor</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">M/T</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">190 ± 5 mm (7.48 ± 0.20 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">CVT</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">177 ± 5 mm (6.97 ± 0.20 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Free play</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">1－5 mm (0.04－0.20 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="3">
+              <p class="bodyText">Brake disc</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Thickness</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">21.0 mm (0.827 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">19.0 mm (0.748 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Runout</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.04 mm (0.0016 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Parallelism</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">0.015 mm (0.00059 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Brake pad</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Thickness</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Front</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">10.0 mm (0.394 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">1.6 mm (0.063 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Rear brake</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Drum I.D.</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">200 mm (7.87 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">201 mm (7.91 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Brake shoe lining thickness</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">4.5 mm (0.177 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">1.0 mm (0.039 in)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Brake fluid</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Recommended fluid</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="" colspan="3">
+              <p class="bodyText">Use Honda DOT 3 Brake Fluid.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <p class="bodyText">Air Conditioning</p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Item</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Measurement</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">Qualification</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">Standard or New</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+              <p class="bodyText">Service Limit</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Refrigerant</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Type</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">HFC-134a (R-134a)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Capacity of system</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">375－425 g (13.2－15.0 oz)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="6">
+              <p class="bodyText">Refrigerant oil</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Type</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">DENSO ND-OIL 8 (P/N 38897-PR7-A01AH)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="5">
+              <p class="bodyText">Capacity of components</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Condenser (including receiver/dryer)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="" colspan="2">
+              <p class="bodyText">25 mL (5/6 fl oz)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Evaporator</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="2">
+              <p class="bodyText">35 mL (1 1/5 fl oz)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Each line and hose</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="2">
+              <p class="bodyText">10 mL (1/3 fl oz)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Receiver/Dryer</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="2">
+              <p class="bodyText">10 mL (1/3 fl oz)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Compressor</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="" colspan="2">
+              <p class="bodyText">55－62 mL (1 5/6－2 fl oz)</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="" rowspan="2">
+              <p class="bodyText">Compressor</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Field coil resistance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">At 68 °F (20 °C)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="" colspan="2">
+              <p class="bodyText">3.4－3.8 Ω</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">Pulley-to-armature plate clearance</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+              <p class="bodyText">0.25－0.50 mm (0.0098－0.0197 in)</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+              <p class="bodyText">―</p>
+						 
+					</td>
+          </tr>
+        </table>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 49752,
+            ArticleId: 153629,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,4456 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .async-hide {
+            opacity: 0 !important
+        }
+    </style>
+    <script>
+    (function (a, s, y, n, c, h, i, d, e) {
+        s.className += ' ' + y; h.start = 1 * new Date;
+            h.end = i = function () { s.className = s.className.replace(RegExp(' ?' + y), '') };
+            (a[n] = a[n] || []).hide = h; setTimeout(function () { i(); h.end = null }, c); h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            { 'GTM-MVN9HZ7': true });</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114054471-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-114054471-1', { 'optimize_id': 'GTM-MVN9HZ7' }, {
+            'custom_map': {
+                'dimension1': 'SelectedVehicle',
+                'dimension2': 'RepairSearch',
+                'dimension3': 'RepairContent'
+            }
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KSBLJ3Z');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+
+    <title>Repair content for 2015 Honda Fit</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width" initial-scale="1" />
+    <link href="../../../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="../../../SiteContent/magma.min.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Library/Site.css" rel="stylesheet"/>
+<link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+<link href="../../../SiteContent/Library/feedback.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/Common.css" rel="stylesheet"/>
+
+    
+    <link href="../../../SiteContent/pagedList.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/repair.css" rel="stylesheet"/>
+
+
+
+    <script src="../../../Scripts/jquery-3.2.1.js"></script>
+<script src="../../../Scripts/jquery-3.3.1.js"></script>
+
+    <script src="../../../Scripts/knockout-3.3.0.debug.js"></script>
+<script src="../../../Scripts/knockout-3.4.2.debug.js"></script>
+<script src="../../../Scripts/knockout.CustomBindings.js"></script>
+
+    
+
+    <link href="../../../SiteContent/media.css" rel="stylesheet"/>
+
+    <link href="../../../SiteContent/font-awesome.css" rel="stylesheet"/>
+
+    <script src='../../../Scripts/Library/Feedback.js'></script>
+<script src='../../../Scripts/Library/global-defs.js'></script>
+
+    <script>
+            USER_GROUP_NAME = '22417_vcpl';
+    </script>
+    <script defer src="https://assets.cengage.com/gale/branding/chilton.js"></script>
+</head>
+<body data-area="lh" data-ajaxtoken="&lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;zk9HFv-12kOuH9S3KunLFaRYhPubHlzZMQ6WrOOXTvqjsPROGAISgwIdbAI1Qx5r_E64pTURpd2lLY-CZxi1d_ahuDy-OEA0V71OTe1OKic1&quot; /&gt;" class="container">
+	    <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSBLJ3Z"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript)  -->    
+            <script type="text/javascript">
+        //<![CDATA[
+            var _currentBVID = '130058';      
+            var _bIsDebug = true;
+
+         //]]>
+        </script>
+
+        <!-- Page served by WHCINNCHLWEB02P -->
+        <div id="dvProgressOverlay">
+            <div class="cl-fading-circle">
+                <div class="cl-circle1 cl-circle"></div>
+                <div class="cl-circle2 cl-circle"></div>
+                <div class="cl-circle3 cl-circle"></div>
+                <div class="cl-circle4 cl-circle"></div>
+                <div class="cl-circle5 cl-circle"></div>
+                <div class="cl-circle6 cl-circle"></div>
+                <div class="cl-circle7 cl-circle"></div>
+                <div class="cl-circle8 cl-circle"></div>
+                <div class="cl-circle9 cl-circle"></div>
+                <div class="cl-circle10 cl-circle"></div>
+                <div class="cl-circle11 cl-circle"></div>
+                <div class="cl-circle12 cl-circle"></div>
+            </div>
+            
+        </div>
+
+
+                <script>
+                    if (dataLayer['SelectedVehicle']) {
+                        if (dataLayer['SelectedVehicle'] != '2015 Honda Fit') {
+                            dataLayer['SelectedVehicle'] = '2015 Honda Fit';
+                            gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                        }
+                    }
+                    else {
+                        dataLayer.push({ 'SelectedVehicle': '2015 Honda Fit' });
+                        gtag('event', 'VehicleSelected', { 'SelectedVehicle': '2015 Honda Fit' });
+                    }
+                </script>
+
+
+    <div data-role="page" data-theme="b" class="main-container">
+        <div data-role="header">
+<div id="skip"><a id="content-skip" href="#content" tabindex="1">Skip to Main Content</a></div>
+<div class=“hero-bar”>
+    <div id="locationBrandingLogo">
+        <img />
+    </div>
+</div>
+
+<h1 class="logo">
+    
+    <img src="../../../SiteContent/Library/CHILTON_Librarylogo.png" title="Chilton Library" />
+</h1>
+<div class="panel no-border">
+    <nav class="navbar navbar-default" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#content-navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="content-navbar-collapse">
+            <ul id="main-nav-bar" class="nav navbar-nav ">
+                <li class="ch-main-nav btn-ico hidden-print" id="c-nav-sel-home">
+                    <a id="lnkHome" href="../../Home/Index/130058" title="Home" >
+                        <i class="fa fa-home fa-2x" aria-hidden="true"></i><span class="ch-nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="ch-main-nav" id="c-nav-sel-veh"> <a href="../../Home/Index/130058" title="Select&#32;Vehicle">Select Vehicle</a></li>
+                                <li class="ch-main-nav" id="c-nav-repair" >
+                                    <a href="130058" title="Repair">Repair</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-maintenance" >
+                                    <a href="../../Maintenance/Index/130058" title="Maintenance">Maintenance</a>
+                                </li>
+                                <li class="ch-main-nav" id="c-nav-tsb" >
+                                    <a href="../../TSB/Index/130058" title="Bulletins/Recalls">Bulletins/Recalls</a>
+                                </li>
+                <li class="ch-main-nav" id="c-nav-ase" >
+                    <a href="../../TTPQuiz" title="ASE&#32;test&#32;prep&#32;quizzes">ASE test prep quizzes</a>
+                </li>
+
+
+                <li class="ch-main-nav hidden-print" id="c-nav-help"  ><a href="../../../Help/Chilton Library Help.htm" target="_help">Help</a></li>
+                <li class="ch-main-nav hidden-print" id="c-nav-logout"> <a href="../../Auth/Logout" title="Logout">Logout</a> </li>
+                
+                <li class="ch-main-nav btn-comment hidden-print" id="c-nav-ask-expert"><a href="#" title="Ask an Expert"><i class="fa fa-envelope fa-2x" aria-hidden="true"></i> <span class="ch-nav-text">Ask an Expert</span></a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+                 $('#c-nav-repair').addClass('active');
+
+    });
+
+
+</script>
+
+</div>
+    <div class="selected-vehicle-heading">
+        <div>
+            <h4><span class="lead"><span class="">Your Current Vehicle: </span><span class="nowrap-title">2015 Honda Fit</span></span></h4>
+        </div>
+    </div>
+
+        </div>
+        <content>
+            <div>
+                
+
+<script type="text/javascript">
+    function hideMessage() {
+        $('#dtMessage').hide();
+        setCookie('dtmessagedismissed_' + client_id, true, 1);
+    }
+
+    $(document).ready(function () {
+        var hideMsg = getCookie('dtmessagedismissed_' + client_id);
+
+        if (!hideMsg)
+            $('#dtMessage').show();
+    });
+</script>
+
+            </div>
+            <div data-role="content" class="body">
+                
+
+
+
+<a name="content" id="content"></a>
+<div class="container-fluid">
+    <div class="row">
+        <div class="secondary01 separator-thin padd4">
+        </div>
+    </div>
+    <div class="row">
+        <div class="nav-center">
+            <form action="/lh/Repair/Search?srchFilter=SRCH_FLT&amp;page=1" class="navbar-form navbar-search" id="textSearch" role="search">
+                <div class="input-group">
+                    <input type="text" id="search-box" class="form-control" />
+                    <div class="input-group-btn">
+                        <button type="submit" class="btn btn-search btn-default" aria-label="Click to search content"><span class="fa fa-search"></span></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="cr-left-pnl">
+                <div class="panel panel-default dv-toc-nav no-border hidden-print">
+                    <div class="panel-title cl-panel-title">
+                        <div id="repairListView" class="dv-toc-toggle-expand hidden-print ">
+                            <a href="#" id="btnCollapseRepList" class="center btn btn-link" data-bind="html: collapseBtnText, click: toggleCollapse">
+                                <i class="far fa-caret-square-up" data-toggle="collapse" data-target="#dvTOCTree"> Collapse TOC</i>
+                            </a>
+                        </div>
+                    </div>
+                    <div id="dvTOCTree" class="collapse in">
+                        <div id="repair-breadcrumbs">
+                            <ol class="breadcrumb">
+
+                                <li>
+                                    <a class="label label-default clickable" href="130058" style="white-space: normal !important">
+                                        Top
+                                    </a>
+                                </li>
+
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153445&t=20438" style="white-space: normal !important">
+                                            Chassis Electrical
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153445&t=129" style="white-space: normal !important">
+                                            Audio/Visual &amp; Communication Systems
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153445&t=4194" style="white-space: normal !important">
+                                            HandsFreeLink System
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="label label-default clickable" href="130058@a=153445&t=37834" style="white-space: normal !important">
+                                            HandsFreeLink System Symptom Troubleshooting - HFL does not respond
+                                        </a>
+                                    </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <ul class="toc-list list-group">
+                                <li class="list-group-item  toc-mnu-item" title="HandsFreeLink Control Unit" data-url="130058@a=-1&t=37850">
+                                    HandsFreeLink Control Unit
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="HandsFreeLink System Component Location Index" data-url="130058@a=153420&t=37898">
+                                    HandsFreeLink System Component Location Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="HandsFreeLink System Self-Diagnostic Function" data-url="130058@a=153757&t=37915">
+                                    HandsFreeLink System Self-Diagnostic Function
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="HandsFreeLink System Symptom Troubleshooting - HFL does not respond" data-url="130058@a=153445&t=37834">
+                                    HandsFreeLink System Symptom Troubleshooting - HFL does not respond
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="HandsFreeLink System Symptom Troubleshooting Index" data-url="130058@a=155013&t=37836">
+                                    HandsFreeLink System Symptom Troubleshooting Index
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="HandsFreeLink System Troubleshooting" data-url="130058@a=154331&t=37835">
+                                    HandsFreeLink System Troubleshooting
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="HFL does not respond" data-url="130058@a=153909&t=37846">
+                                    HFL does not respond
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="HFL Microphone" data-url="130058@a=-1&t=37901">
+                                    HFL Microphone
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="HFL Switch" data-url="130058@a=-1&t=37815">
+                                    HFL Switch
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="The Honda approved Bluetooth cell phone cannot use all its functions" data-url="130058@a=155530&t=37897">
+                                    The Honda approved Bluetooth cell phone cannot use all its functions
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="The Honda approved Bluetooth cell phone does not place or receive calls using the HFL system" data-url="130058@a=155211&t=37891">
+                                    The Honda approved Bluetooth cell phone does not place or receive calls using the HFL system
+                                </li>
+                                <li class="list-group-item  toc-mnu-item" title="The Honda approved Bluetooth cell phone is having problems pairing to the vehicle" data-url="130058@a=153510&t=37879">
+                                    The Honda approved Bluetooth cell phone is having problems pairing to the vehicle
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cr-left-panel px-1">
+                <div>
+                        <div id="dvPrint" class="dv-print hidden-print">
+                            <a href="javascript:printContent();">Print</a>
+                        </div>
+                    <div id="dvContent" class="dv-content">
+                        <div id="dvRepairContent" class="article-html-content article-print-content">
+                            <div class="content-wrapper" id="dvWrapper">
+                                <div id="dvInnerWrapper">
+
+      <div id="readSpeaker" class="hidden-print">
+        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve"><a class="rsbtn_play" accesskey="L" title="Listen to this page using ReadSpeaker" role="button" href="https://app-na.readspeaker.com/cgi-bin/rsent?customerid=7827&lang=en_us&readid=dvRSContent&url=www.chiltonlibrary.com_252fRepair_252fReadArticleContent_252f130058_257c153445_257c37834"><span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>Listen</span></span></span><span class="rsbtn_right rsimg rsplay rspart"></span></a></div><script>
+            try {
+                rspkr.ui.addClickEvents();
+            } catch (e) {
+                console.log(e.toString());
+            }
+          </script></div>
+      <div id="dvRSContent">
+        <h1>HandsFreeLink System Symptom Troubleshooting - HFL does not respond</h1>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; With Color Audio (5-inch Screen)</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>HandsFreeLink System Symptom Troubleshooting - HFL does not respond</h6><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow1.gif" name="T005513_enu_flow1" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow1"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow1.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow2.gif" name="T005513_enu_flow2" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow2"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow2.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow3.gif" name="T005513_enu_flow3" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow3"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow3.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow4.gif" name="T005513_enu_flow4" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow4"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow4.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow5.gif" name="T005513_enu_flow5" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow5"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow5.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow6.gif" name="T005513_enu_flow6" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow6"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow6.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow7.gif" name="T005513_enu_flow7" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow7"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow7.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow8.gif" name="T005513_enu_flow8" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow8"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow8.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow9.gif" name="T005513_enu_flow9" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow9"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow9.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow10.gif" name="T005513_enu_flow10" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow10"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow10.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow11.gif" name="T005513_enu_flow11" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow11"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow11.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow12.gif" name="T005513_enu_flow12" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow12"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow12.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow13.gif" name="T005513_enu_flow13" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow13"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow13.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow14.gif" name="T005513_enu_flow14" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow14"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow14.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow15.gif" name="T005513_enu_flow15" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow15"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow15.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow16.gif" name="T005513_enu_flow16" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow16"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow16.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow17.gif" name="T005513_enu_flow17" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow17"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow17.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow18.gif" name="T005513_enu_flow18" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow18"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow18.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow19.gif" name="T005513_enu_flow19" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005513_enu_flow19"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/T005513_enu_flow19.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HFL does not respond</b></p>
+        <p class="bodyText">NOTE: </p>
+        <ul>
+          <li>
+            <p><a href="130058@a=0&t=52655">Check the vehicle 12 volt battery condition first</a>.</p>
+          </li>
+          <li>
+            <p>You must be able to duplicate the customer's concern to successfully diagnose the problem. If you cannot duplicate the issue, have the customer demonstrate it.</p>
+          </li>
+          <li>
+            <p>Check the connectors for poor connections or loose terminals.</p>
+          </li>
+        </ul>
+        <ol start="1" type="1">
+          <li>
+            <p>HFL switch input check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37361">Go into the System Diagnostic Mode, and use the Knob Check in the Version/System to check the HFL switch</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does all the HFL switch buttons respond?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 2.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 7.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="2" type="1">
+          <li>
+            <p>Bluetooth module check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37361">Go into the System Diagnostic Mode, and use the Version Display in the Version/System to check the Bluetooth module</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the Bluetooth module version indicated?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 3.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO: With audio remote switch</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 6.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO: Without audio remote switch</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 8.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>In Line Diag check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37361">Go into the System Diagnostic Mode, and use the In Line Diag to check the microphone connection</a>.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Press the TALK button, then say ‘‘testing’’ in front of the microphone to check the Mic level.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does the HFT MIC indicate OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 4.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 14.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="4" type="1">
+          <li>
+            <p>Cell phone connection check (known-good phone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode then the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Pair a known-good cell phone with Bluetooth to the customer's vehicle.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Can you pair the cell phone?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES: USA models</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37835">Go to HFL system troubleshooting</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES: Except USA models</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 5.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 6.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="5" type="1">
+          <li>
+            <p>Cell phone connection check (customer's phone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Pair the customer's cell phone with Bluetooth to the customer's vehicle.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Can you pair the cell phone, and does it operate normally?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFL system is OK at this time. Inquire if there are any known issues for the problem.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The customer's cell phone is defective or not compatible.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="6" type="1">
+          <li>
+            <p>Audio panel check (substitution):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37388">Substitute a known-good audio panel</a>, and recheck.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does the symptom go away?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Replace the audio panel.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37388">Replace the audio unit</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="7" type="1">
+          <li>
+            <p>Determine possible failure area (HFL switch circuit, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37361">Go into the System Diagnostic Mode, and use the Knob Check in the Version/System to check the audio remote switch</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does all the audio remote switch buttons respond?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 8.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37514">Go to Audio remote switch does not work properly (audio unit buttons work) troubleshooting</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="8" type="1">
+          <li>
+            <p>HFL switch check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37816">Do the HFL Switch Test</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the HFL switch OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 9.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37816">Replace the HFL switch</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="9" type="1">
+          <li>
+            <p>Shorted wire check (HFT/NAVI REMOTE SW line):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Disconnect the following connector.</p>
+                <p>NOTE: Eject the disc before disconnecting the audio unit to prevent damaging the CD player's load mechanism.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P) No. 23</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair a short to body ground in the wire between the audio unit and the HFL switch. If the wire is OK, <a href="130058@a=0&t=54598">replace the cable reel</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFT/NAVI REMOTE SW wire is not shorted to ground. Go to step 10.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="10" type="1">
+          <li>
+            <p>Determine possible failure area (audio unit, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Reconnect the HFL switch 7P connector.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Measure the resistance between test points 1 and 2 as specified in the table.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P) No. 11</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P) No. 23</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Button held down</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HANG-UP</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">PICK-UP</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+                      <p class="bodyText">No button pressed</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Resistance</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">About 47 Ω</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">About 222 Ω</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+                      <p class="bodyText">About 10 kΩ</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the resistance OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37388">Replace the audio unit</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO: With audio remote switch</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 11.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO: Without audio remote switch</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 13.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="11" type="1">
+          <li>
+            <p>Determine possible failure area (HFT/NAVI REMOTE SW line, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/5513_4.0_enu_13307553_4.0_disp.gif" name="5513_4.0_enu_13307553_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5513_4.0_enu_13307553_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/5513_4.0_enu_13307554_4.0_disp.gif" name="5513_4.0_enu_13307554_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5513_4.0_enu_13307554_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open in the wire between the audio unit and the HFL switch. If the wire is OK, <a href="130058@a=0&t=54598">replace the cable reel</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFT/NAVI REMOTE SW wire is OK. Go to step 12.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="12" type="1">
+          <li>
+            <p>Audio remote switch check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 4</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/5513_4.0_enu_13307555_4.0_disp.gif" name="5513_4.0_enu_13307555_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5513_4.0_enu_13307555_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open in the wire between the audio remote switch and the HFL switch.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37745">Replace the audio remote switch</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="13" type="1">
+          <li>
+            <p>Open wire check (HFT/NAVI REMOTE SW line):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Reconnect audio unit connector A (24P).</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Measure the voltage between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle ON mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector No. 3</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/5513_4.0_enu_13307556_4.0_disp.gif" name="5513_4.0_enu_13307556_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5513_4.0_enu_13307556_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there about 2.5 V - 2.9 V?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open or high resistance in the REMOTE SW GND wire between the audio unit and the HFL switch. If the wire is OK, <a href="130058@a=0&t=54598">replace the cable reel</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open or high resistance in the HFT/NAVI REMOTE SW wire between the audio unit and the HFL switch. If the wire is OK, <a href="130058@a=0&t=54598">replace the cable reel</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="14" type="1">
+          <li>
+            <p>Determine possible failure area (MIC+ line, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="4" type="1">
+              <li>
+                <p>Measure the voltage between test points 1 and 2.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle ON mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector No. 3</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/5513_4.0_enu_13307557_4.0_disp.gif" name="5513_4.0_enu_13307557_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5513_4.0_enu_13307557_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there about 8.0 V?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The MIC+ wire is OK. Go to step 18.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 15.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="15" type="1">
+          <li>
+            <p>Open wire check (MIC+ line):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Measure the voltage between test points 1 and 2.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle ON mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P) No. 14</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there about 8.0 V?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">There is an open in the wire between the audio unit and the HFL microphone. Replace the affected shielded harness.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The MIC+ wire is not open. Go to step 16.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="16" type="1">
+          <li>
+            <p>Shorted wire check (MIC+ line):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P) No. 14</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">There is a short in the wire between the audio unit and the HFL microphone. Replace the affected shielded harness.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The MIC+ wire is not shorted to ground. Go to step 17.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="17" type="1">
+          <li>
+            <p>Shorted wire check (MIC+ line to another lines):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P) No. 14</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P) No. 1</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P) No. 14</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P) No. 13</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">There is a short in the wires between the audio unit and the HFL microphone. Replace the affected shielded harness.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37388">Replace the audio unit</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="18" type="1">
+          <li>
+            <p>Determine possible failure area (HFL microphone, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector No. 2</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005513_enu/5513_4.0_enu_13307558_4.0_disp.gif" name="5513_4.0_enu_13307558_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5513_4.0_enu_13307558_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37902">Replace the HFL microphone</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 19.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="19" type="1">
+          <li>
+            <p>Open wire check (MIC－ line):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle ON mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL microphone 3P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector C (24P) No. 13</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">There is an open in the wire between the audio unit and the HFL microphone. Replace the affected shielded harness.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37388">Replace the audio unit</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+      </div>
+      <div id="dvRSContent">
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; With Navigation</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>HandsFreeLink System Symptom Troubleshooting - HFL does not respond</h6><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow1.gif" name="T005804_enu_flow1" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow1"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow1.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow2.gif" name="T005804_enu_flow2" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow2"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow2.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow3.gif" name="T005804_enu_flow3" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow3"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow3.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow4.gif" name="T005804_enu_flow4" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow4"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow4.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow5.gif" name="T005804_enu_flow5" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow5"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow5.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow6.gif" name="T005804_enu_flow6" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow6"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow6.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow7.gif" name="T005804_enu_flow7" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow7"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow7.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow8.gif" name="T005804_enu_flow8" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow8"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow8.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow9.gif" name="T005804_enu_flow9" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow9"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow9.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow10.gif" name="T005804_enu_flow10" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow10"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow10.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow11.gif" name="T005804_enu_flow11" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow11"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow11.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow12.gif" name="T005804_enu_flow12" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005804_enu_flow12"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/T005804_enu_flow12.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HFL does not respond</b></p>
+        <p class="bodyText">NOTE: </p>
+        <ul>
+          <li>
+            <p><a href="130058@a=0&t=52655">Check the vehicle 12 volt battery condition first</a>.</p>
+          </li>
+          <li>
+            <p>You must be able to duplicate the customer's concern to successfully diagnose the problem. If you cannot duplicate the issue, have the customer demonstrate it.</p>
+          </li>
+          <li>
+            <p>Check the connectors for poor connections or loose terminals.</p>
+          </li>
+        </ul>
+        <ol start="1" type="1">
+          <li>
+            <p>HFL switch input check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37069">Go into the System Diagnostic Mode, and use the Hard Key to check the HFL switch</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does all the HFL switch buttons respond?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 2.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 7.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="2" type="1">
+          <li>
+            <p>Bluetooth module check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37069">Go into the System Diagnostic Mode, and use the HFT/Mic to check the Bluetooth Connection Diagnosis</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does the status indicate OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 3.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 6.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>Microphone input check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37069">Go into the System Diagnostic Mode, and use the HFT/Mic to check the microphone</a>.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Press the TALK button, then say ‘‘testing’’ in front of the microphone to check the Mic level.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the microphone level OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 4.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 6.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="4" type="1">
+          <li>
+            <p>Cell phone connection check (known-good phone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode then the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Pair a known-good cell phone with Bluetooth to the customer's vehicle.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Can you pair the cell phone?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES: USA models</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37835">Go to HFL system troubleshooting</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES: Except USA models</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 5.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 6.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="5" type="1">
+          <li>
+            <p>Cell phone connection check (customer's phone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Pair the customer's cell phone with Bluetooth to the customer's vehicle.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Can you pair the cell phone, and does it operate normally?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFL system is OK at this time. Inquire if there are any known issues for the problem.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The customer's cell phone is defective or not compatible.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="6" type="1">
+          <li>
+            <p>Audio panel check (substitution):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37388">Substitute a known-good audio panel</a>, and recheck.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does the symptom go away?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Replace the audio panel.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37794">Replace the audio-navigation unit</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="7" type="1">
+          <li>
+            <p>Determine possible failure area (HFL switch circuit, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37069">Go into the System Diagnostic Mode, and use the Hard Key to check the audio remote switch</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does all the audio remote switch buttons respond?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 8.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37653">Go to Audio remote switch does not work properly (audio-navigation unit buttons work) troubleshooting</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="8" type="1">
+          <li>
+            <p>HFL switch check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37816">Do the HFL Switch Test</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the HFL switch OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 9.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37816">Replace the HFL switch</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="9" type="1">
+          <li>
+            <p>Shorted wire check (HFT/NAVI REMOTE SW line):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector B (20P)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector B (20P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector B (20P) No. 12</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair a short to body ground in the wire between the audio-navigation unit and the HFL switch. If the wire is OK, <a href="130058@a=0&t=54598">replace the cable reel</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFT/NAVI REMOTE SW wire is not shorted to ground. Go to step 10.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="10" type="1">
+          <li>
+            <p>Determine possible failure area (audio unit, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Reconnect the HFL switch 7P connector.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p>
+                <p>NOTE: Eject the disc before disconnecting the audio-navigation unit to prevent damaging the CD player's load mechanism.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector A (24P)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Measure the resistance between test points 1 and 2 as specified in the table.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector B (20P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector A (24P) No. 11</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector B (20P) No. 12</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Button held down</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HANG-UP/BACK</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">PICK-UP</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+                      <p class="bodyText">TALK</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+                      <p class="bodyText">No button pressed</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Resistance</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">About 47 Ω</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">About 222 Ω</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+                      <p class="bodyText">About 2.25 kΩ</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+                      <p class="bodyText">About 10 kΩ</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the resistance OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37794">Replace the audio-navigation unit</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 11.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="11" type="1">
+          <li>
+            <p>Determine possible failure area (HFT/NAVI REMOTE SW line, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector B (20P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/5804_4.0_enu_13307547_4.0_disp.gif" name="5804_4.0_enu_13307547_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5804_4.0_enu_13307547_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/5804_4.0_enu_13307548_4.0_disp.gif" name="5804_4.0_enu_13307548_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5804_4.0_enu_13307548_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open in the wire between the audio-navigation unit and the HFL switch. If the wire is OK, <a href="130058@a=0&t=54598">replace the cable reel</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFT/NAVI REMOTE SW wire is OK. Go to step 12.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="12" type="1">
+          <li>
+            <p>Audio remote switch check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector B (20P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio-navigation unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 4</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005804_enu/5804_4.0_enu_13307549_4.0_disp.gif" name="5804_4.0_enu_13307549_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5804_4.0_enu_13307549_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open in the wire between the audio remote switch and the HFL switch.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37745">Replace the audio remote switch</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+      </div>
+      <div id="dvRSContent">
+        <h3>HandsFreeLink System Symptom Troubleshooting - HFL does not respond</h3>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; With Display Audio (7-inch Screen), Without Navigation</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>HandsFreeLink System Symptom Troubleshooting - HFL does not respond</h6><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow1.gif" name="T005515_enu_flow1" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow1"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow1.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow2.gif" name="T005515_enu_flow2" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow2"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow2.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow3.gif" name="T005515_enu_flow3" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow3"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow3.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow4.gif" name="T005515_enu_flow4" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow4"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow4.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow5.gif" name="T005515_enu_flow5" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow5"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow5.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow6.gif" name="T005515_enu_flow6" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow6"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow6.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow7.gif" name="T005515_enu_flow7" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow7"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow7.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow8.gif" name="T005515_enu_flow8" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow8"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow8.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow9.gif" name="T005515_enu_flow9" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow9"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow9.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow10.gif" name="T005515_enu_flow10" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow10"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow10.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow11.gif" name="T005515_enu_flow11" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow11"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow11.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow12.gif" name="T005515_enu_flow12" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005515_enu_flow12"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/T005515_enu_flow12.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HFL does not respond</b></p>
+        <p class="bodyText">NOTE: </p>
+        <ul>
+          <li>
+            <p><a href="130058@a=0&t=52655">Check the vehicle 12 volt battery condition first</a>.</p>
+          </li>
+          <li>
+            <p>You must be able to duplicate the customer's concern to successfully diagnose the problem. If you cannot duplicate the issue, have the customer demonstrate it.</p>
+          </li>
+          <li>
+            <p>Check the connectors for poor connections or loose terminals.</p>
+          </li>
+        </ul>
+        <ol start="1" type="1">
+          <li>
+            <p>HFL switch input check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37361">Go into the System Diagnostic Mode, and use the Hard Key to check the HFL switch</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does all the HFL switch buttons respond?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 2.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 7.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="2" type="1">
+          <li>
+            <p>Bluetooth module check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37361">Go into the System Diagnostic Mode, and use the HFT/Mic to check the Bluetooth Connection Diagnosis</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does the status indicate OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 3.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 6.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>Microphone input check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37361">Go into the System Diagnostic Mode, and use the HFT/Mic to check the microphone</a>.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Press the TALK button, then say ‘‘testing’’ in front of the microphone to check the Mic level.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the microphone level OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 4.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 6.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="4" type="1">
+          <li>
+            <p>Cell phone connection check (known-good phone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode then the ON mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Pair a known-good cell phone with Bluetooth to the customer's vehicle.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Can you pair the cell phone?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES: USA models</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37835">Go to HFL system troubleshooting</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES: Except USA models</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 5.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 6.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="5" type="1">
+          <li>
+            <p>Cell phone connection check (customer's phone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Pair the customer's cell phone with Bluetooth to the customer's vehicle.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Can you pair the cell phone, and does it operate normally?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFL system is OK at this time. Inquire if there are any known issues for the problem.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The customer's cell phone is defective or not compatible.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="6" type="1">
+          <li>
+            <p>Audio panel check (substitution):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37388">Substitute a known-good audio panel</a>, and recheck.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does the symptom go away?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Replace the audio panel.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37388">Replace the audio unit</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="7" type="1">
+          <li>
+            <p>Determine possible failure area (HFL switch circuit, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37361">Go into the System Diagnostic Mode, and use the Hard Key to check the audio remote switch</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does all the audio remote switch buttons respond?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 8.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37514">Go to Audio remote switch does not work properly (audio unit buttons work) troubleshooting</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="8" type="1">
+          <li>
+            <p>HFL switch check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37816">Do the HFL Switch Test</a>.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the HFL switch OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 9.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37816">Replace the HFL switch</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="9" type="1">
+          <li>
+            <p>Shorted wire check (HFT/NAVI REMOTE SW line):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Disconnect the following connector.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Audio unit connector B (20P)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector: disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector B (20P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector B (20P) No. 12</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Body ground</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair a short to body ground in the wire between the audio unit and the HFL switch. If the wire is OK, <a href="130058@a=0&t=54598">replace the cable reel</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFT/NAVI REMOTE SW wire is not shorted to ground. Go to step 10.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="10" type="1">
+          <li>
+            <p>Determine possible failure area (audio unit, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Reconnect the HFL switch 7P connector.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Disconnect the following connector.</p>
+                <p>NOTE: Eject the disc before disconnecting the audio unit to prevent damaging the CD player's load mechanism.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P)</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+            <ol start="3" type="1">
+              <li>
+                <p>Measure the resistance between test points 1 and 2 as specified in the table.</p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector B (20P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P) No. 11</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector B (20P) No. 12</p>
+						 
+					</td>
+                  </tr>
+                </table><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Button held down</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HANG-UP/BACK</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">PICK-UP</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+                      <p class="bodyText">TALK</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+                      <p class="bodyText">No button pressed</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Resistance</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">About 47 Ω</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="3" nset_header="">
+                      <p class="bodyText">About 222 Ω</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="4" nset_header="">
+                      <p class="bodyText">About 2.25 kΩ</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="5" nset_header="">
+                      <p class="bodyText">About 10 kΩ</p>
+						 
+					</td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the resistance OK?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37388">Replace the audio unit</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 11.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="11" type="1">
+          <li>
+            <p>Determine possible failure area (HFT/NAVI REMOTE SW line, others):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector B (20P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">HFL switch 7P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/5515_4.0_enu_13307550_4.0_disp.gif" name="5515_4.0_enu_13307550_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5515_4.0_enu_13307550_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/5515_4.0_enu_13307551_4.0_disp.gif" name="5515_4.0_enu_13307551_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5515_4.0_enu_13307551_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open in the wire between the audio unit and the HFL switch. If the wire is OK, <a href="130058@a=0&t=54598">replace the cable reel</a>.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFT/NAVI REMOTE SW wire is OK. Go to step 12.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="12" type="1">
+          <li>
+            <p>Audio remote switch check:</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Check for continuity between test points 1 and 2. </p><br><table class="table table-bordered repair_table">
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test condition</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Vehicle OFF (LOCK) mode</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector B (20P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio unit connector A (24P): disconnected</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 1</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 4</p>
+						 
+					</td>
+                  </tr>
+                  <tr>
+                    <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+                      <p class="bodyText">Test point 2</p>
+						 
+					</td>
+                    <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+                      <p class="bodyText">Audio remote switch 12P connector No. 5</p>
+						 
+					</td>
+                  </tr>
+                </table>
+                <table class="image" cellpadding="5" cellspacing="0" align="center">
+                  <tr>
+                    <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005515_enu/5515_4.0_enu_13307552_4.0_disp.gif" name="5515_4.0_enu_13307552_4.0_disp" alt="" onerror="&#xA;                      missingImage(this.name, this.src, '/')&#xA;                    "><div align="center" id="X5515_4.0_enu_13307552_4.0_disp"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="img_captionRow">
+                      <p class="img_caption">
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is there continuity?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Repair an open in the wire between the audio remote switch and the HFL switch.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37745">Replace the audio remote switch</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+      </div>
+      <div id="dvRSContent">
+        <h3>HandsFreeLink System Symptom Troubleshooting - HFL does not respond</h3>
+        <p>
+          <table cellpadding="0" cellspacing="0" align="center" class="notetable">
+            <tr>
+              <td class="noteclass_note">
+										NOTE
+                  </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="tableNoteItem">Applicable vehicles:</p>
+                <ul>
+                  <li>
+                    <p>2015-16 Honda FIT; With Normal Audio</p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </p>
+        <h6>HandsFreeLink System Symptom Troubleshooting - HFL does not respond</h6><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005516_enu/T005516_enu_flow1.gif" name="T005516_enu_flow1" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005516_enu_flow1"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005516_enu/T005516_enu_flow1.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005516_enu/T005516_enu_flow2.gif" name="T005516_enu_flow2" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005516_enu_flow2"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005516_enu/T005516_enu_flow2.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005516_enu/T005516_enu_flow3.gif" name="T005516_enu_flow3" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005516_enu_flow3"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005516_enu/T005516_enu_flow3.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><span class="image"><table class="image" cellpadding="5" cellspacing="0" align="center">
+            <tr>
+              <td align="center"><img border="0" class="rs_skip" src="../../../content/images/Honda/SM/61T5AD/TRS/T005516_enu/T005516_enu_flow4.gif" name="T005516_enu_flow4" alt="" onerror="missingImage(this.name, this.src, '/')"><div align="center" id="XT005516_enu_flow4"></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="img_captionRow">
+                <p class="img_caption">
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="img_enlargelinkRow"><a href="javascript:EnlargeImage('../../../content/images/Honda/SM/61T5AD/TRS/T005516_enu/T005516_enu_flow4.pdf')">
+									Click to Enlarge
+								</a></td>
+            </tr>
+          </table></span><p class="bodyText"><b>HFL does not respond</b></p>
+        <p class="bodyText">NOTE: </p>
+        <ul>
+          <li>
+            <p><a href="130058@a=0&t=52655">Check the vehicle 12 volt battery condition first</a>.</p>
+          </li>
+          <li>
+            <p>You must be able to duplicate the customer's concern to successfully diagnose the problem. If you cannot duplicate the issue, have the customer demonstrate it.</p>
+          </li>
+          <li>
+            <p>Check the connectors for poor connections or loose terminals.</p>
+          </li>
+        </ul>
+        <ol start="1" type="1">
+          <li>
+            <p>Cell phone connection check (known-good phone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Pair a known-good cell phone with Bluetooth to the customer's vehicle.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Can you pair the cell phone?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 2.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37388">Replace the audio unit</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="2" type="1">
+          <li>
+            <p>Operation check (microphone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Make a call to someone for testing, and check the microphone is properly working.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Is the microphone working?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 3.</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Go to step 4.</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="3" type="1">
+          <li>
+            <p>Cell phone connection check (customer's phone):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Disconnect the paired known-good cell phone.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p>Pair the customer's cell phone with Bluetooth to the customer's vehicle.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Can you pair the cell phone, and does it operate normally?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The HFL system is OK at this time. Inquire if there are any known issues for the problem.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">The customer's cell phone is defective or not compatible.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+        <ol start="4" type="1">
+          <li>
+            <p>Audio panel check (substitution):</p>
+            <ol start="1" type="1">
+              <li>
+                <p>Turn the vehicle to the OFF (LOCK) mode.</p>
+              </li>
+            </ol>
+            <ol start="2" type="1">
+              <li>
+                <p><a href="130058@a=0&t=37388">Substitute a known-good audio panel</a>, and recheck.</p>
+              </li>
+            </ol>
+          </li>
+        </ol>
+        <p class="bodyText"><i>Does the symptom go away?</i></p><br><table class="table table-bordered repair_table">
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">YES</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText">Replace the audio panel.■</p>
+						 
+					</td>
+          </tr>
+          <tr>
+            <td class="rt_leaf" depth="1" pos_this="1" nset_header="">
+              <p class="bodyText">NO</p>
+						 
+					</td>
+            <td class="rt_leaf" depth="1" pos_this="2" nset_header="">
+              <p class="bodyText"><a href="130058@a=0&t=37388">Replace the audio unit</a>.■</p>
+						 
+					</td>
+          </tr>
+        </table>
+      </div><!--
+              *** CONTENT VERSION:  ***
+              *** BVID:  ***
+              *** Current Audience: N/A ***
+            -->                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            <div id="cl-vin-search" class="cl-vin-search">
+                <div class="modal fade" role="dialog" id="cl-vinsrch-mdl" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <h2>
+                <span>VIN Search</span>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </h2>
+            <div class="cl-modal-controls">
+                <div class="form-group">
+                    <input type="text" name="vin" id="cl_vin" class="form-control cl-vin" placeholder="enter VIN" maxlength="17" />
+                </div>
+                <div class="form-group src-results"></div>
+                <button class="btn btn-default btn-vin-search-sub" title="Search">Search</button>
+            </div>            
+        </div>
+    </div>
+</div>
+
+            </div>
+        </content>
+        <footer>
+            
+
+<div class="panel panel-default footer">
+    <div class="panel-body ">
+        <div class="cl-cr" title="Copyright &copy;2020 by Chilton, an imprint of Cengage Learning">
+            Copyright &copy;2020
+            by Chilton, an imprint of Cengage Learning
+        </div>
+        <ul class="nav navbar-nav primary">
+            <li class=""><a href="../../Home/Index/130058" title="Home">Home</a></li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/terms_of_use.aspx"
+                   target="_blank" title="Terms and Conditions">Terms and Conditions</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/content/footer/privacy_statement.aspx"
+                   target="_blank" title="Privacy Statemen">Privacy Statement</a>
+            </li>
+            <li class="">
+                <a href="https://www.cengage.com/contact/default.htm" target="_blank" title="Contact Us">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+        <img class="gale-logo right" src="../../../TTPQuizContent/images/Gale_Logo_RGB_R.gif" title="Gale Logo" />
+    </div>
+</div>
+
+
+
+        </footer>
+    </div>
+
+    
+<form class="cl-feedback-form bootstrap-iso" id="cl-feedback" enctype="application/x-www-form-urlencoded">
+    <div id="feedback">
+        <div id="feedback-form" style='display:none;' class="col-xs-4 col-md-4 panel panel-default">
+            <div class="form-group">
+                <fieldset class="polling">
+                    <div class="cl-polling-label">Was this topic helpful?</div>
+                    <div class="cl-polling-controls">
+                        <input type="radio" id="thumbUp" name="rating" value="-1" /><label for="thumbUp" title="Yes">Yes</label>
+                        <input type="radio" id="thumbDown" name="rating" value="-2" /><label for="thumbDown" title="No">No</label>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+        <div id="feedback-tab">Feedback</div>
+    </div>
+    <div class="modal fade" role="dialog" id="cl-feedback-mdl" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <h2>
+                    <span id="modal-title"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </h2>
+                <div id="cl-ty"></div>
+                <div class="cl-modal-controls">
+                    <div id="cl-feedback-header-cnt" class="cl-feedback-thankyou">Send us a quick email and we will get back to you as soon as we can.<br/></div>
+                    <div class="form-group cl-email">
+                        <input type="email" name="email" id="cl_email" class="form-control cl-email" placeholder="email address" />
+                    </div>
+                    <div class="form-group">
+                        <div class="cl-feedback-message">                            
+                            <textarea id="cl-feedback-message" name="message" class="form-control" placeholder="comments" title="Enter comments. Max 2500 characters." maxlength="2500"></textarea>
+                            <div id="cl-feedback-message-cnt"></div>
+                        </div>
+                        <div id="cl-thankyou-message" class="cl-feedback-thankyou">
+
+                        </div>
+                    </div>
+                    <button id="cl-submit-feedback" class="btn btn-default" title="Submit Feedback">Submit</button>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <div id="cl-rate" >
+        <fieldset class="rating">
+            <span class="cl-rate-lbl">Rate this article:</span>
+            <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">5 stars</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">4 stars</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">3 stars</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">2 stars</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">1 star</label>
+        </fieldset>
+    </div>
+
+
+    <input type="hidden" name="AA24DF85_1288_4683_90FD_AF59B3A62C53" value="01f1gduzj1y2k4wxsk32pzs1" />
+    <input type="hidden" name="11DFDE00_7636_466E_A546_129C4679635C" value="130058" />
+</form>
+    
+    <script>
+        $(document).ready(function () {
+            $("link[data-target]").each(function (index, element) {
+                var content = this.import;
+                if (typeof (content) != "undefined") {
+                    var el = content.querySelector('body')
+                    var targetId = $(this).data("target");
+                    $(targetId).append($(el).html())
+                }
+            });
+        });
+    </script>
+
+    <script src="../../../Scripts/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+
+    <script src='../../../Scripts/common.js' defer></script>
+<script src='../../../Scripts/keyboardNav.js' defer></script>
+
+    <script src='../../../Scripts/modernizr-custom.js' defer></script>
+
+    
+    <script src='../../../Scripts/bootstrap.js' defer></script>
+
+    <script src='../../../Scripts/VinSearch.js' defer></script>
+
+
+    
+    <script src='../../../Scripts/Repair.js' defer></script>
+<script src='../../../Scripts/RepairTree.js' defer></script>
+<script src='../../../Scripts/Hash.js' defer></script>
+<script src='../../../Scripts/jquery.hash.js' defer></script>
+<script src='../../../Scripts/b64.js' defer></script>
+
+    <script src="https://f1-na.readspeaker.com/script/7827/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        var _repairURL = '../../../Repair';
+        var rprModel = {
+            Bvid: 130058,
+            TocId: 37834,
+            ArticleId: 153445,
+        };
+
+        $(document).ready(function () {
+            $("#textSearch").submit(function (e) {
+                e.preventDefault();
+                var url = $(this).attr("action");
+                url = url.replace("SRCH_FLT", $("#search-box").val());
+                window.location.href = url;
+            });
+
+            var bcText = "";
+            $(".breadcrumb li").each(function(){
+                bcText = bcText + $(this).text() + " " ;
+            });
+
+            if (dataLayer['breadcrumb']) {
+                if (dataLayer['breadcrumb'] != $(".breadcrumb").text()) {
+                    dataLayer['breadcrumb'] = bcText;
+                    gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+                }
+            }
+            else {
+                dataLayer.push({ 'breadcrumb': $(".breadcrumb").text() });
+                gtag('event', 'RepairContent', { 'breadcrumb': bcText });
+            }
+
+        });
+
+        function printContent() {
+
+            try {
+                $('.article-print-content').focus();
+                window.print();
+            }
+            catch (e) {
+                alert(e);
+            }
+        }
+
+        function PrintTroubleCode(code, engine, vehicleId) {
+            var URL = '../PrintTroubleCode';
+            URL = URL + '?code=' + escape(code) + '&engine=' + escape(engine) + '&vehicleId=' + escape(vehicleId);
+            OpenPopWin(URL, 400, 400);
+        }
+
+        var viewModel = {
+            collapseBtnText : ko.observable("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>"),
+            bIsCollapsed : false,
+            toggleCollapse : function() {
+                if (this.bIsCollapsed)
+                    this.collapseBtnText("<i class=\"far fa-caret-square-up\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Collapse TOC</i>");
+                else
+                    this.collapseBtnText("<i class=\"far fa-caret-square-down\" data-toggle=\"collapse\" data-target=\"#dvTOCTree\"> Expand TOC</i>");
+
+                this.bIsCollapsed = !this.bIsCollapsed;
+                $(".cr-left-pnl").toggleClass("col-lg-3");
+                $(".cr-right-pnl").toggleClass("col-lg-9 cr-content");
+            }
+        };
+
+        ko.applyBindings(viewModel);
+    </script>
+
+</body>
+</html>

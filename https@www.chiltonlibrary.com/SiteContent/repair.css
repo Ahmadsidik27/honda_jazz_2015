@@ -1,0 +1,132 @@
+﻿.dv-toc-toggle-expand {
+    display: table;
+}
+
+.dv-toc-nav {
+    margin-right: 1em;
+    margin-bottom: 2em;
+    max-width: 20em;
+    min-width: 300px;
+}
+
+.dv-content {
+    display: table;
+}
+
+.dv-print {
+    float: right;
+}
+
+.article-print-content {
+    display: table;
+}
+
+.list-group-item:hover {
+    background-color: #f7f7f7;
+    color: #004325;
+    cursor: pointer;
+    text-decoration: none !important;
+}
+
+/*.article-bread-crumbs {
+}
+
+.search-result-group-title {
+    padding: 5px;
+}
+
+.search-results-heading {
+    font-style: normal;
+    padding-right: 10px;
+    padding-left: 0px;
+    margin-top: 10px;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: Black;
+}
+
+.ResultsLink {
+    color: #4682b4;
+    font-size: 11px;
+    font-weight: normal;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#btnShowSearch {
+    float: right;
+    margin-left: 20px;
+}
+
+.flashNotSupportedMessage {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.flashNotSupportedNote {
+    text-decoration: underline;
+}
+
+#btnShowToc {
+    display: none;
+}
+
+.disabled:hover {
+    cursor: default;
+}
+
+#dvSrchRslt {
+    max-width: 280px;
+}
+
+.rt_leaf {
+    padding-left: 5px;
+}
+
+.repair-img {
+    min-width: 800px;
+}
+
+@media screen and (max-width:320px) {
+    .repair-img {
+        min-width: 280px;
+    }
+}
+
+@media screen and (max-width:360px) {
+    .repair-img {
+        min-width: 320px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .repair-img {
+        min-width: 560px;
+    }
+}*/
+
+.enlarge{
+    background-color:gainsboro;
+    margin-bottom: 60px;
+}
+
+.img_captionRow{
+    margin-top: 30px;
+}
+
+.noteclass_note, .noteclass_notice 
+{
+    background-color: lightgray;
+}
+
+.tableNoteItem
+{
+    background-color: lemonchiffon;
+}
+
+.noteclass_warning{
+    background-color: red;
+    text-align: center;
+    color:white;
+}
